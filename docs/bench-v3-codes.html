@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>cjk-ctx v3 · 码字空间扩展</title>
+<style>
+  :root{
+    --bg:#f7f6f3; --card:#fff; --ink:#1f1e1c; --muted:#6b6963; --line:#e4e1d9;
+    --green:#0f6e56; --greenbg:#e1f5ee; --red:#a32d2d; --redbg:#fceaea;
+    --blue:#185fa5; --bluebg:#e6f1fb; --amber:#854f0b; --amberbg:#faeeda;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    line-height:1.7;font-size:15px}
+  .wrap{max-width:960px;margin:0 auto;padding:48px 24px 80px}
+  .tag{display:inline-block;font-size:12px;letter-spacing:.08em;color:var(--green);
+    background:var(--greenbg);padding:4px 10px;border-radius:20px;font-weight:500}
+  h1{font-size:32px;line-height:1.3;margin:16px 0 8px;font-weight:600}
+  .sub{color:var(--muted);font-size:15px;margin-bottom:32px}
+  h2{font-size:21px;margin:44px 0 16px;padding-bottom:10px;border-bottom:2px solid var(--line);font-weight:600}
+  h3{font-size:16px;margin:26px 0 10px;font-weight:600}
+  p{margin:12px 0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:22px 24px;margin:18px 0}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:20px 0}
+  .metric{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+  .metric .lbl{font-size:12px;color:var(--muted)}
+  .metric .num{font-size:26px;font-weight:600;margin-top:6px}
+  .metric .note{font-size:12px;color:var(--muted);margin-top:4px}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
+  th,td{padding:11px 12px;text-align:right;border-bottom:1px solid var(--line)}
+  th:first-child,td:first-child{text-align:left}
+  th{background:var(--bg);font-weight:500;color:var(--muted);font-size:12px}
+  tr.hi td{background:var(--greenbg)}
+  .pos{color:var(--green);font-weight:600}
+  .neg{color:var(--red);font-weight:600}
+  .callout{border-left:4px solid var(--green);background:var(--greenbg);
+    padding:14px 18px;border-radius:0 8px 8px 0;margin:18px 0}
+  .callout.warn{border-color:var(--amber);background:var(--amberbg)}
+  .callout.risk{border-color:var(--red);background:var(--redbg)}
+  .callout b{display:block;margin-bottom:4px}
+  code{background:var(--bg);border:1px solid var(--line);border-radius:5px;
+    padding:1px 6px;font-family:"SF Mono",Consolas,monospace;font-size:13px}
+  pre{background:#1f1e1c;color:#e8e6df;border-radius:10px;padding:18px 20px;
+    overflow-x:auto;font-size:13px;line-height:1.6}
+  pre code{background:none;border:none;color:inherit;padding:0}
+  ul{padding-left:22px}
+  li{margin:8px 0}
+  .small{font-size:13px;color:var(--muted)}
+  .foot{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);
+    font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="tag">BENCHMARK v3 · 2026-11-23</span>
+  <h1>码字空间扩展：从 305 到 3,455</h1>
+  <p class="sub">cjk-ctx 第三版 · 真实古籍语料 · 双 tokenizer · 词表成本入账 · 含下游问答验证</p>
+
+  <div class="grid">
+    <div class="metric"><div class="lbl">码字容量</div><div class="num">3,455</div><div class="note">较 305 扩 11.3 倍</div></div>
+    <div class="metric"><div class="lbl">cl100k token 净收益</div><div class="num pos">+24.86%</div><div class="note">safe1 为 +12.73%</div></div>
+    <div class="metric"><div class="lbl">o200k token 净收益</div><div class="num pos">+20.37%</div><div class="note">safe1 为 +10.81%</div></div>
+    <div class="metric"><div class="lbl">下游问答掉点</div><div class="num neg">−3.58pt</div><div class="note">safe1 不掉点</div></div>
+  </div>
+
+  <div class="callout">
+    <b>一句话结论</b>
+    码字空间从单字符 305 扩到定长 4 字母 3,455 个，token 净收益翻倍——但这是<b style="display:inline">用下游准确率换来的</b>。token 收益与问答掉点不是两个独立指标，而是同一枚硬币的两面：码字越"不像中文"，BPE 越省，检索越难。
+  </div>
+
+  <h2>1. 为什么要扩码字空间</h2>
+  <p>v1/v2 用了两种码字：私用区（PUA）和"双 tokenizer 通用的 1-token 单字符符号"。后者把结论从"压缩亏 10%"翻转为"赚 12%"，但容量卡死在 <b>305 个</b>——扫遍假名、希腊、几何、符号区后，两个 tokenizer 都认作单 token 且不与语料冲突的字符只有这么多。</p>
+  <p>305 个码字意味着最多替换 305 个高频短语。中文专业文献里高频短语数以千计，词表太小直接压住了压缩率上限。这是 v1/v2 反复出现的容量天花板。</p>
+  <p>突破口来自 tiktoken 的一个性质：它是 BPE 分词器，词表里存在大量<b>多字符但整体只占 1 个 token</b> 的字符串。例如 <code>abbr</code>、<code>able</code> 都是单个 token。如果用这类字符串当码字，每个仍是 1 token，但可用数量是单字符的两个数量级——容量问题迎刃而解。</p>
+
+  <h2>2. 关键验证：这个假设成立吗</h2>
+  <p>在正式改造前，先做了三个决定成败的验证：</p>
+  <ul>
+    <li><b>容量验证</b>：遍历 cl100k（10 万词表）与 o200k（20 万词表），取交集、要求 roundtrip 严格 1 token、剔除语料冲突后，定长 4 字母码字有 <b>3,455 个</b>（原始 3,479，语料冲突剔除 24）。✅</li>
+    <li><b>BPE 边界验证</b>：多字符码字拼接时会被 BPE 跨边界合并——实测膨胀 1.1–1.4×。所以多字符码字<b>不是</b>靠"每码字更省 token"取胜，而是靠"码字更多→词表更大→覆盖更多高频短语"。✅（路径改对）</li>
+    <li><b>可逆性验证</b>：定长 4 字母天然前缀无关，解码用长度分组匹配唯一；改造后 3 部文献全部 <code>decode(encode(x))==x</code>。✅</li>
+  </ul>
+
+  <div class="callout warn">
+    <b>反直觉发现：字符数完全是反向指标</b>
+    multi4 的字符数<b style="display:inline">不降反增 32.87%</b>——因为用 4 个字母替换 2~4 个汉字，字符串变长了。但 token 净收益却是全场最高。<b style="display:inline">"字符压缩率"这个指标在本项目里已彻底失效</b>，v3 起所有结论只看真实 tokenizer 的 token 数。
+  </div>
+
+  <h2>3. 完整基准结果</h2>
+  <p>8 部真实典籍，127.9 万字；min_count=5；两 tokenizer 计数；词表传输成本计入净收益。</p>
+  <table>
+    <thead><tr><th>方案</th><th>词表</th><th>字符节省</th><th>cl100k 净收益</th><th>o200k 净收益</th><th>无损</th></tr></thead>
+    <tbody>
+      <tr><td>PUA 4000</td><td>4000</td><td class="pos">+21.97%</td><td>+0.34%</td><td class="neg">−10.29%</td><td>✓</td></tr>
+      <tr><td>PUA 等规模</td><td>305</td><td>+8.96%</td><td>+0.65%</td><td class="neg">−2.25%</td><td>✓</td></tr>
+      <tr><td>safe1 单字符</td><td>305</td><td>+8.96%</td><td>+12.73%</td><td>+10.81%</td><td>✓</td></tr>
+      <tr class="hi"><td>multi4 多字符</td><td>3455</td><td class="neg">−32.87%</td><td class="pos">+24.86%</td><td class="pos">+20.37%</td><td>✓</td></tr>
+    </tbody>
+  </table>
+  <p class="small">PUA 等规模对照用于分离"码字成本"与"词表大小"两个变量：同样是 305 词，PUA 亏、单字符赚，差异来自码字本身；305→3455 的收益翻倍则来自容量。</p>
+
+  <h3>规模效应更极端</h3>
+  <p>multi4 的词表有 3,455 个码字，序列化后约 <b>29,711 token</b>（safe1 的 305 词表仅约十分之一）。这个固定成本必须有足够长的文本摊薄：</p>
+  <table>
+    <thead><tr><th>文献</th><th>字数</th><th>cl100k 净收益</th><th>o200k 净收益</th></tr></thead>
+    <tbody>
+      <tr><td>三命通会·四库本</td><td>462,490</td><td class="pos">+28.27%</td><td class="pos">+23.32%</td></tr>
+      <tr><td>三命通会·通行本</td><td>310,372</td><td class="pos">+23.40%</td><td class="pos">+17.12%</td></tr>
+      <tr><td>周易正义</td><td>288,017</td><td class="pos">+8.87%</td><td class="pos">+4.06%</td></tr>
+      <tr><td>五行大义</td><td>80,362</td><td class="neg">−14.06%</td><td class="neg">−21.15%</td></tr>
+      <tr><td>渊海子平</td><td>61,328</td><td class="neg">−11.22%</td><td class="neg">−25.20%</td></tr>
+      <tr><td>周易·经传</td><td>46,436</td><td class="neg">−31.62%</td><td class="neg">−44.16%</td></tr>
+      <tr><td>滴天髓</td><td>17,607</td><td class="neg">−113.98%</td><td class="neg">−146.16%</td></tr>
+      <tr><td>灵棋经</td><td>12,879</td><td class="neg">−173.37%</td><td class="neg">−217.35%</td></tr>
+    </tbody>
+  </table>
+  <p>盈亏平衡点约在 <b>10~20 万字</b>（safe1 是 4~8 万字）——容量越大，摊薄所需文本越长。这定义了产品的使用场景：<b>整本古籍、长篇领域文档</b>，绝不是短句或单篇小文。</p>
+
+  <h2>4. 下游问答：收益的代价</h2>
+  <p>沿用 v2 的零 API 依赖评测（84 题完形填空抽取问答，跨文档全局检索，查询与文档同码表编码）：</p>
+  <table>
+    <thead><tr><th>方案</th><th>原文 top-1</th><th>压缩 top-1</th><th>掉点</th><th>解码还原</th></tr></thead>
+    <tbody>
+      <tr><td>safe1 单字符</td><td>89.29%</td><td>90.48%</td><td class="pos">+1.19</td><td>89.29%</td></tr>
+      <tr><td>PUA</td><td>89.29%</td><td>85.71%</td><td class="neg">−3.58</td><td>89.29%</td></tr>
+      <tr class="hi"><td>multi4 多字符</td><td>89.29%</td><td>85.71%</td><td class="neg">−3.58</td><td>89.29%</td></tr>
+    </tbody>
+  </table>
+  <div class="callout risk">
+    <b>核心权衡：token 收益翻倍，掉点从 0 变 −3.58</b>
+    4 字母码字打断了中文字符 bigram 的连续性，BM25 检索器无法像处理假名单字符那样"绕过"它。这和 PUA 掉点同源——<b>码字越不像中文，BPE 越省 token，检索越难定位证据</b>。token 成本与下游准确率构成一条平滑的权衡曲线，码字选择就是在曲线上选点。
+  </div>
+  <p>所有方案解码后都精确回到 baseline，语义完整性 100%。这意味着<b>只要下游先解码，"省 token"和"掉点"就不冲突</b>——掉点只发生在"把压缩文直接喂给检索器/模型"的场景。这直接决定了产品的两种用法（见第 6 节）。</p>
+
+  <h2>5. 工程改造</h2>
+  <ul>
+    <li><code>symbols.py</code> 新增 <code>multi_char_codes()</code>：枚举 BPE 词表，严格 roundtrip 验证，定长筛选，语料 n-gram 冲突剔除。</li>
+    <li><code>codec.py</code> 的 <code>decode()</code> 支持多字符码字（长度分组匹配），<code>encode()</code> 冲突检测从"字符集合"升级为"子串检测"；向后兼容 v1/v2 单字符表。</li>
+    <li><code>bench.py</code> 新增 <code>multi4</code> 策略，自动纳入对比。</li>
+    <li><code>qa.py</code> 新增 <code>scheme="multi4"</code> 支持。</li>
+  </ul>
+  <p>复现命令：</p>
+  <pre><code>python -m cjkctx.cli bench corpus --min-count 5 --out results/bench-v3.json
+python - <<'PY'
+from cjkctx.qa import evaluate
+print(evaluate("corpus", per_doc=30, scheme="multi4")["conditions"])
+PY</code></pre>
+
+  <h2>6. 结论与产品决策</h2>
+  <p>v3 把"码字空间"这个变量从瓶颈变成了可调旋钮，并揭示了完整的权衡曲线：</p>
+  <ul>
+    <li><b>要省 token、且下游会先解码</b>（传输/存储场景）→ 用 multi4，+24.9% token 收益，解码无损，无掉点问题。</li>
+    <li><b>要直接把压缩文喂给检索器/模型</b>（RAG 场景）→ 用 safe1 单字符，不掉点，token 收益 +12.7% 仍然可观。</li>
+    <li><b>PUA 码字在任何场景都应弃用</b>——token 亏、下游掉点，两头不讨好。</li>
+  </ul>
+  <div class="callout">
+    <b>这才是基准最有价值的产出</b>
+    不是"哪个方案最高分"，而是把 <b>码字形态 → token 成本 → 下游准确率</b> 三者的关系量化成一条可引用的曲线。任何后来者想做中文上下文压缩，都必须在 <code>BENCHMARK.md</code> 的这三个维度上对齐比较——这就是项目想要的自然引用入口。
+  </div>
+
+  <h2>7. 诚实声明</h2>
+  <ul>
+    <li>下游指标仍是<b>抽取式检索代理</b>，非生成式 LLM 问答；环境无 API key，未开通计费服务。multi4 的 −3.58 点需在真实 LLM 上复核。</li>
+    <li>BPE 边界膨胀（1.1–1.4×）因文本而异，multi4 的 token 收益是语料级聚合值，单篇会波动。</li>
+    <li>码字池来自 cl100k/o200k 交集；换用其他模型 tokenizer（如中文专用 tokenizer）需重新枚举，收益会变。</li>
+    <li>84 题样本下 safe1 的 +1.19 点属波动，不可宣称"提升"，multi4 的 −3.58 点方向可信但幅度需更多样本确认。</li>
+  </ul>
+
+  <div class="foot">cjk-ctx benchmark v3 · 数据：<code>results/bench-v3.json</code>、<code>results/qa-v3-multi4.json</code> · 2026-11-23</div>
+</div>
+</body>
+</html>

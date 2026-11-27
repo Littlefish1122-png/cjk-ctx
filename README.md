@@ -6,7 +6,8 @@
 不用 API key、不用 GPU：内置 305 词码表，安装即用；实测在 GPT tokenizer 上省 **12.7% token**，
 解码后原文逐字还原。
 
-在线榜单：[CJK-CTX Leaderboard](../CJK-CTX-Leaderboard.html) · 基准细节：[BENCHMARK.md](BENCHMARK.md)
+基准细节：[BENCHMARK.md](https://github.com/Littlefish1122-png/cjk-ctx/blob/main/BENCHMARK.md) ·
+报告与榜单：[docs/](https://github.com/Littlefish1122-png/cjk-ctx/tree/main/docs)（[Leaderboard](https://github.com/Littlefish1122-png/cjk-ctx/blob/main/docs/leaderboard.html)）
 
 ## 30 秒快速开始
 
@@ -249,7 +250,7 @@ CJKCTX_DOMAIN_DIR=/path/to/drafts cjk-ctx index corpus/ --domain yourdomain --db
 
 ## 第一版基准结果（2026-11-23）
 
-见 `BENCHMARK.md` 与 `../CJK-CTX基准报告.html`。8 部真实古籍 / 127.9 万字，全部无损：
+见 `BENCHMARK.md` 与 `docs/bench-v1-token.html`。8 部真实古籍 / 127.9 万字，全部无损：
 
 | 方案 | 字符节省 | cl100k 净收益 | o200k 净收益 |
 |---|---:|---:|---:|
@@ -296,7 +297,7 @@ PY
 
 ## v3 码字空间扩展
 
-见 `BENCHMARK.md` 的 v3 章节与 `../CJK-CTX码字扩展v3报告.html`。从 BPE 词表挖定长 4 字母的 1-token 码字，容量从 305 扩到 3,455：
+见 `BENCHMARK.md` 的 v3 章节与 `docs/bench-v3-codes.html`。从 BPE 词表挖定长 4 字母的 1-token 码字，容量从 305 扩到 3,455：
 
 | 方案 | 词表 | cl100k 净收益 | o200k 净收益 | 下游掉点 |
 |---|---:|---:|---:|---:|
@@ -314,7 +315,7 @@ codec = ReversibleCodec(ngram=(2,6), min_count=5, max_phrases=len(codes),
 
 ## v3.1 帕累托权衡曲线
 
-见 `BENCHMARK.md` 的 v3.1 章节与 `../CJK-CTX权衡曲线v3报告.html`。扫描 7 个词表规模 + 单字符参考点，全部 8/8 无损：
+见 `BENCHMARK.md` 的 v3.1 章节与 `docs/bench-v3-pareto.html`。扫描 7 个词表规模 + 单字符参考点，全部 8/8 无损：
 
 | 规模 | cl100k 收益 | 下游掉点 |
 |---|---:|---:|
@@ -335,7 +336,7 @@ print(r["pareto"])  # 帕累托前沿
 
 ## v4 五模型 tokenizer 验证
 
-见 `BENCHMARK.md` 的 v4 章节与 `../CJK-CTX五模型tokenizer验证报告.html`。Qwen/GLM/DeepSeek 的 tokenizer.json 放在 `tokenizers/`，用 `tokenizers` 0.23.3 加载（非核心依赖，缺失不影响 MVP）。
+见 `BENCHMARK.md` 的 v4 章节与 `docs/bench-v4-tokenizers.html`。Qwen/GLM/DeepSeek 的 tokenizer.json 放在 `tokenizers/`，用 `tokenizers` 0.23.3 加载（非核心依赖，缺失不影响 MVP）。
 
 | 策略 | 词表 | cl100k | Qwen | GLM | DeepSeek |
 |---|---:|---:|---:|---:|---:|
@@ -354,8 +355,8 @@ r = run("corpus", min_count=5)        # 5 策略 × 5 模型（约 3 分钟）
 
 ## v5/v6 生成式问答复核（已完成）
 
-- **v5**（`../CJK-CTX生成式问答复核v5报告.html`）：0.5B ONNX INT4，33 题 `restored` 与 `raw` 逐题答案 33/33 一致；但 0.5B 有严重位置偏置（24/33 选 B），letter 版准确率不可信，全量 logprob 因内存 `bad allocation` 未跑完，诚实标注未发布。
-- **v6**（`../CJK-CTX生成式问答7B复核v6报告.html`）：换 Qwen2.5-7B-Instruct Q2_K GGUF（2.9GB）+ llama.cpp 内存映射，ctypes 直调 C API，用「候选回填原位 + 逐 token 平均 logprob」彻底消除位置偏置；四个候选严格等长，前缀 KV 跨候选复用。33 题 × 2 方案全量跑完：
+- **v5**（`docs/bench-v5-gen-qa.html`）：0.5B ONNX INT4，33 题 `restored` 与 `raw` 逐题答案 33/33 一致；但 0.5B 有严重位置偏置（24/33 选 B），letter 版准确率不可信，全量 logprob 因内存 `bad allocation` 未跑完，诚实标注未发布。
+- **v6**（`docs/bench-v6-7b.html`）：换 Qwen2.5-7B-Instruct Q2_K GGUF（2.9GB）+ llama.cpp 内存映射，ctypes 直调 C API，用「候选回填原位 + 逐 token 平均 logprob」彻底消除位置偏置；四个候选严格等长，前缀 KV 跨候选复用。33 题 × 2 方案全量跑完：
 
 | 方案 | raw | restored | encoded | raw=restored 逐题一致 | encoded 改变答案 |
 |---|---:|---:|---:|---:|---:|
@@ -368,7 +369,7 @@ r = run("corpus", min_count=5)        # 5 策略 × 5 模型（约 3 分钟）
 
 ## v7 300 题大样本复核（已完成）
 
-见 `../CJK-CTX生成式问答300题复核v7报告.html`。v6 只有 33 题、区间 ±16 点，掉点数字不可靠。
+见 `docs/bench-v7-300q.html`。v6 只有 33 题、区间 ±16 点，掉点数字不可靠。
 新题库 `cjkctx/qa_large.py` 用三层切分（句末标点 → 句中标点 → 无标点长段滑窗）解决四库本整篇仅 1 句、
 五行大义句子过短的问题，8 部书稳定产出 330 题（取 300）。restored 因数学恒等跳过，raw 两方案共用，
 一次加载模型跑完三组，全量约 89 分钟 CPU。
@@ -392,7 +393,7 @@ McNemar 配对检验：**safe1 掉 3.67 点**（CI [+0.85, +6.48]，p=0.0192）�
 
 ## v8 完整上下文口径复核（已完成）
 
-见 `../CJK-CTX生成式问答v6口径300题复核v8报告.html`。按 v6 的完整上下文口径
+见 `docs/bench-v8-300q-v6caliber.html`。按 v6 的完整上下文口径
 （`--window 0 --tail 16`）重跑**同一批 300 题**，消除 v7 的局部窗口差异，与 v6、v7 三方对比。
 
 | 版本 | 题库 | 打分口径 | raw | safe1 掉点 | multi4 掉点 |
@@ -416,6 +417,27 @@ n_ctx 提到 256 以容纳最长 137 token 的样本；无损抽样 76/76 通过
 代码 `gen_v8_report.py`，数据 `results/qa-gen-7b-300-v6caliber.json`。
 复现：`python run_qa_300.py --threads 8 --ctx 256 --n 300 --window 0 --tail 16 --version v8 --out results/qa-gen-7b-300-v6caliber.json`。
 
+## 文档与报告
+
+所有基准报告都是自包含静态 HTML，放在 `docs/`，双击即可读，不需要起服务：
+
+| 文件 | 内容 |
+|---|---|
+| [`docs/index.html`](docs/index.html) | 报告索引页（含关键数字与阅读顺序） |
+| [`docs/bench-v1-token.html`](docs/bench-v1-token.html) | v1 真实语料 token 收益 |
+| [`docs/bench-v2-qa.html`](docs/bench-v2-qa.html) | v2 抽取式问答 |
+| [`docs/bench-v3-codes.html`](docs/bench-v3-codes.html) | v3 码字扩到 3455 词 |
+| [`docs/bench-v3-pareto.html`](docs/bench-v3-pareto.html) | v3.1 帕累托权衡曲线 |
+| [`docs/bench-v4-tokenizers.html`](docs/bench-v4-tokenizers.html) | v4 五模型 tokenizer |
+| [`docs/bench-v5-gen-qa.html`](docs/bench-v5-gen-qa.html) | v5 生成式复核（0.5B） |
+| [`docs/bench-v6-7b.html`](docs/bench-v6-7b.html) | v6 7B logprob 复核 |
+| [`docs/bench-v7-300q.html`](docs/bench-v7-300q.html) | v7 300 题（窗口口径） |
+| [`docs/bench-v8-300q-v6caliber.html`](docs/bench-v8-300q-v6caliber.html) | v8 300 题（完整上下文口径） |
+| [`docs/leaderboard.html`](docs/leaderboard.html) | 综合榜单 |
+
+开启 GitHub Pages（Settings → Pages → Source 选 `main` / `/docs`）后，
+同一批页面的在线地址是 `https://littlefish1122-png.github.io/cjk-ctx/`。
+
 ## 下一步
 
 1. ~~在完整上下文口径下重跑 300 题~~ → **v8 已完成**（口径效应不显著，掉点归因于样本量/题库差异）。
@@ -426,3 +448,5 @@ n_ctx 提到 256 以容纳最长 137 token 的样本；无损抽样 76/76 通过
 4. ~~把实体规则外置为可贡献的领域词表~~ → **已完成**：5 个内置包（通用/命理/史学/招投标/法律）、
    CLI `domains`、MCP `cjk_domains`、环境变量覆盖、安全校验与 8 项测试；见 `CONTRIBUTING.md`。
 5. 语料扩到 137 部全库，按部类分层报告。
+6. ~~开源到 GitHub~~ → **已完成**：https://github.com/Littlefish1122-png/cjk-ctx ，
+   报告归档到 `docs/`（索引页 `docs/index.html`），`.gitignore` 已排除模型/词表/虚拟环境等大文件。

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>cjk-ctx v2 · 下游问答准确率评测</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--ink:#1a1d23;--muted:#5f6672;--line:#e4e7ec;--red:#c0392b;--green:#0f7b5f;--blue:#2563a8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"PingFang SC","Microsoft YaHei",-apple-system,sans-serif;line-height:1.7}
+.wrap{max-width:1040px;margin:0 auto;padding:40px 24px 80px}
+header{border-bottom:2px solid var(--ink);padding-bottom:22px;margin-bottom:30px}
+.kicker{font-size:13px;letter-spacing:.14em;color:var(--muted)}
+h1{font-size:31px;margin:8px 0 12px}.sub{color:var(--muted);font-size:15px}
+h2{font-size:21px;margin:42px 0 16px;border-left:4px solid var(--blue);padding-left:12px}
+p{font-size:15px;margin:10px 0}.lead{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--green);border-radius:6px;padding:20px 24px;font-size:17px;line-height:1.85}
+.lead strong{color:var(--green)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:20px 0}
+.metric{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
+.metric .lbl{font-size:12px;color:var(--muted)}.metric .val{font-size:26px;font-weight:700;margin:4px 0}.metric .note{font-size:12px;color:var(--muted)}
+.pos{color:var(--green)}.neg{color:var(--red)}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:8px;overflow:hidden;font-size:14px;margin:16px 0}
+th{background:#eef1f5;text-align:left;padding:11px 12px;border-bottom:1px solid var(--line)}td{padding:10px 12px;border-bottom:1px solid #f0f2f5}tr:last-child td{border-bottom:none}
+.num{text-align:right;font-variant-numeric:tabular-nums}.hl{background:#f0f9f5}
+.chartbox{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px;margin:20px 0}
+.legend{display:flex;flex-wrap:wrap;gap:18px;font-size:12px;color:var(--muted);margin-bottom:12px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.callout{background:#fff8ec;border:1px solid #f0dcb4;border-radius:6px;padding:16px 20px;margin:18px 0;font-size:14px}
+code{background:#eef1f5;padding:2px 6px;border-radius:4px;font-size:13px;font-family:Consolas,monospace}
+ul,ol{font-size:15px;padding-left:22px}li{margin:6px 0}
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="kicker">cjk-ctx · benchmark v2 · 2026-11-23</div>
+<h1>下游问答准确率：省 token 到底掉不掉点</h1>
+<div class="sub">84 道完形填空抽取问答 · 双码字方案 · 三条件对照 · 零 API 依赖可复现 · 数据 <code>results/qa-v2.json</code></div>
+</header>
+
+<div class="lead">
+结论与 v1 的 token 发现<strong>方向一致</strong>：PUA 码字在 token 上亏、下游也掉点（-3.58）；<strong>1-token 码字在 token 上赚、下游不降</strong>（+1.19，属小样本波动）。两种独立指标同时指向同一答案——<strong>码字选择不是细节，是决定成败的核心变量</strong>。解码后两方案都精确回到 baseline，语义完整性 100%。
+</div>
+
+<h2>一眼看懂</h2>
+<div class="grid">
+<div class="metric"><div class="lbl">原文 baseline top-1</div><div class="val">89.29%</div><div class="note">两方案相同</div></div>
+<div class="metric"><div class="lbl">1-token 码字压缩后</div><div class="val pos">90.48%</div><div class="note">不掉点（+1.19 为波动）</div></div>
+<div class="metric"><div class="lbl">PUA 码字压缩后</div><div class="val neg">85.71%</div><div class="note">掉 3.58 点</div></div>
+<div class="metric"><div class="lbl">解码后语义完整性</div><div class="val">100%</div><div class="note">两方案均完全恢复</div></div>
+</div>
+
+<h2>三条件对比</h2>
+<div class="chartbox">
+<div class="legend">
+<span><i style="background:#888"></i>原文 baseline</span>
+<span><i style="background:#2563a8"></i>压缩文直用</span>
+<span><i style="background:#0f7b5f"></i>解码还原</span>
+</div>
+<div style="position:relative;width:100%;height:290px"><canvas id="c1" role="img" aria-label="两种码字方案在原文压缩还原三条件下的问答top1准确率">safe1 压缩不掉点，PUA 掉 3.58 点。</canvas></div>
+</div>
+
+<table>
+<thead><tr><th>方案</th><th class="num">原文 top-1</th><th class="num">压缩 top-1</th><th class="num">还原 top-1</th><th class="num">掉点</th><th class="num">语义完整性</th></tr></thead>
+<tbody>
+<tr class="hl"><td><b>1-token 码字（305 词）</b></td><td class="num">89.29%</td><td class="num pos"><b>90.48%</b></td><td class="num">89.29%</td><td class="num pos">+1.19</td><td class="num">100%</td></tr>
+<tr><td>PUA 码字（4000 词）</td><td class="num">89.29%</td><td class="num neg"><b>85.71%</b></td><td class="num">89.29%</td><td class="num neg">-3.58</td><td class="num">100%</td></tr>
+</tbody>
+</table>
+<p>top-3 口径：原文与还原两方案均 97.62%；压缩文 safe1 97.62%、PUA 94.05%。</p>
+
+<div class="callout">
+<b>和 v1 放在一起看才有意义。</b>v1：PUA o200k 净收益 -10.29%，1-token +10.81%。v2：PUA 下游掉 3.58 点，1-token 不掉。同一个变量（码字 token 成本）在两个完全独立的评测里给出同向结论——这不是巧合，是 PUA 字符在 tokenizer 里占 2~3 token、破坏了符号空间的一致性。
+</div>
+
+<h2>怎么测的</h2>
+<ol>
+<li><b>构造问答</b>：从每部书等距抽句，挖去 2~5 字短语作答案，用「主题锚点 + 答案词」作关键词式查询。8 部书各 10 题，共 84 题，种子 42 固定。</li>
+<li><b>全局检索池</b>：把所有书的句子放进一个池子跨文档检索，避免单篇内「问题≈原句」的天花板效应（初版设计全 100%，已弃用）。</li>
+<li><b>三条件对照</b>：原文 / 压缩文直用 / 解码还原。压缩条件下查询与文档用<b>同一码表编码</b>，杜绝跨空间检索的设计错误。</li>
+<li><b>判定</b>：字符 bigram BM25 检索，top-1 / top-3 是否命中原证据句；另做无损硬校验。</li>
+</ol>
+
+<h2>必须说清的局限</h2>
+<ul>
+<li>这是<b>抽取式检索代理指标</b>，测「压缩是否破坏证据定位与取回」（RAG 核心环节），<b>不等于生成式 LLM 问答准确率</b>。</li>
+<li>关键词式查询是确定性构造，非自然人问句；检索器是 BM25 非稠密向量，语义检索表现可能不同。</li>
+<li>84 题样本下 safe1 的 +1.19 点属波动，<b>不能宣称「压缩提升准确率」</b>；可靠结论是「不掉点」。</li>
+<li>直接把压缩文喂给模型做自由生成，模型需先学会码字映射——这部分无 API 环境下无法评测，留待有 key 时补测。</li>
+</ul>
+
+<h2>下一步</h2>
+<p>用真实 LLM 补测生成式问答（会牺牲可复现性，作为补充而非替代）；扩到 137 部全库按部类分层；把抽取式评测做成公开可提交的榜单任务。榜单规则已更新至 7 条，新增「必须报告下游准确率」与「查询文档须同空间」。</p>
+
+<footer>
+生成于 2026-11-23 · cjk-ctx benchmark v2 · 数据 cjk-ctx/results/qa-v2.json · 复现 <code>from cjkctx.qa import run_qa_benchmark; run_qa_benchmark("corpus", per_doc=30)</code>
+</footer>
+</div>
+<script>
+new Chart(document.getElementById('c1'),{type:'bar',data:{labels:['1-token 码字 (305词)','PUA 码字 (4000词)'],datasets:[
+{label:'原文',data:[89.29,89.29],backgroundColor:'#888780',borderRadius:3},
+{label:'压缩文',data:[90.48,85.71],backgroundColor:'#2563a8',borderRadius:3},
+{label:'解码还原',data:[89.29,89.29],backgroundColor:'#0f7b5f',borderRadius:3}]},
+options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.dataset.label+': '+c.parsed.y.toFixed(2)+'%'}}},
+scales:{x:{ticks:{autoSkip:false,color:'#5f6672',font:{size:12}},grid:{display:false}},y:{min:82,max:94,ticks:{color:'#5f6672',callback:v=>v+'%'},grid:{color:'rgba(0,0,0,.06)'}}}}});
+</script>
+</body>
+</html>

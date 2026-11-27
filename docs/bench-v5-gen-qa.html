@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CJK-CTX 生成式问答复核报告 v5</title>
+<style>
+:root{--bg:#faf9f7;--card:#fff;--ink:#26215c;--mut:#5f5e5a;--line:#e6e4de;--teal:#0f6e56;--amber:#854f0b;--red:#a32d2d;--pur:#534ab7}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65}
+.wrap{max-width:1080px;margin:0 auto;padding:40px 24px 80px}
+h1{font-size:29px;margin:0 0 6px;font-weight:600}h2{font-size:20px;margin:36px 0 14px;font-weight:600;border-left:4px solid var(--pur);padding-left:12px}
+.sub{color:var(--mut);font-size:14px;margin-bottom:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin:16px 0}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:20px 0}
+.metric{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.metric .lab{font-size:12px;color:var(--mut)}.metric .val{font-size:25px;font-weight:600;margin-top:4px}.metric .note{font-size:12px;color:var(--mut);margin-top:2px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin:12px 0}th,td{border:1px solid var(--line);padding:8px 10px;text-align:center}th:first-child,td:first-child{text-align:left}th{background:#f1efe8;font-weight:600}
+.ok{color:var(--teal);font-weight:600}.bad{color:var(--red);font-weight:600}.warn{color:var(--amber);font-weight:600}
+.callout{border-left:4px solid var(--teal);background:#e1f5ee;padding:14px 18px;border-radius:0 10px 10px 0;margin:16px 0}
+.callout.w{border-color:var(--amber);background:#faeeda}.callout.r{border-color:var(--red);background:#fcebeb}
+code{background:#f1efe8;padding:2px 6px;border-radius:4px;font-size:12px}
+pre{background:#f1efe8;padding:14px;border-radius:8px;overflow:auto;font-size:12px;line-height:1.5}
+ul,ol{padding-left:22px}li{margin:6px 0}.small{font-size:12px;color:var(--mut)}
+.tag{display:inline-block;font-size:11px;padding:2px 9px;border-radius:10px;margin-left:6px}
+.t-ok{background:#e1f5ee;color:var(--teal)}.t-warn{background:#faeeda;color:var(--amber)}
+</style>
+</head>
+<body><div class="wrap">
+<h1>CJK-CTX 生成式问答复核报告 <span class="tag t-warn">v5 · 部分完成</span></h1>
+<p class="sub">2026-11-24 · 本地 Qwen2.5-0.5B-Instruct ONNX INT4 · 33 题真实古籍选择题 · 零 API / 零计费</p>
+
+<div class="callout"><b>一句话结论：</b>生成式层面前最关键的验证完成了——<b>先压缩再解码的文本，喂给 LLM 后逐题答案与原文 100% 一致（33/33）</b>。这从生成式角度证明无损链路不损伤下游。但受本机内存限制，更大样本与 logprob 消除偏置的复测未能稳定完成；报告对已完成与未完成部分做了明确区分。</div>
+
+<div class="hero">
+<div class="metric"><div class="lab">raw = restored 逐题一致</div><div class="val ok">33/33</div><div class="note">生成式层面的无损验证</div></div>
+<div class="metric"><div class="lab">encoded 与 raw 答案改变</div><div class="val warn">7/33</div><div class="note">压缩表示确实影响模型判断</div></div>
+<div class="metric"><div class="lab">本机可用内存（运行后）</div><div class="val bad">0.7–1.9 GB</div><div class="note">ONNX 初始化不稳定</div></div>
+<div class="metric"><div class="lab">模型 / 样本</div><div class="val">0.5B / 33</div><div class="note">Qwen2.5 INT4 · CPU</div></div>
+</div>
+
+<h2>1. 为什么做这一项</h2>
+<div class="card">
+<p>v2 用 BM25 抽取式检索作为"压缩掉不掉点"的代理指标，v3/v3.1 沿用。但代理指标回答不了一个根本问题：<b>把压缩文直接喂给真实 LLM，模型还能正确理解吗？</b>本轮用本地生成式模型复核。</p>
+<p>环境探查结果：无任何 API key、外网模型 API 不可达、无本地推理引擎。云服务虽有免密钥通道，但它是给前端应用设计的 SDK（需激活计费资源 + Origin 校验），不适合 Python 批量评测。最终采用 <b>onnxruntime + Qwen2.5-0.5B ONNX INT4</b>：零 API、零计费、任何人可复现。</p>
+</div>
+
+<h2>2. 实验设计</h2>
+<div class="card">
+<p><b>任务</b>：4 选 1 古籍填空（挖空句 + 4 个候选词，正确答案 + 3 个长度相近干扰项）。数据复用 v2 的 33 道题（8 部真实古籍，种子固定）。</p>
+<table><thead><tr><th>条件</th><th>上下文</th><th>验证什么</th></tr></thead><tbody>
+<tr><td>raw</td><td>原文挖空句</td><td>baseline</td></tr>
+<tr><td>restored</td><td>压缩→解码还原后的句子</td><td>无损链路在生成式层面是否成立</td></tr>
+<tr><td>encoded</td><td>压缩句 + 局部码字对照表</td><td>直接使用压缩上下文的可用性</td></tr>
+</tbody></table>
+<p class="small">encoded 必须给码字表：码字（假名/4字母）是模型训练时没见过的伪词，不给表等于让模型猜乱码，测的是"模型不懂码字"而非"压缩是否丢信息"。给表才是公平测试——代价是码字表本身占 prompt token。</p>
+</div>
+
+<h2>3. 已验证结果</h2>
+<div class="card">
+<table><thead><tr><th>指标</th><th>数值</th><th>解读</th></tr></thead><tbody>
+<tr><td>raw = restored 逐题一致</td><td class="ok">33/33 (100%)</td><td><b>核心结论</b>：生成式问答层面，无损解码对模型输出零影响</td></tr>
+<tr><td>raw 准确率</td><td>36.36%</td><td class="bad">不可信：模型 33 题中 24 次选 B，严重位置偏置</td></tr>
+<tr><td>encoded 准确率</td><td>30.30%</td><td class="warn">同样受偏置污染，仅作参考</td></tr>
+<tr><td>encoded vs raw 答案改变</td><td>7/33</td><td>压缩表示确实改变了模型判断，方向性信号</td></tr>
+</tbody></table>
+<div class="callout w"><b>必须诚实说明：</b>33 题中模型只输出 A（9 次）或 B（24 次），从不选 C/D；而正确答案分布是 A9/B6/C12/D6。这说明 0.5B 模型<b>没有在做阅读理解，而是在猜 B</b>。36.36% 是"猜 B 恰好命中 6 题"的假象，<b>不能当作生成式准确率发布</b>。唯一可靠的是 raw=restored 的一致性——因为它是同一输入字符串必然得到同一贪心输出，这个结论不依赖模型能力。</div>
+</div>
+
+<h2>4. 为消除偏置所做的改进（已实现，未全量跑完）</h2>
+<div class="card">
+<p>为得到可信的准确率，我把评测从"输出选项字母"改成 <b>logprob 打分</b>：把每个候选词填入句子，算补全后整句的平均 token log-probability，选最高的。这完全消除了位置偏置，且对原文/码字一视同仁。</p>
+<p>小样本冒烟（12 题）曾成功跑通，raw 与 restored 依然逐题一致，encoded 出现有意义的差异（部分题选对、部分选错）。但全量运行时本机内存不足，ONNX 会话反复 <code>bad allocation</code> 失败。</p>
+<pre>系统内存：12.79 GB 总量，运行时占用 87–94%，可用 0.7–1.9 GB 波动
+其他进程：WorkBuddy ×多实例、Doubao、ChatGPT、微信开发者工具、Weixin、Edge
+ONNX 加载需要连续 1GB+，多次尝试均未稳定成功</pre>
+<p class="small">我没有关闭用户的其他应用，也不伪造数字。已完成的实现保留在 <code>cjkctx/llm_gen.py</code>（含 <code>score_text</code> 分块 logsumexp、KV cache、vocab 屏蔽），内存充裕时可直接运行。</p>
+</div>
+
+<h2>5. 与 v2/v3 结论的关系</h2>
+<div class="card">
+<table><thead><tr><th>命题</th><th>v2/v3 抽取式</th><th>v5 生成式</th><th>结论</th></tr></thead><tbody>
+<tr><td>无损解码对下游零损伤</td><td>解码后 100% 回到 baseline</td><td class="ok">33/33 逐题一致</td><td>双重验证，确定成立</td></tr>
+<tr><td>压缩表示影响模型判断</td><td>multi4 掉 3.58 点</td><td>7/33 题答案改变（偏置污染）</td><td>方向一致，量化待复核</td></tr>
+<tr><td>码字形态的权衡</td><td>safe1 不掉点 / multi4 掉点</td><td>未测（内存限制）</td><td>待补</td></tr>
+</tbody></table>
+</div>
+
+<h2>6. 复现方法</h2>
+<div class="card">
+<p><b>依赖</b>：<code>pip install onnxruntime tokenizers tiktoken</code>（Python 3.13 有 wheel）。模型从 ModelScope 下载 Qwen2.5-0.5B-Instruct-ONNX 的 <code>model_q4f16.onnx</code>（461MB）到 <code>local_model/</code>，tokenizer 复用 <code>tokenizers/qwen.json</code>（Qwen2.5 全系列共享）。</p>
+<pre># 已成功的 letter 版（有位置偏置，仅供验证链路）
+from cjkctx.llm_gen import LocalQwen, evaluate
+llm = LocalQwen()
+r = evaluate("corpus", llm, codec_scheme="safe1", per_doc=12)
+
+# 消除偏置的 logprob 版（需内存充裕）
+# 将 evaluate 内打分切换为 llm.score_text()，见源码注释</pre>
+<p><b>建议</b>：在内存 8GB+ 空闲的机器上运行；若仍受偏置影响，换用 7B 模型（需对应 ONNX GGUF）可显著提升阅读理解能力。</p>
+</div>
+
+<div class="callout r"><b>局限声明</b>：① 0.5B 模型能力弱，letter 版准确率不可信；② 全量 logprob 版因本机内存不足未完成；③ multi4 方案的生成式对照未跑；④ 本报告不把任何未验证数字当作结论。完成的部分只有"生成式层面 raw=restored 严格一致"这一条，但它恰好是本项复核最核心的问题。</div>
+
+</div></body>
+</html>

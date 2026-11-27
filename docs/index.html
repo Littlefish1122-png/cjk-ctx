@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cjk-ctx 基准报告索引</title>
+<style>
+:root { --bg:#f7f7f5; --card:#fff; --ink:#242420; --muted:#6b6a63; --line:#e4e2dc;
+  --green:#0F6E56; --red:#A32D2D; --blue:#185FA5; }
+* { box-sizing:border-box }
+body { margin:0; background:var(--bg); color:var(--ink);
+  font:14px/1.6 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif }
+.wrap { max-width:1000px; margin:0 auto; padding:36px 20px 80px }
+h1 { font-size:24px; font-weight:600; margin:0 0 6px }
+h2 { font-size:17px; font-weight:600; margin:0 0 14px }
+.meta { color:var(--muted); font-size:13px; margin-bottom:26px }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px;
+  padding:22px 24px; margin-bottom:20px }
+.hero { border-left:4px solid var(--green) }
+.hero p { margin:8px 0 }
+table { width:100%; border-collapse:collapse; font-size:13px }
+th,td { padding:9px 10px; border-bottom:1px solid var(--line); text-align:left; vertical-align:middle }
+th { color:var(--muted); font-weight:500; font-size:12px }
+td.num,th.num { text-align:right; font-variant-numeric:tabular-nums }
+.pos { color:var(--green) } .neg { color:var(--red) }
+.good { color:var(--green) } .warn { color:#854F0B } .bad { color:var(--red) }
+.sub { color:var(--muted); font-size:12px; margin-top:2px }
+.tag { display:inline-block; font-size:11px; padding:1px 7px; border-radius:4px }
+.t-good { background:#E1F5EE; color:var(--green) }
+.t-info { background:#E6F1FB; color:var(--blue) }
+.t-warn { background:#FAEEDA; color:#854F0B }
+.note { color:var(--muted); font-size:12px; margin-top:12px }
+code { background:#f1efe8; padding:1px 5px; border-radius:4px; font-size:12px }
+a { color:var(--blue); text-decoration:none }
+a:hover { text-decoration:underline }
+ol.reports { margin:0; padding-left:22px }
+ol.reports li { margin-bottom:12px }
+ol.reports .desc { color:var(--muted); font-size:12.5px }
+</style></head><body><div class="wrap">
+
+<h1>cjk-ctx 基准报告索引</h1>
+<div class="meta">8 部真实古籍 / 127.9 万字 · 5 个 tokenizer · 300 题生成式复核 · 全部数据来自 <code>results/*.json</code></div>
+
+<div class="card hero">
+  <p><strong>一句话结论</strong>：能省 token 不等于能喂模型。<code>safe1</code>（305 词）在 GPT tokenizer 上省
+  <strong class="pos">12.7%</strong> token，生成式问答掉 <strong class="warn">3.0 点</strong>（p=0.12，不显著）；
+  <code>multi4</code>（3455 词）省 <strong class="pos">24.9%</strong>，但生成式掉 <strong class="bad">11.0 点</strong>（p&lt;0.0001）。
+  所有方案解码后与原文字节级一致。</p>
+  <p class="sub">默认用 <code>safe1</code>；<code>multi4</code> 只用于传输/存储；PUA 无论字符数多好看，真实 token 上是负收益，已弃用。</p>
+</div>
+
+<div class="card">
+  <h2>关键数字</h2>
+  <table>
+    <thead><tr><th>方案</th><th class="num">GPT token 变化</th><th class="num">生成式 QA 掉点</th><th>结论</th></tr></thead>
+    <tbody>
+      <tr><td><code>safe1</code> / 305 词 / 1-token</td><td class="num pos">−12.73%</td><td class="num">−3.00（p=0.12）</td><td><span class="tag t-good">可直接喂模型</span></td></tr>
+      <tr><td><code>multi4</code> / 3455 词 / 定长 4 字母</td><td class="num pos">−24.9%</td><td class="num bad">−11.00（p&lt;0.0001）</td><td><span class="tag t-warn">仅传输/存储</span></td></tr>
+      <tr><td>PUA 单字符映射</td><td class="num neg">+10.29%</td><td class="num bad">−3.58 点</td><td><span class="tag t-warn">已弃用</span></td></tr>
+    </tbody>
+  </table>
+  <div class="note">token 数为 tiktoken <code>o200k_base</code> 实测；QA 为 300 题生成式复核（v8 完整上下文口径）。</div>
+</div>
+
+<div class="card">
+  <h2>报告列表（按轮次）</h2>
+  <ol class="reports">
+    <li><a href="bench-v1-token.html">v1 · 真实语料 token 收益</a>
+      <div class="desc">8 部古籍替换样例语料，PUA 在真实 tokenizer 下翻车，<code>safe1</code> 首次转正。</div></li>
+    <li><a href="bench-v2-qa.html">v2 · 下游抽取式问答</a>
+      <div class="desc">压缩后的文本还能不能被检索问答：<code>safe1</code> 不掉点，PUA 掉 3.58 点。</div></li>
+    <li><a href="bench-v3-codes.html">v3 · 码字扩展到 3455 词</a>
+      <div class="desc">从 BPE 词表挖定长 4 字母的 1-token 码字，token 收益翻倍，检索精度开始下降。</div></li>
+    <li><a href="bench-v3-pareto.html">v3.1 · 规模-精度权衡曲线</a>
+      <div class="desc">扫 7 个词表规模 + 单字符参考点，sweet spot 1000 词（+16.13% 且不掉点），knee 在 1600。</div></li>
+    <li><a href="bench-v4-tokenizers.html">v4 · 五模型 tokenizer 验证</a>
+      <div class="desc">Qwen/GLM/DeepSeek 中文 token 密度更低，收益缩水但方向不变；PUA 全面弃用。</div></li>
+    <li><a href="bench-v5-gen-qa.html">v5 · 生成式填空复核（0.5B）</a>
+      <div class="desc">33 题 <code>restored</code> 与 <code>raw</code> 逐题答案一致；0.5B 位置偏置严重，letter 口径不可信，诚实标注。</div></li>
+    <li><a href="bench-v6-7b.html">v6 · 7B logprob 复核</a>
+      <div class="desc">换 Qwen2.5-7B Q2_K + llama.cpp，候选回填原位 + 逐 token 平均 logprob，彻底消除位置偏置。</div></li>
+    <li><a href="bench-v7-300q.html">v7 · 300 题复核（窗口口径）</a>
+      <div class="desc">扩到 300 题，<code>safe1</code> 掉 3.67 点（p=0.019），<code>multi4</code> 掉 13.00 点。</div></li>
+    <li><a href="bench-v8-300q-v6caliber.html">v8 · 300 题复核（v6 完整上下文口径）</a>
+      <div class="desc">改成 v6 口径后 <code>safe1</code> 掉 3.00 点、p=0.122 不显著；掉点主因是码字规模，不是“用了压缩”本身。</div></li>
+    <li><a href="leaderboard.html">Leaderboard · 综合榜单</a>
+      <div class="desc">把所有方案、所有 tokenizer 的收益与代价放到同一张表，供横向引用。</div></li>
+  </ol>
+</div>
+
+<div class="card">
+  <h2>复现方式</h2>
+  <p>所有报告由仓库内脚本从 <code>results/*.json</code> 生成，基准章节见
+  <a href="https://github.com/Littlefish1122-png/cjk-ctx/blob/main/BENCHMARK.md">BENCHMARK.md</a>。</p>
+  <p class="sub">零依赖即可复现 token 收益与无损往返；生成式问答需要 tiktoken + <code>llama.cpp</code> + 7B GGUF，属可选路径。</p>
+</div>
+
+</div></body></html>

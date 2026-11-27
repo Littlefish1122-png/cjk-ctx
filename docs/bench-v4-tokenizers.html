@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CJK-CTX 五模型 tokenizer 验证报告</title>
+<style>
+:root{--bg:#faf9f7;--card:#fff;--ink:#26215c;--mut:#5f5e5a;--line:#e6e4de;--pur:#534ab7;--teal:#0f6e56;--amber:#854f0b;--red:#a32d2d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65}
+.wrap{max-width:1080px;margin:0 auto;padding:40px 24px 80px}
+h1{font-size:30px;margin:0 0 6px;font-weight:600}h2{font-size:20px;margin:38px 0 14px;font-weight:600;border-left:4px solid var(--pur);padding-left:12px}
+.sub{color:var(--mut);font-size:14px;margin-bottom:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin:16px 0}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:20px 0}
+.metric{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.metric .lab{font-size:12px;color:var(--mut)}.metric .val{font-size:26px;font-weight:600;margin-top:4px}.metric .note{font-size:12px;color:var(--mut);margin-top:2px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin:12px 0}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:right}th:first-child,td:first-child{text-align:left}
+th{background:#f1efe8;font-weight:600}tr:nth-child(even) td{background:#fcfbfa}
+.pos{color:var(--teal);font-weight:600}.neg{color:var(--red);font-weight:600}.hl{background:#e1f5ee!important}
+.callout{border-left:4px solid var(--teal);background:#e1f5ee;padding:14px 18px;border-radius:0 10px 10px 0;margin:16px 0}
+.callout.warn{border-color:var(--amber);background:#faeeda}
+code{background:#f1efe8;padding:2px 6px;border-radius:4px;font-size:12px}
+.chartbox{position:relative;width:100%;height:360px;margin:12px 0}
+ul,ol{padding-left:22px}li{margin:6px 0}.small{font-size:12px;color:var(--mut)}
+.badge{display:inline-block;font-size:11px;padding:2px 8px;border-radius:10px;background:#eeedfe;color:var(--pur);margin-left:6px}
+</style>
+</head>
+<body><div class="wrap">
+<h1>CJK-CTX 五模型 tokenizer 验证报告 <span class="badge">v4</span></h1>
+<p class="sub">2026-11-24 · 8 部真实古籍 / 127.9 万字 · cl100k + o200k + Qwen2.5 + GLM-4 + DeepSeek-V3 五模型实测</p>
+
+<div class="hero">
+<div class="metric"><div class="lab">中文 token 密度 cl100k</div><div class="val">1.39</div><div class="note">token / 字</div></div>
+<div class="metric"><div class="lab">中文 token 密度 DeepSeek</div><div class="val">0.88</div><div class="note">国产模型效率更高 37%</div></div>
+<div class="metric"><div class="lab">multi4_5way 在 Qwen</div><div class="val pos">+14.87%</div><div class="note">净收益（含词表成本）</div></div>
+<div class="metric"><div class="lab">PUA 在 DeepSeek</div><div class="val neg">−23.91%</div><div class="note">彻底负收益</div></div>
+</div>
+
+<div class="callout"><b>一句话结论：</b>之前所有收益建立在 tiktoken 两个 tokenizer 上。加上三个国产模型后发现——<b>收益依然成立，但缩水约一半</b>（multi4 从 +24.86% → Qwen +15.57% / GLM +14.01% / DeepSeek +10.03%），因为国产 tokenizer 对中文更省 token，分母变小。PUA 在国产模型上全部转负，彻底弃用。这验证了 v1–v3 的核心方向正确，但数字必须按目标模型重报。</div>
+
+<h2>1. 关键发现：分母变了</h2>
+<div class="card">
+<p>国产 tokenizer 把中文压得更狠——同样 127.9 万字语料，各模型的原始 token 数差 1.6 倍：</p>
+<table><thead><tr><th>tokenizer</th><th>原文 token 总数</th><th>token/字密度</th><th>相对 cl100k</th></tr></thead><tbody>
+<tr><td>cl100k_base</td><td>1,781,308</td><td>1.3921</td><td>基准</td></tr>
+<tr><td>o200k_base</td><td>1,335,395</td><td>1.0431</td><td>−25%</td></tr>
+<tr><td>Qwen2.5</td><td>1,181,405</td><td>0.9231</td><td>−34%</td></tr>
+<tr><td>GLM-4</td><td>1,157,625</td><td>0.9044</td><td>−35%</td></tr>
+<tr><td>DeepSeek-V3</td><td>1,130,680</td><td>0.8835</td><td>−37%</td></tr>
+</tbody></table>
+<p class="small">含义：cl100k 下 1 个汉字≈1.39 token，国产模型下≈0.88 token。压缩能省的绝对空间被压小 37%，所以同样的码字方案，收益必然缩水。这是 tokenizer 效率的差异，不是压缩算法退步。</p>
+</div>
+
+<h2>2. 码字交集：DeepSeek 是唯一挑剔的模型</h2>
+<div class="card">
+<table><thead><tr><th>码字池</th><th>双 tiktoken 通用</th><th>五模型通用</th><th>失效数（模型）</th></tr></thead><tbody>
+<tr><td>单字符（假名/符号）</td><td>305</td><td>298</td><td>7（全部 DeepSeek）</td></tr>
+<tr><td>4 字母 BPE 码字</td><td>3,455</td><td>2,793</td><td>662（全部 DeepSeek）</td></tr>
+</tbody></table>
+<p>Qwen 和 GLM 对全部码字都判为 1 token，零失效；<b>只有 DeepSeek 拒绝约 19% 的 4 字母码字</b>（如 <code>abay</code> 在 DeepSeek 是 2 token，在 Qwen 是 1 token）。原因是各模型 BPE 词表不同，DeepSeek 没把这些串收录为单个 token。</p>
+<div class="callout warn"><b>反直觉发现：</b>筛掉失效码字后的 <b>multi4_5way 在 DeepSeek 上反而更优</b>——从 +10.03% 升到 +12.59%。因为被 DeepSeek 切开的码字会膨胀成 2 token，剔除它们虽然少了 662 个词（覆盖率降），但省下的膨胀 token 更多。这证明「跨模型通用码字」不是保守选择，而是对挑剔模型的优化。</div>
+</div>
+
+<h2>3. 五策略 × 五模型净收益全表</h2>
+<div class="card">
+<table><thead><tr><th>策略</th><th>词表</th><th>cl100k</th><th>o200k</th><th>Qwen</th><th>GLM</th><th>DeepSeek</th></tr></thead><tbody>
+<tr><td>PUA 4000</td><td>4000</td><td class="pos">+0.34%</td><td class="neg">−10.29%</td><td class="neg">−22.21%</td><td class="neg">−21.77%</td><td class="neg">−23.91%</td></tr>
+<tr><td>safe1 单字符</td><td>305</td><td class="pos">+12.73%</td><td class="pos">+10.81%</td><td class="pos">+7.72%</td><td class="pos">+7.12%</td><td class="pos">+6.63%</td></tr>
+<tr><td>safe1_5way</td><td>298</td><td class="pos">+12.65%</td><td class="pos">+10.71%</td><td class="pos">+7.65%</td><td class="pos">+7.06%</td><td class="pos">+6.77%</td></tr>
+<tr><td>multi4 四字母</td><td>3455</td><td class="pos">+24.86%</td><td class="pos">+20.37%</td><td class="pos">+15.57%</td><td class="pos">+14.01%</td><td class="pos">+10.03%</td></tr>
+<tr class="hl"><td>multi4_5way</td><td>2793</td><td class="pos">+23.76%</td><td class="pos">+19.57%</td><td class="pos">+14.87%</td><td class="pos">+13.37%</td><td class="pos">+12.59%</td></tr>
+</tbody></table>
+<p class="small">净收益 = (原文 token − 压缩后 token − 词表传输 token) / 原文 token。所有 5 策略 × 8 文档的编码均验证无损（40 次 decode(encode(x))==x 全通过）。</p>
+</div>
+
+<h2>4. 规模效应在国产模型上依旧成立</h2>
+<div class="card">
+<p>以 Qwen 为例，multi4_5way 的毛收益按文献规模分布——长文摊薄词表固定成本：</p>
+<table><thead><tr><th>文献</th><th>字数</th><th>Qwen 原文→压缩 token</th><th>毛收益</th></tr></thead><tbody>
+<tr><td>三命通会_四库本</td><td>462,490</td><td>431,986 → 339,369</td><td class="pos">+21.4%</td></tr>
+<tr><td>三命通会_通行本</td><td>310,372</td><td>288,675 → 232,860</td><td class="pos">+19.3%</td></tr>
+<tr><td>周易正义</td><td>288,017</td><td>263,237 → 237,310</td><td class="pos">+9.8%</td></tr>
+<tr><td>渊海子平</td><td>61,328</td><td>53,529 → 45,343</td><td class="pos">+15.3%</td></tr>
+<tr><td>滴天髓</td><td>17,607</td><td>15,747 → 13,795</td><td class="pos">+12.4%</td></tr>
+<tr><td>灵棋经</td><td>12,879</td><td>10,963 → 10,360</td><td class="pos">+5.5%</td></tr>
+</tbody></table>
+<p class="small">词表传输成本（Qwen）：safe1 约 2,168 token，multi4 约 20,446 token。短文（&lt;2 万字）在大词表下会被固定成本吃掉收益，与 v1–v3 结论一致。</p>
+</div>
+
+<h2>5. 产品决策更新</h2>
+<div class="card">
+<ol>
+<li><b>目标模型决定收益预期</b>：面向 GPT/Claude（cl100k/o200k）报 +15~25%；面向国产模型（Qwen/GLM/DeepSeek）报 +7~15%。基准必须注明目标 tokenizer，否则数字无意义。</li>
+<li><b>PUA 彻底弃用</b>：在 3 个国产模型上全部 −22% 以上，cl100k 也几乎归零。v1 的负面参照现在成了定论。</li>
+<li><b>跨模型分发一律用 5way 码字池</b>：Qwen/GLM 零差异，DeepSeek 反而更优。筛掉 662 个失效码字是净赚。</li>
+<li><b>默认配置</b>：传输/存储场景用 multi4_5way（2793 词）；RAG 直喂场景用 safe1_5way（298 词，配合 v3.1 的 1000 词甜点结论需再交叉验证）。</li>
+<li><b>盈亏平衡规模随模型上移</b>：国产模型 token 密度低，同样的词表成本需要更长文本摊薄。1~2 万字文献建议不用多字符码字。</li>
+</ol>
+</div>
+
+<h2>6. 方法与复现</h2>
+<div class="card">
+<p><b>tokenizer 来源</b>：Qwen2.5-7B-Instruct、GLM-4-9B-0414、DeepSeek-V3 的 <code>tokenizer.json</code>，经 hf-mirror 下载至 <code>tokenizers/</code>，用 <code>tokenizers</code> 0.23.3 加载；cl100k/o200k 用 tiktoken 0.14.0。</p>
+<p><b>计数口径</b>：<code>add_special_tokens=False</code>（HF）/ <code>disallowed_special=()</code>（tiktoken），不含 BOS/EOS；词表成本按 JSON 序列化后一次传输计。</p>
+<p><b>复现</b>：<code>from cjkctx.zh_bench import run; run("corpus", min_count=5)</code>（约 3 分钟）。</p>
+<p class="small"><b>局限</b>：本轮只测 token 数与无损性，未重测下游问答（v2/v3 的检索代理指标与 tokenizer 无关，结论沿用）；token 省不等于生成质量不掉点，仍需有 API key 时复核。码字交集基于这 3 个具体模型版本，模型升级后需重测。</p>
+</div>
+
+</div></body>
+</html>

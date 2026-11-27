@@ -141,7 +141,7 @@ top-3：两方案原文与还原均为 97.62%；压缩文 safe1 97.62%、PUA 94.
 - 下游会解码（传输/存储）→ multi4（+24.9%，解码无损，无掉点问题）
 - 直接喂检索器/模型（RAG）→ safe1（不掉点，+12.7% 仍可观）
 - PUA 任何场景弃用（token 亏、下游掉点）
-- 完整分析见 `../CJK-CTX码字扩展v3报告.html`
+- 完整分析见 `docs/bench-v3-codes.html`
 
 ## v3.1：帕累托权衡曲线（2026-11-23 收官）
 
@@ -164,7 +164,7 @@ top-3：两方案原文与还原均为 97.62%；压缩文 safe1 97.62%、PUA 94.
 | 4 字母 2800 | +20.59% | +17.14% | +2.39 | 8/8 |
 | 4 字母 3455 | +21.38% | +17.72% | +3.58 | 8/8 |
 
-- 数据：`results/pareto-v3.json`；报告：`../CJK-CTX权衡曲线v3报告.html`；脚本：`cjkctx/pareto.py`。
+- 数据：`results/pareto-v3.json`；报告：`docs/bench-v3-pareto.html`；脚本：`cjkctx/pareto.py`。
 - 复现：`from cjkctx.pareto import run; run("corpus", scales=[305,600,1000,1600,2200,2800,3455])`（约 10 分钟）。
 
 ### 关键读数
@@ -209,7 +209,7 @@ top-3：两方案原文与还原均为 97.62%；压缩文 safe1 97.62%、PUA 94.
 - multi4 方案的生成式对照未跑。
 - 不关闭用户其他应用、不伪造数字。完整实现与原始 letter 版数据已保留，内存充裕时可一键复现。
 
-详见 `../CJK-CTX生成式问答复核v5报告.html`、`results/qa-gen-safe1.json`、`cjkctx/llm_gen.py`。
+详见 `docs/bench-v5-gen-qa.html`、`results/qa-gen-safe1.json`、`cjkctx/llm_gen.py`。
 
 ## v6：7B logprob 复核（2026-11-24，按用户要求换模型）
 
@@ -233,7 +233,7 @@ top-3：两方案原文与还原均为 97.62%；压缩文 safe1 97.62%、PUA 94.
 - **最硬的结论**：两方案 `restored` 与 `raw` 逐题答案完全一致（33/33）。生成式层面确认无损解码零损伤，可跨版本复用。
 - encoded 条件掉点 12.12 点（safe1）/ 15.15 点（multi4），方向与此前抽取式掉点一致：压缩表示会改变模型判断，码字规模越大掉点越多。
 - 33 题抽样误差约 ±8 个百分点，准确率是方向性证据；不可当作榜单成绩。掉点的绝对数值仍需更大样本复核。
-- 数据：`results/qa-gen-7b-{safe1,multi4}.json`；报告：`../CJK-CTX生成式问答7B复核v6报告.html`。两轮合计约 45 分钟 CPU 时间。
+- 数据：`results/qa-gen-7b-{safe1,multi4}.json`；报告：`docs/bench-v6-7b.html`。两轮合计约 45 分钟 CPU 时间。
 
 ## v7：300 题大样本复核 encoded 掉点（2026-11-25）
 
@@ -272,7 +272,7 @@ raw 与码字方案无关只跑一次，两方案共用；一次加载模型跑�
   multi4 掉点 13.00 点，与 v6 的 15.15 点量级一致且区间全部为正。
 - **掉点主因是码字规模，不是「用了压缩」本身**：305 短语 vs 3455 短语掉点差 3.5 倍。
   小词表压缩对生成式几乎无损；大词表压缩必须解码回原文再喂模型。
-- 数据：`results/qa-gen-7b-300.json`；报告：`../CJK-CTX生成式问答300题复核v7报告.html`；
+- 数据：`results/qa-gen-7b-300.json`；报告：`docs/bench-v7-300q.html`；
   脚本 `run_qa_300.py`、`gen_300_report.py`。复现：`python run_qa_300.py --threads 8 --n 300 --window 10 --tail 8`。
 
 ## v8 完整上下文口径 × 300 题（与 v6 对齐，已完成）
@@ -313,7 +313,7 @@ safe1 −0.67 点（p=0.71）、multi4 −2.00 点（p=0.38）——**全部不�
 线程数（4→8）只改变 KV 容量与浮点累加顺序，不改变 logits 语义。v6↔v8 除口径一致外，
 题库/样本量/答案池均不同，属混合对照。
 
-- 数据：`results/qa-gen-7b-300-v6caliber.json`；报告：`../CJK-CTX生成式问答v6口径300题复核v8报告.html`；
+- 数据：`results/qa-gen-7b-300-v6caliber.json`；报告：`docs/bench-v8-300q-v6caliber.html`；
   脚本 `gen_v8_report.py`。复现：`python run_qa_300.py --threads 8 --ctx 256 --n 300 --window 0 --tail 16 --version v8 --out results/qa-gen-7b-300-v6caliber.json`。
 
 ## 榜单规则（供后来者对齐）
