@@ -448,5 +448,5 @@ n_ctx 提到 256 以容纳最长 137 token 的样本；无损抽样 76/76 通过
 4. ~~把实体规则外置为可贡献的领域词表~~ → **已完成**：5 个内置包（通用/命理/史学/招投标/法律）、
    CLI `domains`、MCP `cjk_domains`、环境变量覆盖、安全校验与 8 项测试；见 `CONTRIBUTING.md`。
 5. 语料扩到 137 部全库，按部类分层报告。
-6. ~~开源到 GitHub~~ → **已完成**：https://github.com/Littlefish1122-png/cjk-ctx ，
-   报告归档到 `docs/`（索引页 `docs/index.html`），`.gitignore` 已排除模型/词表/虚拟环境等大文件。
+6. 开源到 GitHub：本地仓库已就绪（3 个提交、74 个文件、4.9 MB），报告已归档到 `docs/`，
+   待推送后补仓库地址。
