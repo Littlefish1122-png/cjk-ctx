@@ -1,0 +1,1157 @@
+{
+  "corpus_dir": "corpus",
+  "docs": 8,
+  "total_chars": 1279491,
+  "tokenizers": [
+    "cl100k_base",
+    "o200k_base"
+  ],
+  "safe_symbol_count": 305,
+  "safe_symbols_removed_by_corpus": 7,
+  "multi_char_codes": {
+    "stats": {
+      "word_len": 4,
+      "raw_multi_codes": 3479,
+      "corpus_conflicts_removed": 24,
+      "usable_codes": 3455,
+      "tokenizers": 2,
+      "alphabet": "lower"
+    }
+  },
+  "raw_tokens": {
+    "cl100k_base": 1781237,
+    "o200k_base": 1334622
+  },
+  "strategies": {
+    "pua": {
+      "desc": "私用区码字 U+E000+，cl100k 下 3 token / o200k 下 2 token",
+      "capacity": 4000,
+      "phrases_learned": 4000,
+      "fit_seconds": 16.5423,
+      "encode_seconds": 2.0043,
+      "aggregate": {
+        "raw_chars": 1279491,
+        "coded_chars": 998440,
+        "char_savings": 0.2197,
+        "raw_tokens": {
+          "cl100k_base": 1781237,
+          "o200k_base": 1334622
+        },
+        "coded_tokens": {
+          "cl100k_base": 1752835,
+          "o200k_base": 1452773
+        },
+        "vocab_tokens_once": {
+          "cl100k_base": 22425,
+          "o200k_base": 19221
+        },
+        "net_tokens": {
+          "cl100k_base": 5977,
+          "o200k_base": -137372
+        },
+        "net_token_savings": {
+          "cl100k_base": 0.0034,
+          "o200k_base": -0.1029
+        }
+      },
+      "per_doc": [
+        {
+          "doc": "三命通会_四库本",
+          "raw_chars": 462490,
+          "coded_chars": 337179,
+          "char_ratio": 0.2709,
+          "raw_tokens": {
+            "cl100k_base": 688880,
+            "o200k_base": 507687
+          },
+          "coded_tokens": {
+            "cl100k_base": 664422,
+            "o200k_base": 547575
+          },
+          "token_ratio": {
+            "cl100k_base": 0.0355,
+            "o200k_base": -0.0786
+          },
+          "vocab_tokens": {
+            "cl100k_base": 22425,
+            "o200k_base": 19221
+          },
+          "net_tokens": {
+            "cl100k_base": 2033,
+            "o200k_base": -59109
+          },
+          "net_ratio": {
+            "cl100k_base": 0.003,
+            "o200k_base": -0.1164
+          },
+          "lossless": true
+        },
+        {
+          "doc": "三命通会_通行本",
+          "raw_chars": 310372,
+          "coded_chars": 233896,
+          "char_ratio": 0.2464,
+          "raw_tokens": {
+            "cl100k_base": 441769,
+            "o200k_base": 328847
+          },
+          "coded_tokens": {
+            "cl100k_base": 426328,
+            "o200k_base": 357933
+          },
+          "token_ratio": {
+            "cl100k_base": 0.035,
+            "o200k_base": -0.0884
+          },
+          "vocab_tokens": {
+            "cl100k_base": 22425,
+            "o200k_base": 19221
+          },
+          "net_tokens": {
+            "cl100k_base": -6984,
+            "o200k_base": -48307
+          },
+          "net_ratio": {
+            "cl100k_base": -0.0158,
+            "o200k_base": -0.1469
+          },
+          "lossless": true
+        },
+        {
+          "doc": "五行大义",
+          "raw_chars": 80362,
+          "coded_chars": 69878,
+          "char_ratio": 0.1305,
+          "raw_tokens": {
+            "cl100k_base": 108200,
+            "o200k_base": 83631
+          },
+          "coded_tokens": {
+            "cl100k_base": 111523,
+            "o200k_base": 91438
+          },
+          "token_ratio": {
+            "cl100k_base": -0.0307,
+            "o200k_base": -0.0934
+          },
+          "vocab_tokens": {
+            "cl100k_base": 22425,
+            "o200k_base": 19221
+          },
+          "net_tokens": {
+            "cl100k_base": -25748,
+            "o200k_base": -27028
+          },
+          "net_ratio": {
+            "cl100k_base": -0.238,
+            "o200k_base": -0.3232
+          },
+          "lossless": true
+        },
+        {
+          "doc": "周易_经传",
+          "raw_chars": 46436,
+          "coded_chars": 38363,
+          "char_ratio": 0.1739,
+          "raw_tokens": {
+            "cl100k_base": 57093,
+            "o200k_base": 44597
+          },
+          "coded_tokens": {
+            "cl100k_base": 56985,
+            "o200k_base": 48657
+          },
+          "token_ratio": {
+            "cl100k_base": 0.0019,
+            "o200k_base": -0.091
+          },
+          "vocab_tokens": {
+            "cl100k_base": 22425,
+            "o200k_base": 19221
+          },
+          "net_tokens": {
+            "cl100k_base": -22317,
+            "o200k_base": -23281
+          },
+          "net_ratio": {
+            "cl100k_base": -0.3909,
+            "o200k_base": -0.522
+          },
+          "lossless": true
+        },
+        {
+          "doc": "周易正义",
+          "raw_chars": 288017,
+          "coded_chars": 242962,
+          "char_ratio": 0.1564,
+          "raw_tokens": {
+            "cl100k_base": 365833,
+            "o200k_base": 281532
+          },
+          "coded_tokens": {
+            "cl100k_base": 374783,
+            "o200k_base": 309330
+          },
+          "token_ratio": {
+            "cl100k_base": -0.0245,
+            "o200k_base": -0.0987
+          },
+          "vocab_tokens": {
+            "cl100k_base": 22425,
+            "o200k_base": 19221
+          },
+          "net_tokens": {
+            "cl100k_base": -31375,
+            "o200k_base": -47019
+          },
+          "net_ratio": {
+            "cl100k_base": -0.0858,
+            "o200k_base": -0.167
+          },
+          "lossless": true
+        },
+        {
+          "doc": "渊海子平",
+          "raw_chars": 61328,
+          "coded_chars": 49780,
+          "char_ratio": 0.1883,
+          "raw_tokens": {
+            "cl100k_base": 81072,
+            "o200k_base": 59659
+          },
+          "coded_tokens": {
+            "cl100k_base": 79381,
+            "o200k_base": 65781
+          },
+          "token_ratio": {
+            "cl100k_base": 0.0209,
+            "o200k_base": -0.1026
+          },
+          "vocab_tokens": {
+            "cl100k_base": 22425,
+            "o200k_base": 19221
+          },
+          "net_tokens": {
+            "cl100k_base": -20734,
+            "o200k_base": -25343
+          },
+          "net_ratio": {
+            "cl100k_base": -0.2557,
+            "o200k_base": -0.4248
+          },
+          "lossless": true
+        },
+        {
+          "doc": "滴天髓",
+          "raw_chars": 17607,
+          "coded_chars": 14619,
+          "char_ratio": 0.1697,
+          "raw_tokens": {
+            "cl100k_base": 22177,
+            "o200k_base": 16680
+          },
+          "coded_tokens": {
+            "cl100k_base": 22988,
+            "o200k_base": 19152
+          },
+          "token_ratio": {
+            "cl100k_base": -0.0366,
+            "o200k_base": -0.1482
+          },
+          "vocab_tokens": {
+            "cl100k_base": 22425,
+            "o200k_base": 19221
+          },
+          "net_tokens": {
+            "cl100k_base": -23236,
+            "o200k_base": -21693
+          },
+          "net_ratio": {
+            "cl100k_base": -1.0478,
+            "o200k_base": -1.3005
+          },
+          "lossless": true
+        },
+        {
+          "doc": "灵棋经",
+          "raw_chars": 12879,
+          "coded_chars": 11763,
+          "char_ratio": 0.0867,
+          "raw_tokens": {
+            "cl100k_base": 16213,
+            "o200k_base": 11989
+          },
+          "coded_tokens": {
+            "cl100k_base": 16425,
+            "o200k_base": 12907
+          },
+          "token_ratio": {
+            "cl100k_base": -0.0131,
+            "o200k_base": -0.0766
+          },
+          "vocab_tokens": {
+            "cl100k_base": 22425,
+            "o200k_base": 19221
+          },
+          "net_tokens": {
+            "cl100k_base": -22637,
+            "o200k_base": -20139
+          },
+          "net_ratio": {
+            "cl100k_base": -1.3962,
+            "o200k_base": -1.6798
+          },
+          "lossless": true
+        }
+      ]
+    },
+    "pua_matched": {
+      "desc": "私用区码字，但词表规模与 safe1 相同（分离码字成本变量）",
+      "capacity": 305,
+      "phrases_learned": 305,
+      "fit_seconds": 15.4115,
+      "encode_seconds": 1.8498,
+      "aggregate": {
+        "raw_chars": 1279491,
+        "coded_chars": 1164865,
+        "char_savings": 0.0896,
+        "raw_tokens": {
+          "cl100k_base": 1781237,
+          "o200k_base": 1334622
+        },
+        "coded_tokens": {
+          "cl100k_base": 1768079,
+          "o200k_base": 1363251
+        },
+        "vocab_tokens_once": {
+          "cl100k_base": 1635,
+          "o200k_base": 1417
+        },
+        "net_tokens": {
+          "cl100k_base": 11523,
+          "o200k_base": -30046
+        },
+        "net_token_savings": {
+          "cl100k_base": 0.0065,
+          "o200k_base": -0.0225
+        }
+      },
+      "per_doc": [
+        {
+          "doc": "三命通会_四库本",
+          "raw_chars": 462490,
+          "coded_chars": 407193,
+          "char_ratio": 0.1196,
+          "raw_tokens": {
+            "cl100k_base": 688880,
+            "o200k_base": 507687
+          },
+          "coded_tokens": {
+            "cl100k_base": 676025,
+            "o200k_base": 515389
+          },
+          "token_ratio": {
+            "cl100k_base": 0.0187,
+            "o200k_base": -0.0152
+          },
+          "vocab_tokens": {
+            "cl100k_base": 1635,
+            "o200k_base": 1417
+          },
+          "net_tokens": {
+            "cl100k_base": 11220,
+            "o200k_base": -9119
+          },
+          "net_ratio": {
+            "cl100k_base": 0.0163,
+            "o200k_base": -0.018
+          },
+          "lossless": true
+        },
+        {
+          "doc": "三命通会_通行本",
+          "raw_chars": 310372,
+          "coded_chars": 279632,
+          "char_ratio": 0.099,
+          "raw_tokens": {
+            "cl100k_base": 441769,
+            "o200k_base": 328847
+          },
+          "coded_tokens": {
+            "cl100k_base": 436586,
+            "o200k_base": 337272
+          },
+          "token_ratio": {
+            "cl100k_base": 0.0117,
+            "o200k_base": -0.0256
+          },
+          "vocab_tokens": {
+            "cl100k_base": 1635,
+            "o200k_base": 1417
+          },
+          "net_tokens": {
+            "cl100k_base": 3548,
+            "o200k_base": -9842
+          },
+          "net_ratio": {
+            "cl100k_base": 0.008,
+            "o200k_base": -0.0299
+          },
+          "lossless": true
+        },
+        {
+          "doc": "五行大义",
+          "raw_chars": 80362,
+          "coded_chars": 77313,
+          "char_ratio": 0.0379,
+          "raw_tokens": {
+            "cl100k_base": 108200,
+            "o200k_base": 83631
+          },
+          "coded_tokens": {
+            "cl100k_base": 109570,
+            "o200k_base": 85528
+          },
+          "token_ratio": {
+            "cl100k_base": -0.0127,
+            "o200k_base": -0.0227
+          },
+          "vocab_tokens": {
+            "cl100k_base": 1635,
+            "o200k_base": 1417
+          },
+          "net_tokens": {
+            "cl100k_base": -3005,
+            "o200k_base": -3314
+          },
+          "net_ratio": {
+            "cl100k_base": -0.0278,
+            "o200k_base": -0.0396
+          },
+          "lossless": true
+        },
+        {
+          "doc": "周易_经传",
+          "raw_chars": 46436,
+          "coded_chars": 44103,
+          "char_ratio": 0.0502,
+          "raw_tokens": {
+            "cl100k_base": 57093,
+            "o200k_base": 44597
+          },
+          "coded_tokens": {
+            "cl100k_base": 57162,
+            "o200k_base": 45492
+          },
+          "token_ratio": {
+            "cl100k_base": -0.0012,
+            "o200k_base": -0.0201
+          },
+          "vocab_tokens": {
+            "cl100k_base": 1635,
+            "o200k_base": 1417
+          },
+          "net_tokens": {
+            "cl100k_base": -1704,
+            "o200k_base": -2312
+          },
+          "net_ratio": {
+            "cl100k_base": -0.0298,
+            "o200k_base": -0.0518
+          },
+          "lossless": true
+        },
+        {
+          "doc": "周易正义",
+          "raw_chars": 288017,
+          "coded_chars": 270675,
+          "char_ratio": 0.0602,
+          "raw_tokens": {
+            "cl100k_base": 365833,
+            "o200k_base": 281532
+          },
+          "coded_tokens": {
+            "cl100k_base": 369394,
+            "o200k_base": 288514
+          },
+          "token_ratio": {
+            "cl100k_base": -0.0097,
+            "o200k_base": -0.0248
+          },
+          "vocab_tokens": {
+            "cl100k_base": 1635,
+            "o200k_base": 1417
+          },
+          "net_tokens": {
+            "cl100k_base": -5196,
+            "o200k_base": -8399
+          },
+          "net_ratio": {
+            "cl100k_base": -0.0142,
+            "o200k_base": -0.0298
+          },
+          "lossless": true
+        },
+        {
+          "doc": "渊海子平",
+          "raw_chars": 61328,
+          "coded_chars": 57012,
+          "char_ratio": 0.0704,
+          "raw_tokens": {
+            "cl100k_base": 81072,
+            "o200k_base": 59659
+          },
+          "coded_tokens": {
+            "cl100k_base": 80505,
+            "o200k_base": 61356
+          },
+          "token_ratio": {
+            "cl100k_base": 0.007,
+            "o200k_base": -0.0284
+          },
+          "vocab_tokens": {
+            "cl100k_base": 1635,
+            "o200k_base": 1417
+          },
+          "net_tokens": {
+            "cl100k_base": -1068,
+            "o200k_base": -3114
+          },
+          "net_ratio": {
+            "cl100k_base": -0.0132,
+            "o200k_base": -0.0522
+          },
+          "lossless": true
+        },
+        {
+          "doc": "滴天髓",
+          "raw_chars": 17607,
+          "coded_chars": 16484,
+          "char_ratio": 0.0638,
+          "raw_tokens": {
+            "cl100k_base": 22177,
+            "o200k_base": 16680
+          },
+          "coded_tokens": {
+            "cl100k_base": 22500,
+            "o200k_base": 17417
+          },
+          "token_ratio": {
+            "cl100k_base": -0.0146,
+            "o200k_base": -0.0442
+          },
+          "vocab_tokens": {
+            "cl100k_base": 1635,
+            "o200k_base": 1417
+          },
+          "net_tokens": {
+            "cl100k_base": -1958,
+            "o200k_base": -2154
+          },
+          "net_ratio": {
+            "cl100k_base": -0.0883,
+            "o200k_base": -0.1291
+          },
+          "lossless": true
+        },
+        {
+          "doc": "灵棋经",
+          "raw_chars": 12879,
+          "coded_chars": 12453,
+          "char_ratio": 0.0331,
+          "raw_tokens": {
+            "cl100k_base": 16213,
+            "o200k_base": 11989
+          },
+          "coded_tokens": {
+            "cl100k_base": 16337,
+            "o200k_base": 12283
+          },
+          "token_ratio": {
+            "cl100k_base": -0.0076,
+            "o200k_base": -0.0245
+          },
+          "vocab_tokens": {
+            "cl100k_base": 1635,
+            "o200k_base": 1417
+          },
+          "net_tokens": {
+            "cl100k_base": -1759,
+            "o200k_base": -1711
+          },
+          "net_ratio": {
+            "cl100k_base": -0.1085,
+            "o200k_base": -0.1427
+          },
+          "lossless": true
+        }
+      ]
+    },
+    "safe1": {
+      "desc": "双 tokenizer 通用 1-token 符号，容量受限于码字表",
+      "capacity": 305,
+      "phrases_learned": 305,
+      "fit_seconds": 15.3767,
+      "encode_seconds": 3.0148,
+      "aggregate": {
+        "raw_chars": 1279491,
+        "coded_chars": 1164865,
+        "char_savings": 0.0896,
+        "raw_tokens": {
+          "cl100k_base": 1781237,
+          "o200k_base": 1334622
+        },
+        "coded_tokens": {
+          "cl100k_base": 1551961,
+          "o200k_base": 1187987
+        },
+        "vocab_tokens_once": {
+          "cl100k_base": 2547,
+          "o200k_base": 2330
+        },
+        "net_tokens": {
+          "cl100k_base": 226729,
+          "o200k_base": 144305
+        },
+        "net_token_savings": {
+          "cl100k_base": 0.1273,
+          "o200k_base": 0.1081
+        }
+      },
+      "per_doc": [
+        {
+          "doc": "三命通会_四库本",
+          "raw_chars": 462490,
+          "coded_chars": 407193,
+          "char_ratio": 0.1196,
+          "raw_tokens": {
+            "cl100k_base": 688880,
+            "o200k_base": 507687
+          },
+          "coded_tokens": {
+            "cl100k_base": 567330,
+            "o200k_base": 426841
+          },
+          "token_ratio": {
+            "cl100k_base": 0.1764,
+            "o200k_base": 0.1592
+          },
+          "vocab_tokens": {
+            "cl100k_base": 2547,
+            "o200k_base": 2330
+          },
+          "net_tokens": {
+            "cl100k_base": 119003,
+            "o200k_base": 78516
+          },
+          "net_ratio": {
+            "cl100k_base": 0.1727,
+            "o200k_base": 0.1547
+          },
+          "lossless": true
+        },
+        {
+          "doc": "三命通会_通行本",
+          "raw_chars": 310372,
+          "coded_chars": 279632,
+          "char_ratio": 0.099,
+          "raw_tokens": {
+            "cl100k_base": 441769,
+            "o200k_base": 328847
+          },
+          "coded_tokens": {
+            "cl100k_base": 378888,
+            "o200k_base": 289238
+          },
+          "token_ratio": {
+            "cl100k_base": 0.1423,
+            "o200k_base": 0.1204
+          },
+          "vocab_tokens": {
+            "cl100k_base": 2547,
+            "o200k_base": 2330
+          },
+          "net_tokens": {
+            "cl100k_base": 60334,
+            "o200k_base": 37279
+          },
+          "net_ratio": {
+            "cl100k_base": 0.1366,
+            "o200k_base": 0.1134
+          },
+          "lossless": true
+        },
+        {
+          "doc": "五行大义",
+          "raw_chars": 80362,
+          "coded_chars": 77313,
+          "char_ratio": 0.0379,
+          "raw_tokens": {
+            "cl100k_base": 108200,
+            "o200k_base": 83631
+          },
+          "coded_tokens": {
+            "cl100k_base": 103709,
+            "o200k_base": 80852
+          },
+          "token_ratio": {
+            "cl100k_base": 0.0415,
+            "o200k_base": 0.0332
+          },
+          "vocab_tokens": {
+            "cl100k_base": 2547,
+            "o200k_base": 2330
+          },
+          "net_tokens": {
+            "cl100k_base": 1944,
+            "o200k_base": 449
+          },
+          "net_ratio": {
+            "cl100k_base": 0.018,
+            "o200k_base": 0.0054
+          },
+          "lossless": true
+        },
+        {
+          "doc": "周易_经传",
+          "raw_chars": 46436,
+          "coded_chars": 44103,
+          "char_ratio": 0.0502,
+          "raw_tokens": {
+            "cl100k_base": 57093,
+            "o200k_base": 44597
+          },
+          "coded_tokens": {
+            "cl100k_base": 53497,
+            "o200k_base": 42469
+          },
+          "token_ratio": {
+            "cl100k_base": 0.063,
+            "o200k_base": 0.0477
+          },
+          "vocab_tokens": {
+            "cl100k_base": 2547,
+            "o200k_base": 2330
+          },
+          "net_tokens": {
+            "cl100k_base": 1049,
+            "o200k_base": -202
+          },
+          "net_ratio": {
+            "cl100k_base": 0.0184,
+            "o200k_base": -0.0045
+          },
+          "lossless": true
+        },
+        {
+          "doc": "周易正义",
+          "raw_chars": 288017,
+          "coded_chars": 270675,
+          "char_ratio": 0.0602,
+          "raw_tokens": {
+            "cl100k_base": 365833,
+            "o200k_base": 281532
+          },
+          "coded_tokens": {
+            "cl100k_base": 340455,
+            "o200k_base": 266636
+          },
+          "token_ratio": {
+            "cl100k_base": 0.0694,
+            "o200k_base": 0.0529
+          },
+          "vocab_tokens": {
+            "cl100k_base": 2547,
+            "o200k_base": 2330
+          },
+          "net_tokens": {
+            "cl100k_base": 22831,
+            "o200k_base": 12566
+          },
+          "net_ratio": {
+            "cl100k_base": 0.0624,
+            "o200k_base": 0.0446
+          },
+          "lossless": true
+        },
+        {
+          "doc": "渊海子平",
+          "raw_chars": 61328,
+          "coded_chars": 57012,
+          "char_ratio": 0.0704,
+          "raw_tokens": {
+            "cl100k_base": 81072,
+            "o200k_base": 59659
+          },
+          "coded_tokens": {
+            "cl100k_base": 72250,
+            "o200k_base": 54707
+          },
+          "token_ratio": {
+            "cl100k_base": 0.1088,
+            "o200k_base": 0.083
+          },
+          "vocab_tokens": {
+            "cl100k_base": 2547,
+            "o200k_base": 2330
+          },
+          "net_tokens": {
+            "cl100k_base": 6275,
+            "o200k_base": 2622
+          },
+          "net_ratio": {
+            "cl100k_base": 0.0774,
+            "o200k_base": 0.0439
+          },
+          "lossless": true
+        },
+        {
+          "doc": "滴天髓",
+          "raw_chars": 17607,
+          "coded_chars": 16484,
+          "char_ratio": 0.0638,
+          "raw_tokens": {
+            "cl100k_base": 22177,
+            "o200k_base": 16680
+          },
+          "coded_tokens": {
+            "cl100k_base": 20346,
+            "o200k_base": 15620
+          },
+          "token_ratio": {
+            "cl100k_base": 0.0826,
+            "o200k_base": 0.0635
+          },
+          "vocab_tokens": {
+            "cl100k_base": 2547,
+            "o200k_base": 2330
+          },
+          "net_tokens": {
+            "cl100k_base": -716,
+            "o200k_base": -1270
+          },
+          "net_ratio": {
+            "cl100k_base": -0.0323,
+            "o200k_base": -0.0761
+          },
+          "lossless": true
+        },
+        {
+          "doc": "灵棋经",
+          "raw_chars": 12879,
+          "coded_chars": 12453,
+          "char_ratio": 0.0331,
+          "raw_tokens": {
+            "cl100k_base": 16213,
+            "o200k_base": 11989
+          },
+          "coded_tokens": {
+            "cl100k_base": 15486,
+            "o200k_base": 11624
+          },
+          "token_ratio": {
+            "cl100k_base": 0.0448,
+            "o200k_base": 0.0304
+          },
+          "vocab_tokens": {
+            "cl100k_base": 2547,
+            "o200k_base": 2330
+          },
+          "net_tokens": {
+            "cl100k_base": -1820,
+            "o200k_base": -1965
+          },
+          "net_ratio": {
+            "cl100k_base": -0.1123,
+            "o200k_base": -0.1639
+          },
+          "lossless": true
+        }
+      ]
+    },
+    "multi4": {
+      "desc": "定长 4 字母 BPE 1-token 码字，容量约 3400（字符数反增但 token 大省）",
+      "capacity": 3455,
+      "phrases_learned": 3455,
+      "fit_seconds": 21.5895,
+      "encode_seconds": 5.0285,
+      "aggregate": {
+        "raw_chars": 1279491,
+        "coded_chars": 1699998,
+        "char_savings": -0.3287,
+        "raw_tokens": {
+          "cl100k_base": 1781237,
+          "o200k_base": 1334622
+        },
+        "coded_tokens": {
+          "cl100k_base": 1308727,
+          "o200k_base": 1035765
+        },
+        "vocab_tokens_once": {
+          "cl100k_base": 29711,
+          "o200k_base": 26948
+        },
+        "net_tokens": {
+          "cl100k_base": 442799,
+          "o200k_base": 271909
+        },
+        "net_token_savings": {
+          "cl100k_base": 0.2486,
+          "o200k_base": 0.2037
+        }
+      },
+      "per_doc": [
+        {
+          "doc": "三命通会_四库本",
+          "raw_chars": 462490,
+          "coded_chars": 654776,
+          "char_ratio": -0.4158,
+          "raw_tokens": {
+            "cl100k_base": 688880,
+            "o200k_base": 507687
+          },
+          "coded_tokens": {
+            "cl100k_base": 464453,
+            "o200k_base": 362342
+          },
+          "token_ratio": {
+            "cl100k_base": 0.3258,
+            "o200k_base": 0.2863
+          },
+          "vocab_tokens": {
+            "cl100k_base": 29711,
+            "o200k_base": 26948
+          },
+          "net_tokens": {
+            "cl100k_base": 194716,
+            "o200k_base": 118397
+          },
+          "net_ratio": {
+            "cl100k_base": 0.2827,
+            "o200k_base": 0.2332
+          },
+          "lossless": true
+        },
+        {
+          "doc": "三命通会_通行本",
+          "raw_chars": 310372,
+          "coded_chars": 421317,
+          "char_ratio": -0.3575,
+          "raw_tokens": {
+            "cl100k_base": 441769,
+            "o200k_base": 328847
+          },
+          "coded_tokens": {
+            "cl100k_base": 308668,
+            "o200k_base": 245600
+          },
+          "token_ratio": {
+            "cl100k_base": 0.3013,
+            "o200k_base": 0.2531
+          },
+          "vocab_tokens": {
+            "cl100k_base": 29711,
+            "o200k_base": 26948
+          },
+          "net_tokens": {
+            "cl100k_base": 103390,
+            "o200k_base": 56299
+          },
+          "net_ratio": {
+            "cl100k_base": 0.234,
+            "o200k_base": 0.1712
+          },
+          "lossless": true
+        },
+        {
+          "doc": "五行大义",
+          "raw_chars": 80362,
+          "coded_chars": 97352,
+          "char_ratio": -0.2114,
+          "raw_tokens": {
+            "cl100k_base": 108200,
+            "o200k_base": 83631
+          },
+          "coded_tokens": {
+            "cl100k_base": 93703,
+            "o200k_base": 74375
+          },
+          "token_ratio": {
+            "cl100k_base": 0.134,
+            "o200k_base": 0.1107
+          },
+          "vocab_tokens": {
+            "cl100k_base": 29711,
+            "o200k_base": 26948
+          },
+          "net_tokens": {
+            "cl100k_base": -15214,
+            "o200k_base": -17692
+          },
+          "net_ratio": {
+            "cl100k_base": -0.1406,
+            "o200k_base": -0.2115
+          },
+          "lossless": true
+        },
+        {
+          "doc": "周易_经传",
+          "raw_chars": 46436,
+          "coded_chars": 56668,
+          "char_ratio": -0.2203,
+          "raw_tokens": {
+            "cl100k_base": 57093,
+            "o200k_base": 44597
+          },
+          "coded_tokens": {
+            "cl100k_base": 45435,
+            "o200k_base": 37341
+          },
+          "token_ratio": {
+            "cl100k_base": 0.2042,
+            "o200k_base": 0.1627
+          },
+          "vocab_tokens": {
+            "cl100k_base": 29711,
+            "o200k_base": 26948
+          },
+          "net_tokens": {
+            "cl100k_base": -18053,
+            "o200k_base": -19692
+          },
+          "net_ratio": {
+            "cl100k_base": -0.3162,
+            "o200k_base": -0.4416
+          },
+          "lossless": true
+        },
+        {
+          "doc": "周易正义",
+          "raw_chars": 288017,
+          "coded_chars": 353034,
+          "char_ratio": -0.2257,
+          "raw_tokens": {
+            "cl100k_base": 365833,
+            "o200k_base": 281532
+          },
+          "coded_tokens": {
+            "cl100k_base": 303660,
+            "o200k_base": 243149
+          },
+          "token_ratio": {
+            "cl100k_base": 0.1699,
+            "o200k_base": 0.1363
+          },
+          "vocab_tokens": {
+            "cl100k_base": 29711,
+            "o200k_base": 26948
+          },
+          "net_tokens": {
+            "cl100k_base": 32462,
+            "o200k_base": 11435
+          },
+          "net_ratio": {
+            "cl100k_base": 0.0887,
+            "o200k_base": 0.0406
+          },
+          "lossless": true
+        },
+        {
+          "doc": "渊海子平",
+          "raw_chars": 61328,
+          "coded_chars": 79494,
+          "char_ratio": -0.2962,
+          "raw_tokens": {
+            "cl100k_base": 81072,
+            "o200k_base": 59659
+          },
+          "coded_tokens": {
+            "cl100k_base": 60454,
+            "o200k_base": 47747
+          },
+          "token_ratio": {
+            "cl100k_base": 0.2543,
+            "o200k_base": 0.1997
+          },
+          "vocab_tokens": {
+            "cl100k_base": 29711,
+            "o200k_base": 26948
+          },
+          "net_tokens": {
+            "cl100k_base": -9093,
+            "o200k_base": -15036
+          },
+          "net_ratio": {
+            "cl100k_base": -0.1122,
+            "o200k_base": -0.252
+          },
+          "lossless": true
+        },
+        {
+          "doc": "滴天髓",
+          "raw_chars": 17607,
+          "coded_chars": 22821,
+          "char_ratio": -0.2961,
+          "raw_tokens": {
+            "cl100k_base": 22177,
+            "o200k_base": 16680
+          },
+          "coded_tokens": {
+            "cl100k_base": 17744,
+            "o200k_base": 14112
+          },
+          "token_ratio": {
+            "cl100k_base": 0.1999,
+            "o200k_base": 0.154
+          },
+          "vocab_tokens": {
+            "cl100k_base": 29711,
+            "o200k_base": 26948
+          },
+          "net_tokens": {
+            "cl100k_base": -25278,
+            "o200k_base": -24380
+          },
+          "net_ratio": {
+            "cl100k_base": -1.1398,
+            "o200k_base": -1.4616
+          },
+          "lossless": true
+        },
+        {
+          "doc": "灵棋经",
+          "raw_chars": 12879,
+          "coded_chars": 14536,
+          "char_ratio": -0.1287,
+          "raw_tokens": {
+            "cl100k_base": 16213,
+            "o200k_base": 11989
+          },
+          "coded_tokens": {
+            "cl100k_base": 14610,
+            "o200k_base": 11099
+          },
+          "token_ratio": {
+            "cl100k_base": 0.0989,
+            "o200k_base": 0.0742
+          },
+          "vocab_tokens": {
+            "cl100k_base": 29711,
+            "o200k_base": 26948
+          },
+          "net_tokens": {
+            "cl100k_base": -28108,
+            "o200k_base": -26058
+          },
+          "net_ratio": {
+            "cl100k_base": -1.7337,
+            "o200k_base": -2.1735
+          },
+          "lossless": true
+        }
+      ]
+    }
+  },
+  "graph": null,
+  "note": "字符压缩率 ≠ token 节省率。私用区码字在 cl100k 为 3 token，1-token 码字才是真实节省；词表传输成本已计入净收益。"
+}

@@ -1,0 +1,7240 @@
+{
+  "version": "v8",
+  "n_items": 300,
+  "seed": 42,
+  "model": "Qwen2.5-7B-Instruct GGUF Q2_K (llama.cpp, CPU)",
+  "threads": 8,
+  "window": 0,
+  "tail": 16,
+  "task": "4 选 1 填空（无位置偏置 logprob 打分）",
+  "conditions": {
+    "raw": {
+      "correct": 245,
+      "n": 300,
+      "accuracy": 0.8167,
+      "samples": [
+        {
+          "id": "三命通会_四库本#0000",
+          "gold": "历志",
+          "picked": "历志",
+          "correct": true,
+          "score_gold": -3.057,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0001",
+          "gold": "夜及水恶",
+          "picked": "者宜补其",
+          "correct": false,
+          "score_gold": -8.084,
+          "margin": 0.32
+        },
+        {
+          "id": "三命通会_四库本#0002",
+          "gold": "有风冲",
+          "picked": "有风冲",
+          "correct": true,
+          "score_gold": -6.002,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0003",
+          "gold": "者至",
+          "picked": "者至",
+          "correct": true,
+          "score_gold": -4.532,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0004",
+          "gold": "知其故因偏览",
+          "picked": "知其故因偏览",
+          "correct": true,
+          "score_gold": -5.011,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0005",
+          "gold": "有福气贵神扶",
+          "picked": "四柱俱无可用",
+          "correct": false,
+          "score_gold": -5.965,
+          "margin": 0.078
+        },
+        {
+          "id": "三命通会_四库本#0006",
+          "gold": "甲申",
+          "picked": "甲申",
+          "correct": true,
+          "score_gold": -4.802,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0007",
+          "gold": "力莫",
+          "picked": "力莫",
+          "correct": true,
+          "score_gold": -6.346,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0008",
+          "gold": "为财内",
+          "picked": "为财内",
+          "correct": true,
+          "score_gold": -4.888,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0009",
+          "gold": "谁信子申更主",
+          "picked": "谁信子申更主",
+          "correct": true,
+          "score_gold": -6.826,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0010",
+          "gold": "寅时刑合格中",
+          "picked": "有福气贵神扶",
+          "correct": false,
+          "score_gold": -8.262,
+          "margin": 1.044
+        },
+        {
+          "id": "三命通会_四库本#0011",
+          "gold": "吉变凶化煞为",
+          "picked": "吉变凶化煞为",
+          "correct": true,
+          "score_gold": -5.861,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0012",
+          "gold": "皆为福",
+          "picked": "皆为福",
+          "correct": true,
+          "score_gold": -5.133,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0013",
+          "gold": "酉地为木困金",
+          "picked": "酉地为木困金",
+          "correct": true,
+          "score_gold": -4.892,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0014",
+          "gold": "最紧",
+          "picked": "之行",
+          "correct": false,
+          "score_gold": -5.921,
+          "margin": 0.083
+        },
+        {
+          "id": "三命通会_四库本#0015",
+          "gold": "辛辛乙互换",
+          "picked": "辛辛乙互换",
+          "correct": true,
+          "score_gold": -6.092,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0016",
+          "gold": "化之类谓",
+          "picked": "化之类谓",
+          "correct": true,
+          "score_gold": -3.799,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0017",
+          "gold": "加临三",
+          "picked": "加临三",
+          "correct": true,
+          "score_gold": -6.786,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0018",
+          "gold": "夭折",
+          "picked": "夭折",
+          "correct": true,
+          "score_gold": -6.139,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0019",
+          "gold": "也反",
+          "picked": "也反",
+          "correct": true,
+          "score_gold": -6.049,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0020",
+          "gold": "戊午宇文",
+          "picked": "戊午宇文",
+          "correct": true,
+          "score_gold": -4.555,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0021",
+          "gold": "子王",
+          "picked": "子王",
+          "correct": true,
+          "score_gold": -5.913,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0022",
+          "gold": "月通金",
+          "picked": "一中一",
+          "correct": false,
+          "score_gold": -7.431,
+          "margin": 0.128
+        },
+        {
+          "id": "三命通会_四库本#0023",
+          "gold": "元戎",
+          "picked": "元戎",
+          "correct": true,
+          "score_gold": -2.788,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0024",
+          "gold": "巨商晚贫",
+          "picked": "湿土能润",
+          "correct": false,
+          "score_gold": -5.958,
+          "margin": 0.146
+        },
+        {
+          "id": "三命通会_四库本#0025",
+          "gold": "子魁罡行",
+          "picked": "大亨以正",
+          "correct": false,
+          "score_gold": -7.458,
+          "margin": 0.181
+        },
+        {
+          "id": "三命通会_四库本#0026",
+          "gold": "旺吉寅",
+          "picked": "旺吉寅",
+          "correct": true,
+          "score_gold": -4.886,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0027",
+          "gold": "土正",
+          "picked": "土正",
+          "correct": true,
+          "score_gold": -5.363,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0028",
+          "gold": "申辛丑",
+          "picked": "申辛丑",
+          "correct": true,
+          "score_gold": -4.185,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0029",
+          "gold": "亥太守乙",
+          "picked": "亥太守乙",
+          "correct": true,
+          "score_gold": -5.048,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0030",
+          "gold": "通金水",
+          "picked": "十有九",
+          "correct": false,
+          "score_gold": -8.036,
+          "margin": 0.93
+        },
+        {
+          "id": "三命通会_四库本#0031",
+          "gold": "丙辰时柱",
+          "picked": "丙辰时柱",
+          "correct": true,
+          "score_gold": -7.125,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0032",
+          "gold": "不死见辛",
+          "picked": "不死见辛",
+          "correct": true,
+          "score_gold": -3.278,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0033",
+          "gold": "木赞助",
+          "picked": "度四分",
+          "correct": false,
+          "score_gold": -8.413,
+          "margin": 0.219
+        },
+        {
+          "id": "三命通会_四库本#0034",
+          "gold": "有物明",
+          "picked": "月通金",
+          "correct": false,
+          "score_gold": -8.109,
+          "margin": 0.191
+        },
+        {
+          "id": "三命通会_四库本#0035",
+          "gold": "外拱者申辰",
+          "picked": "外拱者申辰",
+          "correct": true,
+          "score_gold": -4.449,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0036",
+          "gold": "其八九",
+          "picked": "其八九",
+          "correct": true,
+          "score_gold": -5.073,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0037",
+          "gold": "同处恐",
+          "picked": "同处恐",
+          "correct": true,
+          "score_gold": -6.93,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0038",
+          "gold": "忌篇云四柱伤",
+          "picked": "忌篇云四柱伤",
+          "correct": true,
+          "score_gold": -5.525,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0039",
+          "gold": "忽死或危",
+          "picked": "月盈则食",
+          "correct": false,
+          "score_gold": -7.684,
+          "margin": 0.22
+        },
+        {
+          "id": "三命通会_四库本#0040",
+          "gold": "星资助富拟陶",
+          "picked": "星资助富拟陶",
+          "correct": true,
+          "score_gold": -6.893,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0041",
+          "gold": "林三奇在",
+          "picked": "林三奇在",
+          "correct": true,
+          "score_gold": -5.049,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0000",
+          "gold": "高寥廓",
+          "picked": "高寥廓",
+          "correct": true,
+          "score_gold": -4.487,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0001",
+          "gold": "喜火及",
+          "picked": "喜火及",
+          "correct": true,
+          "score_gold": -5.713,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0002",
+          "gold": "自病",
+          "picked": "自病",
+          "correct": true,
+          "score_gold": -4.083,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0003",
+          "gold": "水解救",
+          "picked": "水解救",
+          "correct": true,
+          "score_gold": -4.749,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0004",
+          "gold": "忌冲",
+          "picked": "忌冲",
+          "correct": true,
+          "score_gold": -5.455,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0005",
+          "gold": "白水",
+          "picked": "白水",
+          "correct": true,
+          "score_gold": -4.997,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0006",
+          "gold": "元疏通",
+          "picked": "功名之",
+          "correct": false,
+          "score_gold": -8.252,
+          "margin": 1.975
+        },
+        {
+          "id": "三命通会_通行本#0007",
+          "gold": "怕子寅",
+          "picked": "九二体",
+          "correct": false,
+          "score_gold": -8.274,
+          "margin": 1.114
+        },
+        {
+          "id": "三命通会_通行本#0008",
+          "gold": "四库",
+          "picked": "四库",
+          "correct": true,
+          "score_gold": -5.403,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0009",
+          "gold": "阳贵为得",
+          "picked": "阳贵为得",
+          "correct": true,
+          "score_gold": -2.378,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0010",
+          "gold": "丑戌",
+          "picked": "丑戌",
+          "correct": true,
+          "score_gold": -4.361,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0011",
+          "gold": "中以生我",
+          "picked": "中以生我",
+          "correct": true,
+          "score_gold": -3.401,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0012",
+          "gold": "酉丑月",
+          "picked": "酉丑月",
+          "correct": true,
+          "score_gold": -5.399,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0013",
+          "gold": "无比刃夺",
+          "picked": "戊午宇文",
+          "correct": false,
+          "score_gold": -7.956,
+          "margin": 0.701
+        },
+        {
+          "id": "三命通会_通行本#0014",
+          "gold": "以金",
+          "picked": "以金",
+          "correct": true,
+          "score_gold": -2.334,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0015",
+          "gold": "逢庚",
+          "picked": "逢庚",
+          "correct": true,
+          "score_gold": -5.668,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0016",
+          "gold": "壬子",
+          "picked": "壬子",
+          "correct": true,
+          "score_gold": -5.643,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0017",
+          "gold": "午未",
+          "picked": "午未",
+          "correct": true,
+          "score_gold": -4.879,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0018",
+          "gold": "令柱",
+          "picked": "令柱",
+          "correct": true,
+          "score_gold": -5.407,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0019",
+          "gold": "一点财",
+          "picked": "故受之",
+          "correct": false,
+          "score_gold": -5.055,
+          "margin": 0.198
+        },
+        {
+          "id": "三命通会_通行本#0020",
+          "gold": "官星七煞喜",
+          "picked": "官星七煞喜",
+          "correct": true,
+          "score_gold": -5.479,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0021",
+          "gold": "闷乱",
+          "picked": "闷乱",
+          "correct": true,
+          "score_gold": -5.453,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0022",
+          "gold": "主弱财官少",
+          "picked": "主弱财官少",
+          "correct": true,
+          "score_gold": -3.84,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0023",
+          "gold": "年日时合成",
+          "picked": "年日时合成",
+          "correct": true,
+          "score_gold": -4.576,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0024",
+          "gold": "稍得土",
+          "picked": "言得土",
+          "correct": false,
+          "score_gold": -5.084,
+          "margin": 0.148
+        },
+        {
+          "id": "三命通会_通行本#0025",
+          "gold": "遇贵",
+          "picked": "子时",
+          "correct": false,
+          "score_gold": -7.115,
+          "margin": 2.751
+        },
+        {
+          "id": "三命通会_通行本#0026",
+          "gold": "家道",
+          "picked": "生时",
+          "correct": false,
+          "score_gold": -8.482,
+          "margin": 0.651
+        },
+        {
+          "id": "三命通会_通行本#0027",
+          "gold": "生时",
+          "picked": "生时",
+          "correct": true,
+          "score_gold": -4.651,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0028",
+          "gold": "化气得天",
+          "picked": "月盈则食",
+          "correct": false,
+          "score_gold": -8.2,
+          "margin": 1.061
+        },
+        {
+          "id": "三命通会_通行本#0029",
+          "gold": "孤后",
+          "picked": "道乃",
+          "correct": false,
+          "score_gold": -7.682,
+          "margin": 1.874
+        },
+        {
+          "id": "三命通会_通行本#0030",
+          "gold": "夭贱贫",
+          "picked": "月通金",
+          "correct": false,
+          "score_gold": -6.624,
+          "margin": 1.15
+        },
+        {
+          "id": "三命通会_通行本#0031",
+          "gold": "子时",
+          "picked": "子时",
+          "correct": true,
+          "score_gold": -4.181,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0033",
+          "gold": "水运",
+          "picked": "水运",
+          "correct": true,
+          "score_gold": -4.292,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0035",
+          "gold": "非真",
+          "picked": "非真",
+          "correct": true,
+          "score_gold": -5.976,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0036",
+          "gold": "与日克",
+          "picked": "与日克",
+          "correct": true,
+          "score_gold": -5.191,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0037",
+          "gold": "支纳音",
+          "picked": "支纳音",
+          "correct": true,
+          "score_gold": -5.265,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0038",
+          "gold": "秋天宜以保持",
+          "picked": "谁信子申更主",
+          "correct": false,
+          "score_gold": -7.849,
+          "margin": 0.513
+        },
+        {
+          "id": "三命通会_通行本#0039",
+          "gold": "合去财亦",
+          "picked": "合去财亦",
+          "correct": true,
+          "score_gold": -6.038,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0040",
+          "gold": "势为福若",
+          "picked": "丙辰时柱",
+          "correct": false,
+          "score_gold": -4.724,
+          "margin": 0.057
+        },
+        {
+          "id": "三命通会_通行本#0041",
+          "gold": "蛇持",
+          "picked": "蛇持",
+          "correct": true,
+          "score_gold": -7.78,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0000",
+          "gold": "释名",
+          "picked": "释名",
+          "correct": true,
+          "score_gold": -4.186,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0001",
+          "gold": "有体",
+          "picked": "者常",
+          "correct": false,
+          "score_gold": -8.063,
+          "margin": 0.414
+        },
+        {
+          "id": "五行大义#0002",
+          "gold": "也愁",
+          "picked": "也愁",
+          "correct": true,
+          "score_gold": -6.569,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0003",
+          "gold": "揆然",
+          "picked": "夭折",
+          "correct": false,
+          "score_gold": -6.662,
+          "margin": 1.125
+        },
+        {
+          "id": "五行大义#0004",
+          "gold": "属之",
+          "picked": "属之",
+          "correct": true,
+          "score_gold": -4.913,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0005",
+          "gold": "一者起大衍",
+          "picked": "一者起大衍",
+          "correct": true,
+          "score_gold": -5.363,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0006",
+          "gold": "物之",
+          "picked": "物之",
+          "correct": true,
+          "score_gold": -4.968,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0007",
+          "gold": "生成数",
+          "picked": "生成数",
+          "correct": true,
+          "score_gold": -6.139,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0008",
+          "gold": "之物",
+          "picked": "之物",
+          "correct": true,
+          "score_gold": -2.706,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0009",
+          "gold": "天一至地",
+          "picked": "天一至地",
+          "correct": true,
+          "score_gold": -5.119,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0010",
+          "gold": "数支",
+          "picked": "子时",
+          "correct": false,
+          "score_gold": -5.917,
+          "margin": 0.594
+        },
+        {
+          "id": "五行大义#0011",
+          "gold": "音数",
+          "picked": "音数",
+          "correct": true,
+          "score_gold": -2.553,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0012",
+          "gold": "言得土",
+          "picked": "识三元",
+          "correct": false,
+          "score_gold": -7.795,
+          "margin": 0.611
+        },
+        {
+          "id": "五行大义#0013",
+          "gold": "死所",
+          "picked": "日月",
+          "correct": false,
+          "score_gold": -3.566,
+          "margin": 0.412
+        },
+        {
+          "id": "五行大义#0014",
+          "gold": "论生死所五",
+          "picked": "此关若通也",
+          "correct": false,
+          "score_gold": -9.242,
+          "margin": 1.368
+        },
+        {
+          "id": "五行大义#0015",
+          "gold": "土王",
+          "picked": "土王",
+          "correct": true,
+          "score_gold": -4.348,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0016",
+          "gold": "以父母临官中",
+          "picked": "以父母临官中",
+          "correct": true,
+          "score_gold": -6.07,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0017",
+          "gold": "葬后之月而受",
+          "picked": "葬后之月而受",
+          "correct": true,
+          "score_gold": -5.944,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0018",
+          "gold": "时休王",
+          "picked": "时休王",
+          "correct": true,
+          "score_gold": -5.148,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0019",
+          "gold": "支干",
+          "picked": "四库",
+          "correct": false,
+          "score_gold": -6.899,
+          "margin": 0.06
+        },
+        {
+          "id": "五行大义#0020",
+          "gold": "十五度四",
+          "picked": "十五度四",
+          "correct": true,
+          "score_gold": -3.1,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0021",
+          "gold": "度四分",
+          "picked": "度四分",
+          "correct": true,
+          "score_gold": -3.807,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0022",
+          "gold": "一论五行体杂",
+          "picked": "一论五行体杂",
+          "correct": true,
+          "score_gold": -2.621,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0023",
+          "gold": "杂凡",
+          "picked": "阴盛",
+          "correct": false,
+          "score_gold": -7.548,
+          "margin": 0.722
+        },
+        {
+          "id": "五行大义#0024",
+          "gold": "有五",
+          "picked": "有五",
+          "correct": true,
+          "score_gold": -5.975,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0025",
+          "gold": "位杂五",
+          "picked": "有风冲",
+          "correct": false,
+          "score_gold": -7.739,
+          "margin": 0.638
+        },
+        {
+          "id": "五行大义#0026",
+          "gold": "七星",
+          "picked": "月日",
+          "correct": false,
+          "score_gold": -8.365,
+          "margin": 1.448
+        },
+        {
+          "id": "五行大义#0027",
+          "gold": "相克五行虽为",
+          "picked": "岂非正性命之",
+          "correct": false,
+          "score_gold": -6.134,
+          "margin": 0.374
+        },
+        {
+          "id": "五行大义#0028",
+          "gold": "论配五色",
+          "picked": "论配五色",
+          "correct": true,
+          "score_gold": -1.956,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0029",
+          "gold": "藏善恶色",
+          "picked": "藏善恶色",
+          "correct": true,
+          "score_gold": -7.317,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0030",
+          "gold": "招魂续",
+          "picked": "招魂续",
+          "correct": true,
+          "score_gold": -5.597,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0031",
+          "gold": "五论",
+          "picked": "五论",
+          "correct": true,
+          "score_gold": -6.99,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0032",
+          "gold": "娶妻而吕生",
+          "picked": "娶妻而吕生",
+          "correct": true,
+          "score_gold": -4.88,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0033",
+          "gold": "之下",
+          "picked": "之下",
+          "correct": true,
+          "score_gold": -5.715,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0034",
+          "gold": "将复应阳",
+          "picked": "履中和之",
+          "correct": false,
+          "score_gold": -4.985,
+          "margin": 0.255
+        },
+        {
+          "id": "五行大义#0035",
+          "gold": "甲子六十",
+          "picked": "甲子六十",
+          "correct": true,
+          "score_gold": -3.425,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0036",
+          "gold": "百三十年为",
+          "picked": "百三十年为",
+          "correct": true,
+          "score_gold": -5.303,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0037",
+          "gold": "夫七政",
+          "picked": "夫七政",
+          "correct": true,
+          "score_gold": -3.378,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0038",
+          "gold": "百六",
+          "picked": "百六",
+          "correct": true,
+          "score_gold": -4.852,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0039",
+          "gold": "等故行",
+          "picked": "位杂五",
+          "correct": false,
+          "score_gold": -8.522,
+          "margin": 0.751
+        },
+        {
+          "id": "五行大义#0040",
+          "gold": "百六十五",
+          "picked": "百六十五",
+          "correct": true,
+          "score_gold": -3.278,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0041",
+          "gold": "八风八卦",
+          "picked": "八风八卦",
+          "correct": true,
+          "score_gold": -5.668,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0000",
+          "gold": "第一",
+          "picked": "第一",
+          "correct": true,
+          "score_gold": -2.984,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0001",
+          "gold": "道乃",
+          "picked": "道乃",
+          "correct": true,
+          "score_gold": -6.173,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0002",
+          "gold": "上易经",
+          "picked": "上易经",
+          "correct": true,
+          "score_gold": -2.683,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0003",
+          "gold": "丈人吉",
+          "picked": "丈人吉",
+          "correct": true,
+          "score_gold": -1.385,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0004",
+          "gold": "内君子而外",
+          "picked": "内君子而外",
+          "correct": true,
+          "score_gold": -2.041,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0005",
+          "gold": "而不可",
+          "picked": "而不可",
+          "correct": true,
+          "score_gold": -4.177,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0006",
+          "gold": "二十一卦",
+          "picked": "二十一卦",
+          "correct": true,
+          "score_gold": -2.75,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0007",
+          "gold": "大亨以正",
+          "picked": "大亨以正",
+          "correct": true,
+          "score_gold": -3.186,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0008",
+          "gold": "大耋之嗟",
+          "picked": "大耋之嗟",
+          "correct": true,
+          "score_gold": -2.499,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0009",
+          "gold": "雷在天上",
+          "picked": "大亨以正",
+          "correct": false,
+          "score_gold": -4.686,
+          "margin": 0.848
+        },
+        {
+          "id": "周易_经传#0010",
+          "gold": "泽动",
+          "picked": "泽动",
+          "correct": true,
+          "score_gold": -1.482,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0011",
+          "gold": "其行次",
+          "picked": "其行次",
+          "correct": true,
+          "score_gold": -3.608,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0012",
+          "gold": "丧无",
+          "picked": "丧无",
+          "correct": true,
+          "score_gold": -1.204,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0013",
+          "gold": "庙社稷",
+          "picked": "庙社稷",
+          "correct": true,
+          "score_gold": -3.675,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0014",
+          "gold": "月盈则食",
+          "picked": "月盈则食",
+          "correct": true,
+          "score_gold": -1.822,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0015",
+          "gold": "鼓或罢",
+          "picked": "鼓或罢",
+          "correct": true,
+          "score_gold": -1.293,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0016",
+          "gold": "可荣以",
+          "picked": "可荣以",
+          "correct": true,
+          "score_gold": -5.824,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0017",
+          "gold": "反常",
+          "picked": "万物",
+          "correct": false,
+          "score_gold": -8.089,
+          "margin": 1.2
+        },
+        {
+          "id": "周易_经传#0018",
+          "gold": "前禽",
+          "picked": "前禽",
+          "correct": true,
+          "score_gold": -4.377,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0019",
+          "gold": "初九",
+          "picked": "初九",
+          "correct": true,
+          "score_gold": -3.906,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0020",
+          "gold": "亦可丑",
+          "picked": "亦可丑",
+          "correct": true,
+          "score_gold": -5.7,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0021",
+          "gold": "失类",
+          "picked": "失类",
+          "correct": true,
+          "score_gold": -3.382,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0022",
+          "gold": "大无功",
+          "picked": "大无功",
+          "correct": true,
+          "score_gold": -6.535,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0023",
+          "gold": "内喜之",
+          "picked": "内喜之",
+          "correct": true,
+          "score_gold": -6.102,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0024",
+          "gold": "合志",
+          "picked": "合志",
+          "correct": true,
+          "score_gold": -4.379,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0025",
+          "gold": "以厚",
+          "picked": "以厚",
+          "correct": true,
+          "score_gold": -4.158,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0026",
+          "gold": "信志",
+          "picked": "信志",
+          "correct": true,
+          "score_gold": -4.394,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0027",
+          "gold": "故受",
+          "picked": "故受",
+          "correct": true,
+          "score_gold": -4.006,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0028",
+          "gold": "故受之",
+          "picked": "故受之",
+          "correct": true,
+          "score_gold": -4.825,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0029",
+          "gold": "下险",
+          "picked": "下险",
+          "correct": true,
+          "score_gold": -2.403,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0030",
+          "gold": "有始",
+          "picked": "有始",
+          "correct": true,
+          "score_gold": -2.26,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0031",
+          "gold": "三十",
+          "picked": "三十",
+          "correct": true,
+          "score_gold": -3.479,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0032",
+          "gold": "正有",
+          "picked": "正有",
+          "correct": true,
+          "score_gold": -6.166,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0033",
+          "gold": "其时",
+          "picked": "其时",
+          "correct": true,
+          "score_gold": -1.86,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0034",
+          "gold": "闷不",
+          "picked": "闷不",
+          "correct": true,
+          "score_gold": -5.977,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0035",
+          "gold": "文言曰",
+          "picked": "文言曰",
+          "correct": true,
+          "score_gold": -3.582,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0036",
+          "gold": "物而",
+          "picked": "物而",
+          "correct": true,
+          "score_gold": -2.511,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0037",
+          "gold": "天三地",
+          "picked": "天三地",
+          "correct": true,
+          "score_gold": -0.295,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0038",
+          "gold": "人则",
+          "picked": "人则",
+          "correct": true,
+          "score_gold": -2.194,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0039",
+          "gold": "官以治",
+          "picked": "官以治",
+          "correct": true,
+          "score_gold": -3.098,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0040",
+          "gold": "其身而",
+          "picked": "其身而",
+          "correct": true,
+          "score_gold": -2.504,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0041",
+          "gold": "神明",
+          "picked": "神明",
+          "correct": true,
+          "score_gold": -1.495,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0000",
+          "gold": "一卦",
+          "picked": "一卦",
+          "correct": true,
+          "score_gold": -6.799,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0001",
+          "gold": "岂非正性命之",
+          "picked": "岂非正性命之",
+          "correct": true,
+          "score_gold": -4.043,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0003",
+          "gold": "之行",
+          "picked": "之行",
+          "correct": true,
+          "score_gold": -2.04,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0004",
+          "gold": "通理者",
+          "picked": "通理者",
+          "correct": true,
+          "score_gold": -3.81,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0005",
+          "gold": "志者",
+          "picked": "志者",
+          "correct": true,
+          "score_gold": -3.854,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0006",
+          "gold": "一阴而为",
+          "picked": "一阴而为",
+          "correct": true,
+          "score_gold": -4.498,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0007",
+          "gold": "赐不",
+          "picked": "赐不",
+          "correct": true,
+          "score_gold": -4.121,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0009",
+          "gold": "所遐",
+          "picked": "所遐",
+          "correct": true,
+          "score_gold": -4.429,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0010",
+          "gold": "以中",
+          "picked": "以中",
+          "correct": true,
+          "score_gold": -3.393,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0011",
+          "gold": "不见",
+          "picked": "不见",
+          "correct": true,
+          "score_gold": -3.011,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0013",
+          "gold": "人作",
+          "picked": "人作",
+          "correct": true,
+          "score_gold": -2.501,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0014",
+          "gold": "必始于",
+          "picked": "必始于",
+          "correct": true,
+          "score_gold": -4.542,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0015",
+          "gold": "上下之",
+          "picked": "上下之",
+          "correct": true,
+          "score_gold": -4.055,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0016",
+          "gold": "途径大",
+          "picked": "途径大",
+          "correct": true,
+          "score_gold": -4.744,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0017",
+          "gold": "已衰",
+          "picked": "已衰",
+          "correct": true,
+          "score_gold": -3.796,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0018",
+          "gold": "四处",
+          "picked": "还作",
+          "correct": false,
+          "score_gold": -5.168,
+          "margin": 0.325
+        },
+        {
+          "id": "周易正义#0019",
+          "gold": "滕口说",
+          "picked": "滕口说",
+          "correct": true,
+          "score_gold": -4.142,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0020",
+          "gold": "其居",
+          "picked": "其居",
+          "correct": true,
+          "score_gold": -3.933,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0021",
+          "gold": "不回",
+          "picked": "不回",
+          "correct": true,
+          "score_gold": -5.304,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0022",
+          "gold": "故就",
+          "picked": "故就",
+          "correct": true,
+          "score_gold": -4.653,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0023",
+          "gold": "于柔",
+          "picked": "于柔",
+          "correct": true,
+          "score_gold": -3.916,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0024",
+          "gold": "九二体",
+          "picked": "九二体",
+          "correct": true,
+          "score_gold": -3.95,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0025",
+          "gold": "以比于四",
+          "picked": "以比于四",
+          "correct": true,
+          "score_gold": -5.278,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0026",
+          "gold": "故以",
+          "picked": "故以",
+          "correct": true,
+          "score_gold": -4.436,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0027",
+          "gold": "位凝命",
+          "picked": "位凝命",
+          "correct": true,
+          "score_gold": -3.709,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0028",
+          "gold": "以明背即止",
+          "picked": "以明背即止",
+          "correct": true,
+          "score_gold": -4.354,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0029",
+          "gold": "幽人之",
+          "picked": "幽人之",
+          "correct": true,
+          "score_gold": -2.778,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0030",
+          "gold": "无所同",
+          "picked": "九二体",
+          "correct": false,
+          "score_gold": -6.583,
+          "margin": 0.415
+        },
+        {
+          "id": "周易正义#0031",
+          "gold": "义曰",
+          "picked": "义曰",
+          "correct": true,
+          "score_gold": -4.075,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0032",
+          "gold": "小人有过",
+          "picked": "小人有过",
+          "correct": true,
+          "score_gold": -4.317,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0033",
+          "gold": "而耽于乐之",
+          "picked": "而耽于乐之",
+          "correct": true,
+          "score_gold": -4.435,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0034",
+          "gold": "其辞",
+          "picked": "其辞",
+          "correct": true,
+          "score_gold": -1.895,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0035",
+          "gold": "烦乱",
+          "picked": "烦乱",
+          "correct": true,
+          "score_gold": -5.612,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0036",
+          "gold": "日月",
+          "picked": "日月",
+          "correct": true,
+          "score_gold": -4.298,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0038",
+          "gold": "楫皆云之",
+          "picked": "楫皆云之",
+          "correct": true,
+          "score_gold": -3.965,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0039",
+          "gold": "至终末阐明",
+          "picked": "至终末阐明",
+          "correct": true,
+          "score_gold": -5.573,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0040",
+          "gold": "各成其",
+          "picked": "各成其",
+          "correct": true,
+          "score_gold": -6.653,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0041",
+          "gold": "故为",
+          "picked": "故为",
+          "correct": true,
+          "score_gold": -1.715,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0000",
+          "gold": "属阳",
+          "picked": "属阳",
+          "correct": true,
+          "score_gold": -5.772,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0001",
+          "gold": "见识",
+          "picked": "见识",
+          "correct": true,
+          "score_gold": -4.954,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0002",
+          "gold": "及俱",
+          "picked": "庙之",
+          "correct": false,
+          "score_gold": -7.246,
+          "margin": 2.137
+        },
+        {
+          "id": "渊海子平#0003",
+          "gold": "多湿",
+          "picked": "多湿",
+          "correct": true,
+          "score_gold": -4.015,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0004",
+          "gold": "温柔珠玉不相",
+          "picked": "温柔珠玉不相",
+          "correct": true,
+          "score_gold": -5.749,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0005",
+          "gold": "重来数不",
+          "picked": "重来数不",
+          "correct": true,
+          "score_gold": -5.771,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0006",
+          "gold": "年坐卯",
+          "picked": "年坐卯",
+          "correct": true,
+          "score_gold": -4.224,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0007",
+          "gold": "公侯",
+          "picked": "公侯",
+          "correct": true,
+          "score_gold": -4.707,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0008",
+          "gold": "多有",
+          "picked": "多有",
+          "correct": true,
+          "score_gold": -5.732,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0009",
+          "gold": "官失",
+          "picked": "官失",
+          "correct": true,
+          "score_gold": -4.553,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0010",
+          "gold": "故克",
+          "picked": "故克",
+          "correct": true,
+          "score_gold": -3.329,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0011",
+          "gold": "行卯",
+          "picked": "其辞",
+          "correct": false,
+          "score_gold": -8.044,
+          "margin": 0.514
+        },
+        {
+          "id": "渊海子平#0012",
+          "gold": "履中和之",
+          "picked": "履中和之",
+          "correct": true,
+          "score_gold": -6.063,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0013",
+          "gold": "财官",
+          "picked": "财官",
+          "correct": true,
+          "score_gold": -6.238,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0014",
+          "gold": "夫益",
+          "picked": "夫益",
+          "correct": true,
+          "score_gold": -3.246,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0015",
+          "gold": "戌休见",
+          "picked": "戌休见",
+          "correct": true,
+          "score_gold": -1.997,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0016",
+          "gold": "则知亲荫名",
+          "picked": "当求不见之",
+          "correct": false,
+          "score_gold": -8.214,
+          "margin": 1.558
+        },
+        {
+          "id": "渊海子平#0017",
+          "gold": "官乡必",
+          "picked": "官乡必",
+          "correct": true,
+          "score_gold": -4.843,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0018",
+          "gold": "犯淫讹",
+          "picked": "加临三",
+          "correct": false,
+          "score_gold": -6.51,
+          "margin": 0.391
+        },
+        {
+          "id": "渊海子平#0019",
+          "gold": "当官讼",
+          "picked": "大无功",
+          "correct": false,
+          "score_gold": -7.154,
+          "margin": 0.569
+        },
+        {
+          "id": "渊海子平#0020",
+          "gold": "小之",
+          "picked": "小之",
+          "correct": true,
+          "score_gold": -4.833,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0021",
+          "gold": "还作",
+          "picked": "还作",
+          "correct": true,
+          "score_gold": -6.185,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0022",
+          "gold": "东西南北是",
+          "picked": "东西南北是",
+          "correct": true,
+          "score_gold": -4.228,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0023",
+          "gold": "因妻发",
+          "picked": "官之位",
+          "correct": false,
+          "score_gold": -6.774,
+          "margin": 0.99
+        },
+        {
+          "id": "渊海子平#0024",
+          "gold": "德为救",
+          "picked": "德为救",
+          "correct": true,
+          "score_gold": -5.666,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0025",
+          "gold": "厚而",
+          "picked": "厚而",
+          "correct": true,
+          "score_gold": -6.623,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0026",
+          "gold": "月二",
+          "picked": "以厚",
+          "correct": false,
+          "score_gold": -7.718,
+          "margin": 1.291
+        },
+        {
+          "id": "渊海子平#0027",
+          "gold": "功名之",
+          "picked": "功名之",
+          "correct": true,
+          "score_gold": -4.808,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0028",
+          "gold": "官之位",
+          "picked": "官之位",
+          "correct": true,
+          "score_gold": -6.995,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0029",
+          "gold": "范数终",
+          "picked": "范数终",
+          "correct": true,
+          "score_gold": -4.36,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0030",
+          "gold": "庙之",
+          "picked": "庙之",
+          "correct": true,
+          "score_gold": -3.137,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0031",
+          "gold": "将来出",
+          "picked": "加临三",
+          "correct": false,
+          "score_gold": -7.5,
+          "margin": 1.0
+        },
+        {
+          "id": "渊海子平#0032",
+          "gold": "而后",
+          "picked": "而后",
+          "correct": true,
+          "score_gold": -1.26,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0033",
+          "gold": "当求不见之",
+          "picked": "当求不见之",
+          "correct": true,
+          "score_gold": -6.496,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0034",
+          "gold": "无非造",
+          "picked": "无非造",
+          "correct": true,
+          "score_gold": -4.848,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0035",
+          "gold": "十有九",
+          "picked": "十有九",
+          "correct": true,
+          "score_gold": -5.837,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0036",
+          "gold": "知合",
+          "picked": "知合",
+          "correct": true,
+          "score_gold": -3.549,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0037",
+          "gold": "枷带",
+          "picked": "枷带",
+          "correct": true,
+          "score_gold": -3.574,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0038",
+          "gold": "时逢空",
+          "picked": "十有九",
+          "correct": false,
+          "score_gold": -5.314,
+          "margin": 1.403
+        },
+        {
+          "id": "渊海子平#0039",
+          "gold": "干上",
+          "picked": "不可",
+          "correct": false,
+          "score_gold": -8.531,
+          "margin": 1.869
+        },
+        {
+          "id": "渊海子平#0040",
+          "gold": "庚辛",
+          "picked": "庚辛",
+          "correct": true,
+          "score_gold": -5.581,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0041",
+          "gold": "听衰乐以",
+          "picked": "还从日下",
+          "correct": false,
+          "score_gold": -7.098,
+          "margin": 0.024
+        },
+        {
+          "id": "滴天髓#0000",
+          "gold": "识三元",
+          "picked": "识三元",
+          "correct": true,
+          "score_gold": -4.783,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0001",
+          "gold": "机须理",
+          "picked": "机须理",
+          "correct": true,
+          "score_gold": -4.449,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0002",
+          "gold": "癸为",
+          "picked": "癸为",
+          "correct": true,
+          "score_gold": -2.5,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0003",
+          "gold": "甲禄于",
+          "picked": "甲禄于",
+          "correct": true,
+          "score_gold": -3.947,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0004",
+          "gold": "遂炎上之",
+          "picked": "遂炎上之",
+          "correct": true,
+          "score_gold": -5.197,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0005",
+          "gold": "湿土能润",
+          "picked": "湿土能润",
+          "correct": true,
+          "score_gold": -3.828,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0006",
+          "gold": "不赖",
+          "picked": "不赖",
+          "correct": true,
+          "score_gold": -4.077,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0007",
+          "gold": "生地之必",
+          "picked": "生地之必",
+          "correct": true,
+          "score_gold": -4.617,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0008",
+          "gold": "则午因冲而",
+          "picked": "则午因冲而",
+          "correct": true,
+          "score_gold": -3.824,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0009",
+          "gold": "阳气昌",
+          "picked": "阳气昌",
+          "correct": true,
+          "score_gold": -5.964,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0010",
+          "gold": "亦是煞",
+          "picked": "亦是煞",
+          "correct": true,
+          "score_gold": -4.592,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0011",
+          "gold": "干属火",
+          "picked": "干属火",
+          "correct": true,
+          "score_gold": -3.729,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0012",
+          "gold": "者宜补其",
+          "picked": "者宜补其",
+          "correct": true,
+          "score_gold": -0.428,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0013",
+          "gold": "干头无",
+          "picked": "干头无",
+          "correct": true,
+          "score_gold": -6.569,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0014",
+          "gold": "印八格之",
+          "picked": "印八格之",
+          "correct": true,
+          "score_gold": -4.091,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0015",
+          "gold": "之情依乎官",
+          "picked": "之情依乎官",
+          "correct": true,
+          "score_gold": -5.054,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0016",
+          "gold": "宜见印",
+          "picked": "宜见印",
+          "correct": true,
+          "score_gold": -5.392,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0017",
+          "gold": "姓能出",
+          "picked": "姓能出",
+          "correct": true,
+          "score_gold": -4.846,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0018",
+          "gold": "泄忌神之物",
+          "picked": "泄忌神之物",
+          "correct": true,
+          "score_gold": -6.662,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0019",
+          "gold": "谓之运冲",
+          "picked": "遂炎上之",
+          "correct": false,
+          "score_gold": -5.296,
+          "margin": 0.11
+        },
+        {
+          "id": "滴天髓#0020",
+          "gold": "主喜",
+          "picked": "主喜",
+          "correct": true,
+          "score_gold": -2.155,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0021",
+          "gold": "四柱俱无可用",
+          "picked": "四柱俱无可用",
+          "correct": true,
+          "score_gold": -3.814,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0022",
+          "gold": "在损",
+          "picked": "在损",
+          "correct": true,
+          "score_gold": -5.766,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0023",
+          "gold": "之妙",
+          "picked": "之妙",
+          "correct": true,
+          "score_gold": -4.788,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0024",
+          "gold": "不可",
+          "picked": "不可",
+          "correct": true,
+          "score_gold": -1.438,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0025",
+          "gold": "土用事",
+          "picked": "土用事",
+          "correct": true,
+          "score_gold": -3.009,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0026",
+          "gold": "此关若通也",
+          "picked": "东西南北是",
+          "correct": false,
+          "score_gold": -5.557,
+          "margin": 0.245
+        },
+        {
+          "id": "滴天髓#0027",
+          "gold": "用假终",
+          "picked": "用假终",
+          "correct": true,
+          "score_gold": -3.587,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0028",
+          "gold": "者常",
+          "picked": "者常",
+          "correct": true,
+          "score_gold": -4.715,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0029",
+          "gold": "可爱之神",
+          "picked": "可爱之神",
+          "correct": true,
+          "score_gold": -4.282,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0030",
+          "gold": "克火",
+          "picked": "克火",
+          "correct": true,
+          "score_gold": -4.06,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0031",
+          "gold": "水克",
+          "picked": "水克",
+          "correct": true,
+          "score_gold": -4.06,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0032",
+          "gold": "不可",
+          "picked": "不可",
+          "correct": true,
+          "score_gold": -5.231,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0033",
+          "gold": "乎损下益",
+          "picked": "乎损下益",
+          "correct": true,
+          "score_gold": -5.701,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0034",
+          "gold": "月日",
+          "picked": "月日",
+          "correct": true,
+          "score_gold": -3.579,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0035",
+          "gold": "仁之性行于礼",
+          "picked": "仁之性行于礼",
+          "correct": true,
+          "score_gold": -5.059,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0036",
+          "gold": "藏于",
+          "picked": "藏于",
+          "correct": true,
+          "score_gold": -5.368,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0037",
+          "gold": "土而入",
+          "picked": "土而入",
+          "correct": true,
+          "score_gold": -0.36,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0038",
+          "gold": "任闲",
+          "picked": "任闲",
+          "correct": true,
+          "score_gold": -5.363,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0039",
+          "gold": "父母",
+          "picked": "人则",
+          "correct": false,
+          "score_gold": -4.584,
+          "margin": 0.191
+        },
+        {
+          "id": "滴天髓#0040",
+          "gold": "岁之前",
+          "picked": "岁之前",
+          "correct": true,
+          "score_gold": -2.84,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0041",
+          "gold": "遇财",
+          "picked": "遇财",
+          "correct": true,
+          "score_gold": -4.97,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0000",
+          "gold": "一中一",
+          "picked": "一中一",
+          "correct": true,
+          "score_gold": -4.807,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0001",
+          "gold": "阴盛",
+          "picked": "道乃",
+          "correct": false,
+          "score_gold": -5.822,
+          "margin": 0.144
+        },
+        {
+          "id": "灵棋经#0002",
+          "gold": "万物",
+          "picked": "万物",
+          "correct": true,
+          "score_gold": -2.002,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0003",
+          "gold": "寞有",
+          "picked": "寞有",
+          "correct": true,
+          "score_gold": -3.323,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0004",
+          "gold": "上单",
+          "picked": "上单",
+          "correct": true,
+          "score_gold": -4.914,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0005",
+          "gold": "名在此",
+          "picked": "名在此",
+          "correct": true,
+          "score_gold": -4.482,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0006",
+          "gold": "不可",
+          "picked": "不可",
+          "correct": true,
+          "score_gold": -6.141,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0007",
+          "gold": "贪过",
+          "picked": "贪过",
+          "correct": true,
+          "score_gold": -4.111,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0008",
+          "gold": "羡锦",
+          "picked": "羡锦",
+          "correct": true,
+          "score_gold": -4.634,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0009",
+          "gold": "途从此始",
+          "picked": "途从此始",
+          "correct": true,
+          "score_gold": -5.969,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0010",
+          "gold": "泽之",
+          "picked": "泽之",
+          "correct": true,
+          "score_gold": -4.731,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0011",
+          "gold": "还从日下",
+          "picked": "还从日下",
+          "correct": true,
+          "score_gold": -4.035,
+          "margin": 0.0
+        }
+      ]
+    },
+    "safe1_encoded": {
+      "correct": 236,
+      "n": 300,
+      "accuracy": 0.7867,
+      "samples": [
+        {
+          "id": "三命通会_四库本#0000",
+          "gold": "历志",
+          "picked": "历志",
+          "correct": true,
+          "score_gold": -3.404,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0001",
+          "gold": "夜及水恶",
+          "picked": "者宜补其",
+          "correct": false,
+          "score_gold": -8.084,
+          "margin": 0.32
+        },
+        {
+          "id": "三命通会_四库本#0002",
+          "gold": "有风冲",
+          "picked": "有风冲",
+          "correct": true,
+          "score_gold": -7.548,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0003",
+          "gold": "者至",
+          "picked": "癸为",
+          "correct": false,
+          "score_gold": -4.892,
+          "margin": 0.089
+        },
+        {
+          "id": "三命通会_四库本#0004",
+          "gold": "知其故因偏览",
+          "picked": "知其故因偏览",
+          "correct": true,
+          "score_gold": -6.171,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0005",
+          "gold": "有福气贵神扶",
+          "picked": "有福气贵神扶",
+          "correct": true,
+          "score_gold": -6.854,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0006",
+          "gold": "甲申",
+          "picked": "甲申",
+          "correct": true,
+          "score_gold": -6.612,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0007",
+          "gold": "力莫",
+          "picked": "力莫",
+          "correct": true,
+          "score_gold": -6.224,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0008",
+          "gold": "为财内",
+          "picked": "亦可丑",
+          "correct": false,
+          "score_gold": -5.558,
+          "margin": 0.007
+        },
+        {
+          "id": "三命通会_四库本#0009",
+          "gold": "谁信子申更主",
+          "picked": "谁信子申更主",
+          "correct": true,
+          "score_gold": -6.44,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0010",
+          "gold": "寅时刑合格中",
+          "picked": "有福气贵神扶",
+          "correct": false,
+          "score_gold": -8.262,
+          "margin": 1.044
+        },
+        {
+          "id": "三命通会_四库本#0011",
+          "gold": "吉变凶化煞为",
+          "picked": "吉变凶化煞为",
+          "correct": true,
+          "score_gold": -6.104,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0012",
+          "gold": "皆为福",
+          "picked": "故受之",
+          "correct": false,
+          "score_gold": -7.373,
+          "margin": 0.137
+        },
+        {
+          "id": "三命通会_四库本#0013",
+          "gold": "酉地为木困金",
+          "picked": "酉地为木困金",
+          "correct": true,
+          "score_gold": -4.99,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0014",
+          "gold": "最紧",
+          "picked": "最紧",
+          "correct": true,
+          "score_gold": -7.701,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0015",
+          "gold": "辛辛乙互换",
+          "picked": "辛辛乙互换",
+          "correct": true,
+          "score_gold": -7.011,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0016",
+          "gold": "化之类谓",
+          "picked": "化之类谓",
+          "correct": true,
+          "score_gold": -4.132,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0017",
+          "gold": "加临三",
+          "picked": "加临三",
+          "correct": true,
+          "score_gold": -7.576,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0018",
+          "gold": "夭折",
+          "picked": "夭折",
+          "correct": true,
+          "score_gold": -6.139,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0019",
+          "gold": "也反",
+          "picked": "也反",
+          "correct": true,
+          "score_gold": -6.542,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0020",
+          "gold": "戊午宇文",
+          "picked": "戊午宇文",
+          "correct": true,
+          "score_gold": -5.107,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0021",
+          "gold": "子王",
+          "picked": "子王",
+          "correct": true,
+          "score_gold": -6.01,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0022",
+          "gold": "月通金",
+          "picked": "一中一",
+          "correct": false,
+          "score_gold": -7.431,
+          "margin": 0.128
+        },
+        {
+          "id": "三命通会_四库本#0023",
+          "gold": "元戎",
+          "picked": "元戎",
+          "correct": true,
+          "score_gold": -2.86,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0024",
+          "gold": "巨商晚贫",
+          "picked": "巨商晚贫",
+          "correct": true,
+          "score_gold": -6.202,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0025",
+          "gold": "子魁罡行",
+          "picked": "大亨以正",
+          "correct": false,
+          "score_gold": -8.465,
+          "margin": 0.256
+        },
+        {
+          "id": "三命通会_四库本#0026",
+          "gold": "旺吉寅",
+          "picked": "旺吉寅",
+          "correct": true,
+          "score_gold": -5.756,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0027",
+          "gold": "土正",
+          "picked": "逢庚",
+          "correct": false,
+          "score_gold": -5.876,
+          "margin": 0.062
+        },
+        {
+          "id": "三命通会_四库本#0028",
+          "gold": "申辛丑",
+          "picked": "申辛丑",
+          "correct": true,
+          "score_gold": -4.185,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0029",
+          "gold": "亥太守乙",
+          "picked": "亥太守乙",
+          "correct": true,
+          "score_gold": -5.048,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0030",
+          "gold": "通金水",
+          "picked": "十有九",
+          "correct": false,
+          "score_gold": -8.692,
+          "margin": 1.009
+        },
+        {
+          "id": "三命通会_四库本#0031",
+          "gold": "丙辰时柱",
+          "picked": "丙辰时柱",
+          "correct": true,
+          "score_gold": -8.538,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0032",
+          "gold": "不死见辛",
+          "picked": "不死见辛",
+          "correct": true,
+          "score_gold": -6.775,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0033",
+          "gold": "木赞助",
+          "picked": "有风冲",
+          "correct": false,
+          "score_gold": -9.359,
+          "margin": 0.511
+        },
+        {
+          "id": "三命通会_四库本#0034",
+          "gold": "有物明",
+          "picked": "月通金",
+          "correct": false,
+          "score_gold": -8.552,
+          "margin": 0.01
+        },
+        {
+          "id": "三命通会_四库本#0035",
+          "gold": "外拱者申辰",
+          "picked": "外拱者申辰",
+          "correct": true,
+          "score_gold": -4.959,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0036",
+          "gold": "其八九",
+          "picked": "其八九",
+          "correct": true,
+          "score_gold": -5.948,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0037",
+          "gold": "同处恐",
+          "picked": "同处恐",
+          "correct": true,
+          "score_gold": -7.426,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0038",
+          "gold": "忌篇云四柱伤",
+          "picked": "忌篇云四柱伤",
+          "correct": true,
+          "score_gold": -7.58,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0039",
+          "gold": "忽死或危",
+          "picked": "月盈则食",
+          "correct": false,
+          "score_gold": -7.684,
+          "margin": 0.22
+        },
+        {
+          "id": "三命通会_四库本#0040",
+          "gold": "星资助富拟陶",
+          "picked": "葬后之月而受",
+          "correct": false,
+          "score_gold": -6.864,
+          "margin": 0.035
+        },
+        {
+          "id": "三命通会_四库本#0041",
+          "gold": "林三奇在",
+          "picked": "林三奇在",
+          "correct": true,
+          "score_gold": -5.049,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0000",
+          "gold": "高寥廓",
+          "picked": "阳气昌",
+          "correct": false,
+          "score_gold": -6.884,
+          "margin": 0.046
+        },
+        {
+          "id": "三命通会_通行本#0001",
+          "gold": "喜火及",
+          "picked": "喜火及",
+          "correct": true,
+          "score_gold": -5.713,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0002",
+          "gold": "自病",
+          "picked": "自病",
+          "correct": true,
+          "score_gold": -6.4,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0003",
+          "gold": "水解救",
+          "picked": "水解救",
+          "correct": true,
+          "score_gold": -6.68,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0004",
+          "gold": "忌冲",
+          "picked": "忌冲",
+          "correct": true,
+          "score_gold": -5.455,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0005",
+          "gold": "白水",
+          "picked": "白水",
+          "correct": true,
+          "score_gold": -4.997,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0006",
+          "gold": "元疏通",
+          "picked": "功名之",
+          "correct": false,
+          "score_gold": -8.252,
+          "margin": 1.975
+        },
+        {
+          "id": "三命通会_通行本#0007",
+          "gold": "怕子寅",
+          "picked": "九二体",
+          "correct": false,
+          "score_gold": -8.274,
+          "margin": 1.114
+        },
+        {
+          "id": "三命通会_通行本#0008",
+          "gold": "四库",
+          "picked": "四库",
+          "correct": true,
+          "score_gold": -6.325,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0009",
+          "gold": "阳贵为得",
+          "picked": "阳贵为得",
+          "correct": true,
+          "score_gold": -2.378,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0010",
+          "gold": "丑戌",
+          "picked": "丑戌",
+          "correct": true,
+          "score_gold": -5.138,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0011",
+          "gold": "中以生我",
+          "picked": "中以生我",
+          "correct": true,
+          "score_gold": -3.401,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0012",
+          "gold": "酉丑月",
+          "picked": "酉丑月",
+          "correct": true,
+          "score_gold": -6.223,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0013",
+          "gold": "无比刃夺",
+          "picked": "戊午宇文",
+          "correct": false,
+          "score_gold": -7.956,
+          "margin": 0.701
+        },
+        {
+          "id": "三命通会_通行本#0014",
+          "gold": "以金",
+          "picked": "以金",
+          "correct": true,
+          "score_gold": -4.494,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0015",
+          "gold": "逢庚",
+          "picked": "逢庚",
+          "correct": true,
+          "score_gold": -7.396,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0016",
+          "gold": "壬子",
+          "picked": "壬子",
+          "correct": true,
+          "score_gold": -6.844,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0017",
+          "gold": "午未",
+          "picked": "午未",
+          "correct": true,
+          "score_gold": -6.351,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0018",
+          "gold": "令柱",
+          "picked": "令柱",
+          "correct": true,
+          "score_gold": -5.7,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0019",
+          "gold": "一点财",
+          "picked": "一点财",
+          "correct": true,
+          "score_gold": -6.758,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0020",
+          "gold": "官星七煞喜",
+          "picked": "官星七煞喜",
+          "correct": true,
+          "score_gold": -5.479,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0021",
+          "gold": "闷乱",
+          "picked": "闷乱",
+          "correct": true,
+          "score_gold": -6.426,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0022",
+          "gold": "主弱财官少",
+          "picked": "官星七煞喜",
+          "correct": false,
+          "score_gold": -6.074,
+          "margin": 0.073
+        },
+        {
+          "id": "三命通会_通行本#0023",
+          "gold": "年日时合成",
+          "picked": "年日时合成",
+          "correct": true,
+          "score_gold": -4.494,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0024",
+          "gold": "稍得土",
+          "picked": "言得土",
+          "correct": false,
+          "score_gold": -5.084,
+          "margin": 0.148
+        },
+        {
+          "id": "三命通会_通行本#0025",
+          "gold": "遇贵",
+          "picked": "子时",
+          "correct": false,
+          "score_gold": -7.115,
+          "margin": 2.751
+        },
+        {
+          "id": "三命通会_通行本#0026",
+          "gold": "家道",
+          "picked": "生时",
+          "correct": false,
+          "score_gold": -8.482,
+          "margin": 0.651
+        },
+        {
+          "id": "三命通会_通行本#0027",
+          "gold": "生时",
+          "picked": "生时",
+          "correct": true,
+          "score_gold": -4.651,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0028",
+          "gold": "化气得天",
+          "picked": "月盈则食",
+          "correct": false,
+          "score_gold": -6.508,
+          "margin": 0.085
+        },
+        {
+          "id": "三命通会_通行本#0029",
+          "gold": "孤后",
+          "picked": "人则",
+          "correct": false,
+          "score_gold": -6.476,
+          "margin": 0.047
+        },
+        {
+          "id": "三命通会_通行本#0030",
+          "gold": "夭贱贫",
+          "picked": "月通金",
+          "correct": false,
+          "score_gold": -6.624,
+          "margin": 1.15
+        },
+        {
+          "id": "三命通会_通行本#0031",
+          "gold": "子时",
+          "picked": "子时",
+          "correct": true,
+          "score_gold": -4.181,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0033",
+          "gold": "水运",
+          "picked": "水运",
+          "correct": true,
+          "score_gold": -4.292,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0035",
+          "gold": "非真",
+          "picked": "非真",
+          "correct": true,
+          "score_gold": -6.947,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0036",
+          "gold": "与日克",
+          "picked": "与日克",
+          "correct": true,
+          "score_gold": -7.279,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0037",
+          "gold": "支纳音",
+          "picked": "支纳音",
+          "correct": true,
+          "score_gold": -6.364,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0038",
+          "gold": "秋天宜以保持",
+          "picked": "知其故因偏览",
+          "correct": false,
+          "score_gold": -9.417,
+          "margin": 0.988
+        },
+        {
+          "id": "三命通会_通行本#0039",
+          "gold": "合去财亦",
+          "picked": "合去财亦",
+          "correct": true,
+          "score_gold": -6.41,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0040",
+          "gold": "势为福若",
+          "picked": "势为福若",
+          "correct": true,
+          "score_gold": -7.314,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0041",
+          "gold": "蛇持",
+          "picked": "蛇持",
+          "correct": true,
+          "score_gold": -8.316,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0000",
+          "gold": "释名",
+          "picked": "释名",
+          "correct": true,
+          "score_gold": -4.937,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0001",
+          "gold": "有体",
+          "picked": "志者",
+          "correct": false,
+          "score_gold": -6.843,
+          "margin": 0.362
+        },
+        {
+          "id": "五行大义#0002",
+          "gold": "也愁",
+          "picked": "也愁",
+          "correct": true,
+          "score_gold": -8.022,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0003",
+          "gold": "揆然",
+          "picked": "夭折",
+          "correct": false,
+          "score_gold": -6.387,
+          "margin": 0.49
+        },
+        {
+          "id": "五行大义#0004",
+          "gold": "属之",
+          "picked": "属之",
+          "correct": true,
+          "score_gold": -4.913,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0005",
+          "gold": "一者起大衍",
+          "picked": "一者起大衍",
+          "correct": true,
+          "score_gold": -5.957,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0006",
+          "gold": "物之",
+          "picked": "物之",
+          "correct": true,
+          "score_gold": -4.968,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0007",
+          "gold": "生成数",
+          "picked": "位杂五",
+          "correct": false,
+          "score_gold": -7.062,
+          "margin": 0.178
+        },
+        {
+          "id": "五行大义#0008",
+          "gold": "之物",
+          "picked": "之物",
+          "correct": true,
+          "score_gold": -6.036,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0009",
+          "gold": "天一至地",
+          "picked": "子魁罡行",
+          "correct": false,
+          "score_gold": -7.096,
+          "margin": 0.261
+        },
+        {
+          "id": "五行大义#0010",
+          "gold": "数支",
+          "picked": "数支",
+          "correct": true,
+          "score_gold": -6.802,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0011",
+          "gold": "音数",
+          "picked": "音数",
+          "correct": true,
+          "score_gold": -6.026,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0012",
+          "gold": "言得土",
+          "picked": "识三元",
+          "correct": false,
+          "score_gold": -7.795,
+          "margin": 0.611
+        },
+        {
+          "id": "五行大义#0013",
+          "gold": "死所",
+          "picked": "日月",
+          "correct": false,
+          "score_gold": -6.3,
+          "margin": 0.314
+        },
+        {
+          "id": "五行大义#0014",
+          "gold": "论生死所五",
+          "picked": "此关若通也",
+          "correct": false,
+          "score_gold": -9.242,
+          "margin": 1.368
+        },
+        {
+          "id": "五行大义#0015",
+          "gold": "土王",
+          "picked": "土王",
+          "correct": true,
+          "score_gold": -7.222,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0016",
+          "gold": "以父母临官中",
+          "picked": "以父母临官中",
+          "correct": true,
+          "score_gold": -6.673,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0017",
+          "gold": "葬后之月而受",
+          "picked": "葬后之月而受",
+          "correct": true,
+          "score_gold": -6.57,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0018",
+          "gold": "时休王",
+          "picked": "时休王",
+          "correct": true,
+          "score_gold": -6.592,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0019",
+          "gold": "支干",
+          "picked": "之行",
+          "correct": false,
+          "score_gold": -8.047,
+          "margin": 0.83
+        },
+        {
+          "id": "五行大义#0020",
+          "gold": "十五度四",
+          "picked": "十五度四",
+          "correct": true,
+          "score_gold": -3.1,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0021",
+          "gold": "度四分",
+          "picked": "度四分",
+          "correct": true,
+          "score_gold": -3.807,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0022",
+          "gold": "一论五行体杂",
+          "picked": "一论五行体杂",
+          "correct": true,
+          "score_gold": -4.604,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0023",
+          "gold": "杂凡",
+          "picked": "其居",
+          "correct": false,
+          "score_gold": -6.846,
+          "margin": 0.192
+        },
+        {
+          "id": "五行大义#0024",
+          "gold": "有五",
+          "picked": "有五",
+          "correct": true,
+          "score_gold": -5.975,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0025",
+          "gold": "位杂五",
+          "picked": "有风冲",
+          "correct": false,
+          "score_gold": -7.739,
+          "margin": 0.638
+        },
+        {
+          "id": "五行大义#0026",
+          "gold": "七星",
+          "picked": "月日",
+          "correct": false,
+          "score_gold": -8.365,
+          "margin": 1.448
+        },
+        {
+          "id": "五行大义#0027",
+          "gold": "相克五行虽为",
+          "picked": "岂非正性命之",
+          "correct": false,
+          "score_gold": -6.134,
+          "margin": 0.374
+        },
+        {
+          "id": "五行大义#0028",
+          "gold": "论配五色",
+          "picked": "论配五色",
+          "correct": true,
+          "score_gold": -1.956,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0029",
+          "gold": "藏善恶色",
+          "picked": "藏善恶色",
+          "correct": true,
+          "score_gold": -7.317,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0030",
+          "gold": "招魂续",
+          "picked": "招魂续",
+          "correct": true,
+          "score_gold": -5.597,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0031",
+          "gold": "五论",
+          "picked": "五论",
+          "correct": true,
+          "score_gold": -6.99,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0032",
+          "gold": "娶妻而吕生",
+          "picked": "娶妻而吕生",
+          "correct": true,
+          "score_gold": -6.926,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0033",
+          "gold": "之下",
+          "picked": "之下",
+          "correct": true,
+          "score_gold": -6.848,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0034",
+          "gold": "将复应阳",
+          "picked": "履中和之",
+          "correct": false,
+          "score_gold": -4.985,
+          "margin": 0.255
+        },
+        {
+          "id": "五行大义#0035",
+          "gold": "甲子六十",
+          "picked": "甲子六十",
+          "correct": true,
+          "score_gold": -3.425,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0036",
+          "gold": "百三十年为",
+          "picked": "百三十年为",
+          "correct": true,
+          "score_gold": -5.303,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0037",
+          "gold": "夫七政",
+          "picked": "夫七政",
+          "correct": true,
+          "score_gold": -3.378,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0038",
+          "gold": "百六",
+          "picked": "百六",
+          "correct": true,
+          "score_gold": -7.324,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0039",
+          "gold": "等故行",
+          "picked": "等故行",
+          "correct": true,
+          "score_gold": -7.299,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0040",
+          "gold": "百六十五",
+          "picked": "百六十五",
+          "correct": true,
+          "score_gold": -3.278,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0041",
+          "gold": "八风八卦",
+          "picked": "八风八卦",
+          "correct": true,
+          "score_gold": -6.797,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0000",
+          "gold": "第一",
+          "picked": "第一",
+          "correct": true,
+          "score_gold": -4.539,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0001",
+          "gold": "道乃",
+          "picked": "道乃",
+          "correct": true,
+          "score_gold": -7.258,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0002",
+          "gold": "上易经",
+          "picked": "上易经",
+          "correct": true,
+          "score_gold": -5.296,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0003",
+          "gold": "丈人吉",
+          "picked": "丈人吉",
+          "correct": true,
+          "score_gold": -5.722,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0004",
+          "gold": "内君子而外",
+          "picked": "内君子而外",
+          "correct": true,
+          "score_gold": -6.215,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0005",
+          "gold": "而不可",
+          "picked": "而不可",
+          "correct": true,
+          "score_gold": -7.061,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0006",
+          "gold": "二十一卦",
+          "picked": "二十一卦",
+          "correct": true,
+          "score_gold": -4.516,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0007",
+          "gold": "大亨以正",
+          "picked": "大亨以正",
+          "correct": true,
+          "score_gold": -6.072,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0008",
+          "gold": "大耋之嗟",
+          "picked": "大耋之嗟",
+          "correct": true,
+          "score_gold": -5.608,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0009",
+          "gold": "雷在天上",
+          "picked": "大亨以正",
+          "correct": false,
+          "score_gold": -6.397,
+          "margin": 0.149
+        },
+        {
+          "id": "周易_经传#0010",
+          "gold": "泽动",
+          "picked": "泽动",
+          "correct": true,
+          "score_gold": -5.267,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0011",
+          "gold": "其行次",
+          "picked": "其行次",
+          "correct": true,
+          "score_gold": -5.487,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0012",
+          "gold": "丧无",
+          "picked": "丧无",
+          "correct": true,
+          "score_gold": -3.103,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0013",
+          "gold": "庙社稷",
+          "picked": "庙社稷",
+          "correct": true,
+          "score_gold": -5.692,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0014",
+          "gold": "月盈则食",
+          "picked": "月盈则食",
+          "correct": true,
+          "score_gold": -3.473,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0015",
+          "gold": "鼓或罢",
+          "picked": "鼓或罢",
+          "correct": true,
+          "score_gold": -3.575,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0016",
+          "gold": "可荣以",
+          "picked": "可荣以",
+          "correct": true,
+          "score_gold": -5.852,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0017",
+          "gold": "反常",
+          "picked": "万物",
+          "correct": false,
+          "score_gold": -8.089,
+          "margin": 1.2
+        },
+        {
+          "id": "周易_经传#0018",
+          "gold": "前禽",
+          "picked": "前禽",
+          "correct": true,
+          "score_gold": -4.377,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0019",
+          "gold": "初九",
+          "picked": "初九",
+          "correct": true,
+          "score_gold": -3.906,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0020",
+          "gold": "亦可丑",
+          "picked": "亦可丑",
+          "correct": true,
+          "score_gold": -5.7,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0021",
+          "gold": "失类",
+          "picked": "失类",
+          "correct": true,
+          "score_gold": -6.179,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0022",
+          "gold": "大无功",
+          "picked": "大无功",
+          "correct": true,
+          "score_gold": -6.535,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0023",
+          "gold": "内喜之",
+          "picked": "内喜之",
+          "correct": true,
+          "score_gold": -6.102,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0024",
+          "gold": "合志",
+          "picked": "合志",
+          "correct": true,
+          "score_gold": -4.379,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0025",
+          "gold": "以厚",
+          "picked": "以厚",
+          "correct": true,
+          "score_gold": -4.158,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0026",
+          "gold": "信志",
+          "picked": "信志",
+          "correct": true,
+          "score_gold": -4.394,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0027",
+          "gold": "故受",
+          "picked": "故受",
+          "correct": true,
+          "score_gold": -4.006,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0028",
+          "gold": "故受之",
+          "picked": "故受之",
+          "correct": true,
+          "score_gold": -6.975,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0029",
+          "gold": "下险",
+          "picked": "下险",
+          "correct": true,
+          "score_gold": -2.403,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0030",
+          "gold": "有始",
+          "picked": "有始",
+          "correct": true,
+          "score_gold": -6.39,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0031",
+          "gold": "三十",
+          "picked": "三十",
+          "correct": true,
+          "score_gold": -3.479,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0032",
+          "gold": "正有",
+          "picked": "正有",
+          "correct": true,
+          "score_gold": -6.397,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0033",
+          "gold": "其时",
+          "picked": "其时",
+          "correct": true,
+          "score_gold": -7.389,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0034",
+          "gold": "闷不",
+          "picked": "闷不",
+          "correct": true,
+          "score_gold": -5.977,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0035",
+          "gold": "文言曰",
+          "picked": "文言曰",
+          "correct": true,
+          "score_gold": -3.582,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0036",
+          "gold": "物而",
+          "picked": "物而",
+          "correct": true,
+          "score_gold": -4.783,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0037",
+          "gold": "天三地",
+          "picked": "天三地",
+          "correct": true,
+          "score_gold": -0.295,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0038",
+          "gold": "人则",
+          "picked": "人则",
+          "correct": true,
+          "score_gold": -2.194,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0039",
+          "gold": "官以治",
+          "picked": "官以治",
+          "correct": true,
+          "score_gold": -3.861,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0040",
+          "gold": "其身而",
+          "picked": "其身而",
+          "correct": true,
+          "score_gold": -5.512,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0041",
+          "gold": "神明",
+          "picked": "神明",
+          "correct": true,
+          "score_gold": -5.828,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0000",
+          "gold": "一卦",
+          "picked": "属阳",
+          "correct": false,
+          "score_gold": -7.656,
+          "margin": 0.035
+        },
+        {
+          "id": "周易正义#0001",
+          "gold": "岂非正性命之",
+          "picked": "岂非正性命之",
+          "correct": true,
+          "score_gold": -4.043,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0003",
+          "gold": "之行",
+          "picked": "之行",
+          "correct": true,
+          "score_gold": -5.891,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0004",
+          "gold": "通理者",
+          "picked": "通理者",
+          "correct": true,
+          "score_gold": -5.941,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0005",
+          "gold": "志者",
+          "picked": "志者",
+          "correct": true,
+          "score_gold": -3.854,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0006",
+          "gold": "一阴而为",
+          "picked": "一阴而为",
+          "correct": true,
+          "score_gold": -6.99,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0007",
+          "gold": "赐不",
+          "picked": "赐不",
+          "correct": true,
+          "score_gold": -4.121,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0009",
+          "gold": "所遐",
+          "picked": "道乃",
+          "correct": false,
+          "score_gold": -7.012,
+          "margin": 0.053
+        },
+        {
+          "id": "周易正义#0010",
+          "gold": "以中",
+          "picked": "以中",
+          "correct": true,
+          "score_gold": -5.142,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0011",
+          "gold": "不见",
+          "picked": "不见",
+          "correct": true,
+          "score_gold": -5.516,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0013",
+          "gold": "人作",
+          "picked": "人作",
+          "correct": true,
+          "score_gold": -4.495,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0014",
+          "gold": "必始于",
+          "picked": "必始于",
+          "correct": true,
+          "score_gold": -6.948,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0015",
+          "gold": "上下之",
+          "picked": "上下之",
+          "correct": true,
+          "score_gold": -7.403,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0016",
+          "gold": "途径大",
+          "picked": "时逢空",
+          "correct": false,
+          "score_gold": -6.913,
+          "margin": 0.099
+        },
+        {
+          "id": "周易正义#0017",
+          "gold": "已衰",
+          "picked": "已衰",
+          "correct": true,
+          "score_gold": -5.006,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0018",
+          "gold": "四处",
+          "picked": "还作",
+          "correct": false,
+          "score_gold": -5.695,
+          "margin": 0.339
+        },
+        {
+          "id": "周易正义#0019",
+          "gold": "滕口说",
+          "picked": "故受之",
+          "correct": false,
+          "score_gold": -5.732,
+          "margin": 0.297
+        },
+        {
+          "id": "周易正义#0020",
+          "gold": "其居",
+          "picked": "其居",
+          "correct": true,
+          "score_gold": -4.146,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0021",
+          "gold": "不回",
+          "picked": "不回",
+          "correct": true,
+          "score_gold": -6.156,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0022",
+          "gold": "故就",
+          "picked": "故就",
+          "correct": true,
+          "score_gold": -4.578,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0023",
+          "gold": "于柔",
+          "picked": "于柔",
+          "correct": true,
+          "score_gold": -7.385,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0024",
+          "gold": "九二体",
+          "picked": "九二体",
+          "correct": true,
+          "score_gold": -7.181,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0025",
+          "gold": "以比于四",
+          "picked": "以比于四",
+          "correct": true,
+          "score_gold": -5.278,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0026",
+          "gold": "故以",
+          "picked": "故以",
+          "correct": true,
+          "score_gold": -4.628,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0027",
+          "gold": "位凝命",
+          "picked": "位凝命",
+          "correct": true,
+          "score_gold": -5.121,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0028",
+          "gold": "以明背即止",
+          "picked": "以明背即止",
+          "correct": true,
+          "score_gold": -4.354,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0029",
+          "gold": "幽人之",
+          "picked": "幽人之",
+          "correct": true,
+          "score_gold": -4.718,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0030",
+          "gold": "无所同",
+          "picked": "九二体",
+          "correct": false,
+          "score_gold": -7.841,
+          "margin": 0.68
+        },
+        {
+          "id": "周易正义#0031",
+          "gold": "义曰",
+          "picked": "义曰",
+          "correct": true,
+          "score_gold": -4.075,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0032",
+          "gold": "小人有过",
+          "picked": "小人有过",
+          "correct": true,
+          "score_gold": -6.178,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0033",
+          "gold": "而耽于乐之",
+          "picked": "而耽于乐之",
+          "correct": true,
+          "score_gold": -5.801,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0034",
+          "gold": "其辞",
+          "picked": "其辞",
+          "correct": true,
+          "score_gold": -1.895,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0035",
+          "gold": "烦乱",
+          "picked": "烦乱",
+          "correct": true,
+          "score_gold": -6.204,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0036",
+          "gold": "日月",
+          "picked": "日月",
+          "correct": true,
+          "score_gold": -4.728,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0038",
+          "gold": "楫皆云之",
+          "picked": "楫皆云之",
+          "correct": true,
+          "score_gold": -3.965,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0039",
+          "gold": "至终末阐明",
+          "picked": "至终末阐明",
+          "correct": true,
+          "score_gold": -5.573,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0040",
+          "gold": "各成其",
+          "picked": "各成其",
+          "correct": true,
+          "score_gold": -5.966,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0041",
+          "gold": "故为",
+          "picked": "故为",
+          "correct": true,
+          "score_gold": -5.13,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0000",
+          "gold": "属阳",
+          "picked": "属阳",
+          "correct": true,
+          "score_gold": -5.772,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0001",
+          "gold": "见识",
+          "picked": "见识",
+          "correct": true,
+          "score_gold": -6.07,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0002",
+          "gold": "及俱",
+          "picked": "自病",
+          "correct": false,
+          "score_gold": -6.439,
+          "margin": 0.118
+        },
+        {
+          "id": "渊海子平#0003",
+          "gold": "多湿",
+          "picked": "多湿",
+          "correct": true,
+          "score_gold": -6.821,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0004",
+          "gold": "温柔珠玉不相",
+          "picked": "温柔珠玉不相",
+          "correct": true,
+          "score_gold": -5.749,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0005",
+          "gold": "重来数不",
+          "picked": "论配五色",
+          "correct": false,
+          "score_gold": -6.829,
+          "margin": 0.032
+        },
+        {
+          "id": "渊海子平#0006",
+          "gold": "年坐卯",
+          "picked": "年坐卯",
+          "correct": true,
+          "score_gold": -6.086,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0007",
+          "gold": "公侯",
+          "picked": "公侯",
+          "correct": true,
+          "score_gold": -4.707,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0008",
+          "gold": "多有",
+          "picked": "多有",
+          "correct": true,
+          "score_gold": -6.847,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0009",
+          "gold": "官失",
+          "picked": "官失",
+          "correct": true,
+          "score_gold": -5.388,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0010",
+          "gold": "故克",
+          "picked": "故克",
+          "correct": true,
+          "score_gold": -3.329,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0011",
+          "gold": "行卯",
+          "picked": "其辞",
+          "correct": false,
+          "score_gold": -8.044,
+          "margin": 0.514
+        },
+        {
+          "id": "渊海子平#0012",
+          "gold": "履中和之",
+          "picked": "履中和之",
+          "correct": true,
+          "score_gold": -6.063,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0013",
+          "gold": "财官",
+          "picked": "财官",
+          "correct": true,
+          "score_gold": -6.238,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0014",
+          "gold": "夫益",
+          "picked": "夫益",
+          "correct": true,
+          "score_gold": -3.246,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0015",
+          "gold": "戌休见",
+          "picked": "戌休见",
+          "correct": true,
+          "score_gold": -1.997,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0016",
+          "gold": "则知亲荫名",
+          "picked": "而耽于乐之",
+          "correct": false,
+          "score_gold": -8.601,
+          "margin": 1.348
+        },
+        {
+          "id": "渊海子平#0017",
+          "gold": "官乡必",
+          "picked": "官乡必",
+          "correct": true,
+          "score_gold": -7.716,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0018",
+          "gold": "犯淫讹",
+          "picked": "加临三",
+          "correct": false,
+          "score_gold": -6.51,
+          "margin": 0.391
+        },
+        {
+          "id": "渊海子平#0019",
+          "gold": "当官讼",
+          "picked": "大无功",
+          "correct": false,
+          "score_gold": -7.154,
+          "margin": 0.569
+        },
+        {
+          "id": "渊海子平#0020",
+          "gold": "小之",
+          "picked": "小之",
+          "correct": true,
+          "score_gold": -6.804,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0021",
+          "gold": "还作",
+          "picked": "还作",
+          "correct": true,
+          "score_gold": -6.185,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0022",
+          "gold": "东西南北是",
+          "picked": "东西南北是",
+          "correct": true,
+          "score_gold": -4.228,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0023",
+          "gold": "因妻发",
+          "picked": "官之位",
+          "correct": false,
+          "score_gold": -6.87,
+          "margin": 0.099
+        },
+        {
+          "id": "渊海子平#0024",
+          "gold": "德为救",
+          "picked": "德为救",
+          "correct": true,
+          "score_gold": -7.469,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0025",
+          "gold": "厚而",
+          "picked": "厚而",
+          "correct": true,
+          "score_gold": -5.809,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0026",
+          "gold": "月二",
+          "picked": "以厚",
+          "correct": false,
+          "score_gold": -7.718,
+          "margin": 1.291
+        },
+        {
+          "id": "渊海子平#0027",
+          "gold": "功名之",
+          "picked": "功名之",
+          "correct": true,
+          "score_gold": -4.808,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0028",
+          "gold": "官之位",
+          "picked": "官之位",
+          "correct": true,
+          "score_gold": -6.995,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0029",
+          "gold": "范数终",
+          "picked": "范数终",
+          "correct": true,
+          "score_gold": -4.36,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0030",
+          "gold": "庙之",
+          "picked": "庙之",
+          "correct": true,
+          "score_gold": -3.137,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0031",
+          "gold": "将来出",
+          "picked": "加临三",
+          "correct": false,
+          "score_gold": -7.5,
+          "margin": 1.0
+        },
+        {
+          "id": "渊海子平#0032",
+          "gold": "而后",
+          "picked": "而后",
+          "correct": true,
+          "score_gold": -1.26,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0033",
+          "gold": "当求不见之",
+          "picked": "当求不见之",
+          "correct": true,
+          "score_gold": -6.496,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0034",
+          "gold": "无非造",
+          "picked": "无非造",
+          "correct": true,
+          "score_gold": -4.848,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0035",
+          "gold": "十有九",
+          "picked": "十有九",
+          "correct": true,
+          "score_gold": -5.837,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0036",
+          "gold": "知合",
+          "picked": "知合",
+          "correct": true,
+          "score_gold": -3.549,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0037",
+          "gold": "枷带",
+          "picked": "枷带",
+          "correct": true,
+          "score_gold": -3.574,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0038",
+          "gold": "时逢空",
+          "picked": "十有九",
+          "correct": false,
+          "score_gold": -5.592,
+          "margin": 0.496
+        },
+        {
+          "id": "渊海子平#0039",
+          "gold": "干上",
+          "picked": "小之",
+          "correct": false,
+          "score_gold": -7.164,
+          "margin": 0.082
+        },
+        {
+          "id": "渊海子平#0040",
+          "gold": "庚辛",
+          "picked": "庚辛",
+          "correct": true,
+          "score_gold": -7.184,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0041",
+          "gold": "听衰乐以",
+          "picked": "还从日下",
+          "correct": false,
+          "score_gold": -7.098,
+          "margin": 0.024
+        },
+        {
+          "id": "滴天髓#0000",
+          "gold": "识三元",
+          "picked": "识三元",
+          "correct": true,
+          "score_gold": -6.498,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0001",
+          "gold": "机须理",
+          "picked": "机须理",
+          "correct": true,
+          "score_gold": -4.449,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0002",
+          "gold": "癸为",
+          "picked": "癸为",
+          "correct": true,
+          "score_gold": -2.5,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0003",
+          "gold": "甲禄于",
+          "picked": "大无功",
+          "correct": false,
+          "score_gold": -4.808,
+          "margin": 0.059
+        },
+        {
+          "id": "滴天髓#0004",
+          "gold": "遂炎上之",
+          "picked": "遂炎上之",
+          "correct": true,
+          "score_gold": -6.574,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0005",
+          "gold": "湿土能润",
+          "picked": "湿土能润",
+          "correct": true,
+          "score_gold": -4.777,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0006",
+          "gold": "不赖",
+          "picked": "水克",
+          "correct": false,
+          "score_gold": -5.835,
+          "margin": 0.03
+        },
+        {
+          "id": "滴天髓#0007",
+          "gold": "生地之必",
+          "picked": "生地之必",
+          "correct": true,
+          "score_gold": -6.46,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0008",
+          "gold": "则午因冲而",
+          "picked": "则午因冲而",
+          "correct": true,
+          "score_gold": -3.824,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0009",
+          "gold": "阳气昌",
+          "picked": "阳气昌",
+          "correct": true,
+          "score_gold": -5.964,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0010",
+          "gold": "亦是煞",
+          "picked": "亦是煞",
+          "correct": true,
+          "score_gold": -4.592,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0011",
+          "gold": "干属火",
+          "picked": "干属火",
+          "correct": true,
+          "score_gold": -4.557,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0012",
+          "gold": "者宜补其",
+          "picked": "者宜补其",
+          "correct": true,
+          "score_gold": -0.428,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0013",
+          "gold": "干头无",
+          "picked": "干头无",
+          "correct": true,
+          "score_gold": -6.569,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0014",
+          "gold": "印八格之",
+          "picked": "印八格之",
+          "correct": true,
+          "score_gold": -5.031,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0015",
+          "gold": "之情依乎官",
+          "picked": "之情依乎官",
+          "correct": true,
+          "score_gold": -5.054,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0016",
+          "gold": "宜见印",
+          "picked": "宜见印",
+          "correct": true,
+          "score_gold": -6.446,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0017",
+          "gold": "姓能出",
+          "picked": "姓能出",
+          "correct": true,
+          "score_gold": -5.64,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0018",
+          "gold": "泄忌神之物",
+          "picked": "以明背即止",
+          "correct": false,
+          "score_gold": -7.65,
+          "margin": 0.197
+        },
+        {
+          "id": "滴天髓#0019",
+          "gold": "谓之运冲",
+          "picked": "谓之运冲",
+          "correct": true,
+          "score_gold": -5.938,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0020",
+          "gold": "主喜",
+          "picked": "主喜",
+          "correct": true,
+          "score_gold": -4.49,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0021",
+          "gold": "四柱俱无可用",
+          "picked": "四柱俱无可用",
+          "correct": true,
+          "score_gold": -6.62,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0022",
+          "gold": "在损",
+          "picked": "在损",
+          "correct": true,
+          "score_gold": -6.359,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0023",
+          "gold": "之妙",
+          "picked": "之妙",
+          "correct": true,
+          "score_gold": -5.194,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0024",
+          "gold": "不可",
+          "picked": "不可",
+          "correct": true,
+          "score_gold": -2.265,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0025",
+          "gold": "土用事",
+          "picked": "土用事",
+          "correct": true,
+          "score_gold": -6.948,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0026",
+          "gold": "此关若通也",
+          "picked": "东西南北是",
+          "correct": false,
+          "score_gold": -5.557,
+          "margin": 0.245
+        },
+        {
+          "id": "滴天髓#0027",
+          "gold": "用假终",
+          "picked": "用假终",
+          "correct": true,
+          "score_gold": -3.587,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0028",
+          "gold": "者常",
+          "picked": "者常",
+          "correct": true,
+          "score_gold": -4.715,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0029",
+          "gold": "可爱之神",
+          "picked": "可爱之神",
+          "correct": true,
+          "score_gold": -5.421,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0030",
+          "gold": "克火",
+          "picked": "克火",
+          "correct": true,
+          "score_gold": -4.06,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0031",
+          "gold": "水克",
+          "picked": "水克",
+          "correct": true,
+          "score_gold": -4.06,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0032",
+          "gold": "不可",
+          "picked": "不可",
+          "correct": true,
+          "score_gold": -5.231,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0033",
+          "gold": "乎损下益",
+          "picked": "乎损下益",
+          "correct": true,
+          "score_gold": -6.419,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0034",
+          "gold": "月日",
+          "picked": "月日",
+          "correct": true,
+          "score_gold": -6.272,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0035",
+          "gold": "仁之性行于礼",
+          "picked": "仁之性行于礼",
+          "correct": true,
+          "score_gold": -5.692,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0036",
+          "gold": "藏于",
+          "picked": "藏于",
+          "correct": true,
+          "score_gold": -7.483,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0037",
+          "gold": "土而入",
+          "picked": "土而入",
+          "correct": true,
+          "score_gold": -0.36,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0038",
+          "gold": "任闲",
+          "picked": "之妙",
+          "correct": false,
+          "score_gold": -7.793,
+          "margin": 0.006
+        },
+        {
+          "id": "滴天髓#0039",
+          "gold": "父母",
+          "picked": "人则",
+          "correct": false,
+          "score_gold": -5.857,
+          "margin": 0.316
+        },
+        {
+          "id": "滴天髓#0040",
+          "gold": "岁之前",
+          "picked": "岁之前",
+          "correct": true,
+          "score_gold": -3.908,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0041",
+          "gold": "遇财",
+          "picked": "遇财",
+          "correct": true,
+          "score_gold": -7.086,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0000",
+          "gold": "一中一",
+          "picked": "一中一",
+          "correct": true,
+          "score_gold": -6.321,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0001",
+          "gold": "阴盛",
+          "picked": "阴盛",
+          "correct": true,
+          "score_gold": -6.612,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0002",
+          "gold": "万物",
+          "picked": "万物",
+          "correct": true,
+          "score_gold": -5.521,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0003",
+          "gold": "寞有",
+          "picked": "寞有",
+          "correct": true,
+          "score_gold": -5.519,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0004",
+          "gold": "上单",
+          "picked": "上单",
+          "correct": true,
+          "score_gold": -6.095,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0005",
+          "gold": "名在此",
+          "picked": "名在此",
+          "correct": true,
+          "score_gold": -4.482,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0006",
+          "gold": "不可",
+          "picked": "不可",
+          "correct": true,
+          "score_gold": -5.626,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0007",
+          "gold": "贪过",
+          "picked": "贪过",
+          "correct": true,
+          "score_gold": -4.395,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0008",
+          "gold": "羡锦",
+          "picked": "羡锦",
+          "correct": true,
+          "score_gold": -4.634,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0009",
+          "gold": "途从此始",
+          "picked": "途从此始",
+          "correct": true,
+          "score_gold": -5.969,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0010",
+          "gold": "泽之",
+          "picked": "泽之",
+          "correct": true,
+          "score_gold": -5.429,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0011",
+          "gold": "还从日下",
+          "picked": "还从日下",
+          "correct": true,
+          "score_gold": -5.518,
+          "margin": 0.0
+        }
+      ]
+    },
+    "multi4_encoded": {
+      "correct": 212,
+      "n": 300,
+      "accuracy": 0.7067,
+      "samples": [
+        {
+          "id": "三命通会_四库本#0000",
+          "gold": "历志",
+          "picked": "历志",
+          "correct": true,
+          "score_gold": -8.07,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0001",
+          "gold": "夜及水恶",
+          "picked": "月盈则食",
+          "correct": false,
+          "score_gold": -11.576,
+          "margin": 0.925
+        },
+        {
+          "id": "三命通会_四库本#0002",
+          "gold": "有风冲",
+          "picked": "有物明",
+          "correct": false,
+          "score_gold": -8.882,
+          "margin": 0.577
+        },
+        {
+          "id": "三命通会_四库本#0003",
+          "gold": "者至",
+          "picked": "者至",
+          "correct": true,
+          "score_gold": -8.33,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0004",
+          "gold": "知其故因偏览",
+          "picked": "知其故因偏览",
+          "correct": true,
+          "score_gold": -6.836,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0005",
+          "gold": "有福气贵神扶",
+          "picked": "有福气贵神扶",
+          "correct": true,
+          "score_gold": -7.586,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0006",
+          "gold": "甲申",
+          "picked": "子时",
+          "correct": false,
+          "score_gold": -8.713,
+          "margin": 0.025
+        },
+        {
+          "id": "三命通会_四库本#0007",
+          "gold": "力莫",
+          "picked": "力莫",
+          "correct": true,
+          "score_gold": -7.995,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0008",
+          "gold": "为财内",
+          "picked": "为财内",
+          "correct": true,
+          "score_gold": -8.254,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0009",
+          "gold": "谁信子申更主",
+          "picked": "谁信子申更主",
+          "correct": true,
+          "score_gold": -7.006,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0010",
+          "gold": "寅时刑合格中",
+          "picked": "有福气贵神扶",
+          "correct": false,
+          "score_gold": -8.962,
+          "margin": 0.931
+        },
+        {
+          "id": "三命通会_四库本#0011",
+          "gold": "吉变凶化煞为",
+          "picked": "吉变凶化煞为",
+          "correct": true,
+          "score_gold": -6.278,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0012",
+          "gold": "皆为福",
+          "picked": "皆为福",
+          "correct": true,
+          "score_gold": -8.619,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0013",
+          "gold": "酉地为木困金",
+          "picked": "酉地为木困金",
+          "correct": true,
+          "score_gold": -8.048,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0014",
+          "gold": "最紧",
+          "picked": "最紧",
+          "correct": true,
+          "score_gold": -9.626,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0015",
+          "gold": "辛辛乙互换",
+          "picked": "辛辛乙互换",
+          "correct": true,
+          "score_gold": -8.253,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0016",
+          "gold": "化之类谓",
+          "picked": "化之类谓",
+          "correct": true,
+          "score_gold": -6.691,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0017",
+          "gold": "加临三",
+          "picked": "加临三",
+          "correct": true,
+          "score_gold": -7.323,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0018",
+          "gold": "夭折",
+          "picked": "有体",
+          "correct": false,
+          "score_gold": -7.846,
+          "margin": 0.761
+        },
+        {
+          "id": "三命通会_四库本#0019",
+          "gold": "也反",
+          "picked": "也反",
+          "correct": true,
+          "score_gold": -7.812,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0020",
+          "gold": "戊午宇文",
+          "picked": "戊午宇文",
+          "correct": true,
+          "score_gold": -6.96,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0021",
+          "gold": "子王",
+          "picked": "子王",
+          "correct": true,
+          "score_gold": -8.898,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0022",
+          "gold": "月通金",
+          "picked": "一中一",
+          "correct": false,
+          "score_gold": -9.058,
+          "margin": 0.096
+        },
+        {
+          "id": "三命通会_四库本#0023",
+          "gold": "元戎",
+          "picked": "元戎",
+          "correct": true,
+          "score_gold": -5.849,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0024",
+          "gold": "巨商晚贫",
+          "picked": "履中和之",
+          "correct": false,
+          "score_gold": -10.265,
+          "margin": 0.952
+        },
+        {
+          "id": "三命通会_四库本#0025",
+          "gold": "子魁罡行",
+          "picked": "大亨以正",
+          "correct": false,
+          "score_gold": -9.983,
+          "margin": 1.114
+        },
+        {
+          "id": "三命通会_四库本#0026",
+          "gold": "旺吉寅",
+          "picked": "旺吉寅",
+          "correct": true,
+          "score_gold": -7.913,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0027",
+          "gold": "土正",
+          "picked": "逢庚",
+          "correct": false,
+          "score_gold": -7.57,
+          "margin": 0.022
+        },
+        {
+          "id": "三命通会_四库本#0028",
+          "gold": "申辛丑",
+          "picked": "申辛丑",
+          "correct": true,
+          "score_gold": -7.886,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0029",
+          "gold": "亥太守乙",
+          "picked": "亥太守乙",
+          "correct": true,
+          "score_gold": -8.492,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0030",
+          "gold": "通金水",
+          "picked": "通金水",
+          "correct": true,
+          "score_gold": -8.972,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0031",
+          "gold": "丙辰时柱",
+          "picked": "巨商晚贫",
+          "correct": false,
+          "score_gold": -9.504,
+          "margin": 0.475
+        },
+        {
+          "id": "三命通会_四库本#0032",
+          "gold": "不死见辛",
+          "picked": "月盈则食",
+          "correct": false,
+          "score_gold": -7.254,
+          "margin": 0.133
+        },
+        {
+          "id": "三命通会_四库本#0033",
+          "gold": "木赞助",
+          "picked": "有风冲",
+          "correct": false,
+          "score_gold": -8.734,
+          "margin": 0.856
+        },
+        {
+          "id": "三命通会_四库本#0034",
+          "gold": "有物明",
+          "picked": "有物明",
+          "correct": true,
+          "score_gold": -9.882,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0035",
+          "gold": "外拱者申辰",
+          "picked": "外拱者申辰",
+          "correct": true,
+          "score_gold": -5.286,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0036",
+          "gold": "其八九",
+          "picked": "其八九",
+          "correct": true,
+          "score_gold": -8.095,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0037",
+          "gold": "同处恐",
+          "picked": "同处恐",
+          "correct": true,
+          "score_gold": -7.441,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0038",
+          "gold": "忌篇云四柱伤",
+          "picked": "忌篇云四柱伤",
+          "correct": true,
+          "score_gold": -8.185,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_四库本#0039",
+          "gold": "忽死或危",
+          "picked": "月盈则食",
+          "correct": false,
+          "score_gold": -7.684,
+          "margin": 0.22
+        },
+        {
+          "id": "三命通会_四库本#0040",
+          "gold": "星资助富拟陶",
+          "picked": "葬后之月而受",
+          "correct": false,
+          "score_gold": -9.378,
+          "margin": 1.329
+        },
+        {
+          "id": "三命通会_四库本#0041",
+          "gold": "林三奇在",
+          "picked": "林三奇在",
+          "correct": true,
+          "score_gold": -7.472,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0000",
+          "gold": "高寥廓",
+          "picked": "阳气昌",
+          "correct": false,
+          "score_gold": -9.199,
+          "margin": 0.375
+        },
+        {
+          "id": "三命通会_通行本#0001",
+          "gold": "喜火及",
+          "picked": "加临三",
+          "correct": false,
+          "score_gold": -6.771,
+          "margin": 0.145
+        },
+        {
+          "id": "三命通会_通行本#0002",
+          "gold": "自病",
+          "picked": "之物",
+          "correct": false,
+          "score_gold": -10.06,
+          "margin": 0.848
+        },
+        {
+          "id": "三命通会_通行本#0003",
+          "gold": "水解救",
+          "picked": "通金水",
+          "correct": false,
+          "score_gold": -6.698,
+          "margin": 0.241
+        },
+        {
+          "id": "三命通会_通行本#0004",
+          "gold": "忌冲",
+          "picked": "忌冲",
+          "correct": true,
+          "score_gold": -6.283,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0005",
+          "gold": "白水",
+          "picked": "白水",
+          "correct": true,
+          "score_gold": -4.847,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0006",
+          "gold": "元疏通",
+          "picked": "功名之",
+          "correct": false,
+          "score_gold": -9.421,
+          "margin": 3.655
+        },
+        {
+          "id": "三命通会_通行本#0007",
+          "gold": "怕子寅",
+          "picked": "九二体",
+          "correct": false,
+          "score_gold": -7.247,
+          "margin": 0.29
+        },
+        {
+          "id": "三命通会_通行本#0008",
+          "gold": "四库",
+          "picked": "四库",
+          "correct": true,
+          "score_gold": -10.663,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0009",
+          "gold": "阳贵为得",
+          "picked": "阳贵为得",
+          "correct": true,
+          "score_gold": -4.12,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0010",
+          "gold": "丑戌",
+          "picked": "不赖",
+          "correct": false,
+          "score_gold": -9.169,
+          "margin": 0.617
+        },
+        {
+          "id": "三命通会_通行本#0011",
+          "gold": "中以生我",
+          "picked": "中以生我",
+          "correct": true,
+          "score_gold": -5.908,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0012",
+          "gold": "酉丑月",
+          "picked": "酉丑月",
+          "correct": true,
+          "score_gold": -8.263,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0013",
+          "gold": "无比刃夺",
+          "picked": "戊午宇文",
+          "correct": false,
+          "score_gold": -10.407,
+          "margin": 0.585
+        },
+        {
+          "id": "三命通会_通行本#0014",
+          "gold": "以金",
+          "picked": "以金",
+          "correct": true,
+          "score_gold": -4.752,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0015",
+          "gold": "逢庚",
+          "picked": "逢庚",
+          "correct": true,
+          "score_gold": -8.123,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0016",
+          "gold": "壬子",
+          "picked": "壬子",
+          "correct": true,
+          "score_gold": -10.638,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0017",
+          "gold": "午未",
+          "picked": "午未",
+          "correct": true,
+          "score_gold": -6.049,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0018",
+          "gold": "令柱",
+          "picked": "令柱",
+          "correct": true,
+          "score_gold": -6.603,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0019",
+          "gold": "一点财",
+          "picked": "故受之",
+          "correct": false,
+          "score_gold": -6.556,
+          "margin": 0.138
+        },
+        {
+          "id": "三命通会_通行本#0020",
+          "gold": "官星七煞喜",
+          "picked": "官星七煞喜",
+          "correct": true,
+          "score_gold": -8.65,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0021",
+          "gold": "闷乱",
+          "picked": "闷乱",
+          "correct": true,
+          "score_gold": -6.254,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0022",
+          "gold": "主弱财官少",
+          "picked": "官星七煞喜",
+          "correct": false,
+          "score_gold": -5.825,
+          "margin": 0.305
+        },
+        {
+          "id": "三命通会_通行本#0023",
+          "gold": "年日时合成",
+          "picked": "年日时合成",
+          "correct": true,
+          "score_gold": -6.262,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0024",
+          "gold": "稍得土",
+          "picked": "言得土",
+          "correct": false,
+          "score_gold": -7.237,
+          "margin": 0.725
+        },
+        {
+          "id": "三命通会_通行本#0025",
+          "gold": "遇贵",
+          "picked": "子时",
+          "correct": false,
+          "score_gold": -9.534,
+          "margin": 3.034
+        },
+        {
+          "id": "三命通会_通行本#0026",
+          "gold": "家道",
+          "picked": "生时",
+          "correct": false,
+          "score_gold": -8.482,
+          "margin": 0.651
+        },
+        {
+          "id": "三命通会_通行本#0027",
+          "gold": "生时",
+          "picked": "生时",
+          "correct": true,
+          "score_gold": -10.682,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0028",
+          "gold": "化气得天",
+          "picked": "大亨以正",
+          "correct": false,
+          "score_gold": -7.883,
+          "margin": 0.442
+        },
+        {
+          "id": "三命通会_通行本#0029",
+          "gold": "孤后",
+          "picked": "人则",
+          "correct": false,
+          "score_gold": -6.926,
+          "margin": 0.232
+        },
+        {
+          "id": "三命通会_通行本#0030",
+          "gold": "夭贱贫",
+          "picked": "月通金",
+          "correct": false,
+          "score_gold": -7.374,
+          "margin": 1.24
+        },
+        {
+          "id": "三命通会_通行本#0031",
+          "gold": "子时",
+          "picked": "子时",
+          "correct": true,
+          "score_gold": -4.181,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0033",
+          "gold": "水运",
+          "picked": "水运",
+          "correct": true,
+          "score_gold": -4.536,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0035",
+          "gold": "非真",
+          "picked": "非真",
+          "correct": true,
+          "score_gold": -5.329,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0036",
+          "gold": "与日克",
+          "picked": "与日克",
+          "correct": true,
+          "score_gold": -5.663,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0037",
+          "gold": "支纳音",
+          "picked": "德为救",
+          "correct": false,
+          "score_gold": -10.038,
+          "margin": 0.191
+        },
+        {
+          "id": "三命通会_通行本#0038",
+          "gold": "秋天宜以保持",
+          "picked": "知其故因偏览",
+          "correct": false,
+          "score_gold": -11.064,
+          "margin": 1.156
+        },
+        {
+          "id": "三命通会_通行本#0039",
+          "gold": "合去财亦",
+          "picked": "合去财亦",
+          "correct": true,
+          "score_gold": -6.76,
+          "margin": 0.0
+        },
+        {
+          "id": "三命通会_通行本#0040",
+          "gold": "势为福若",
+          "picked": "生地之必",
+          "correct": false,
+          "score_gold": -7.991,
+          "margin": 0.237
+        },
+        {
+          "id": "三命通会_通行本#0041",
+          "gold": "蛇持",
+          "picked": "蛇持",
+          "correct": true,
+          "score_gold": -9.004,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0000",
+          "gold": "释名",
+          "picked": "释名",
+          "correct": true,
+          "score_gold": -9.174,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0001",
+          "gold": "有体",
+          "picked": "志者",
+          "correct": false,
+          "score_gold": -8.289,
+          "margin": 2.12
+        },
+        {
+          "id": "五行大义#0002",
+          "gold": "也愁",
+          "picked": "也愁",
+          "correct": true,
+          "score_gold": -9.775,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0003",
+          "gold": "揆然",
+          "picked": "合志",
+          "correct": false,
+          "score_gold": -7.388,
+          "margin": 0.645
+        },
+        {
+          "id": "五行大义#0004",
+          "gold": "属之",
+          "picked": "泽之",
+          "correct": false,
+          "score_gold": -6.784,
+          "margin": 0.227
+        },
+        {
+          "id": "五行大义#0005",
+          "gold": "一者起大衍",
+          "picked": "东西南北是",
+          "correct": false,
+          "score_gold": -9.584,
+          "margin": 0.143
+        },
+        {
+          "id": "五行大义#0006",
+          "gold": "物之",
+          "picked": "物之",
+          "correct": true,
+          "score_gold": -4.456,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0007",
+          "gold": "生成数",
+          "picked": "范数终",
+          "correct": false,
+          "score_gold": -10.281,
+          "margin": 0.946
+        },
+        {
+          "id": "五行大义#0008",
+          "gold": "之物",
+          "picked": "之物",
+          "correct": true,
+          "score_gold": -3.605,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0009",
+          "gold": "天一至地",
+          "picked": "天一至地",
+          "correct": true,
+          "score_gold": -8.203,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0010",
+          "gold": "数支",
+          "picked": "数支",
+          "correct": true,
+          "score_gold": -7.267,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0011",
+          "gold": "音数",
+          "picked": "音数",
+          "correct": true,
+          "score_gold": -6.35,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0012",
+          "gold": "言得土",
+          "picked": "识三元",
+          "correct": false,
+          "score_gold": -7.795,
+          "margin": 0.611
+        },
+        {
+          "id": "五行大义#0013",
+          "gold": "死所",
+          "picked": "死所",
+          "correct": true,
+          "score_gold": -7.422,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0014",
+          "gold": "论生死所五",
+          "picked": "内君子而外",
+          "correct": false,
+          "score_gold": -10.772,
+          "margin": 2.071
+        },
+        {
+          "id": "五行大义#0015",
+          "gold": "土王",
+          "picked": "土王",
+          "correct": true,
+          "score_gold": -10.227,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0016",
+          "gold": "以父母临官中",
+          "picked": "岂非正性命之",
+          "correct": false,
+          "score_gold": -10.929,
+          "margin": 2.693
+        },
+        {
+          "id": "五行大义#0017",
+          "gold": "葬后之月而受",
+          "picked": "仁之性行于礼",
+          "correct": false,
+          "score_gold": -9.003,
+          "margin": 1.011
+        },
+        {
+          "id": "五行大义#0018",
+          "gold": "时休王",
+          "picked": "时休王",
+          "correct": true,
+          "score_gold": -7.27,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0019",
+          "gold": "支干",
+          "picked": "四库",
+          "correct": false,
+          "score_gold": -11.213,
+          "margin": 1.512
+        },
+        {
+          "id": "五行大义#0020",
+          "gold": "十五度四",
+          "picked": "十五度四",
+          "correct": true,
+          "score_gold": -4.352,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0021",
+          "gold": "度四分",
+          "picked": "度四分",
+          "correct": true,
+          "score_gold": -4.813,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0022",
+          "gold": "一论五行体杂",
+          "picked": "一论五行体杂",
+          "correct": true,
+          "score_gold": -5.705,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0023",
+          "gold": "杂凡",
+          "picked": "其居",
+          "correct": false,
+          "score_gold": -9.892,
+          "margin": 1.578
+        },
+        {
+          "id": "五行大义#0024",
+          "gold": "有五",
+          "picked": "有五",
+          "correct": true,
+          "score_gold": -6.316,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0025",
+          "gold": "位杂五",
+          "picked": "有风冲",
+          "correct": false,
+          "score_gold": -7.739,
+          "margin": 0.638
+        },
+        {
+          "id": "五行大义#0026",
+          "gold": "七星",
+          "picked": "壬子",
+          "correct": false,
+          "score_gold": -10.71,
+          "margin": 2.331
+        },
+        {
+          "id": "五行大义#0027",
+          "gold": "相克五行虽为",
+          "picked": "岂非正性命之",
+          "correct": false,
+          "score_gold": -8.975,
+          "margin": 0.433
+        },
+        {
+          "id": "五行大义#0028",
+          "gold": "论配五色",
+          "picked": "论配五色",
+          "correct": true,
+          "score_gold": -2.283,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0029",
+          "gold": "藏善恶色",
+          "picked": "湿土能润",
+          "correct": false,
+          "score_gold": -7.576,
+          "margin": 0.459
+        },
+        {
+          "id": "五行大义#0030",
+          "gold": "招魂续",
+          "picked": "招魂续",
+          "correct": true,
+          "score_gold": -6.167,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0031",
+          "gold": "五论",
+          "picked": "五论",
+          "correct": true,
+          "score_gold": -9.24,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0032",
+          "gold": "娶妻而吕生",
+          "picked": "娶妻而吕生",
+          "correct": true,
+          "score_gold": -7.543,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0033",
+          "gold": "之下",
+          "picked": "之下",
+          "correct": true,
+          "score_gold": -10.524,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0034",
+          "gold": "将复应阳",
+          "picked": "将复应阳",
+          "correct": true,
+          "score_gold": -8.867,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0035",
+          "gold": "甲子六十",
+          "picked": "甲子六十",
+          "correct": true,
+          "score_gold": -7.77,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0036",
+          "gold": "百三十年为",
+          "picked": "百三十年为",
+          "correct": true,
+          "score_gold": -5.303,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0037",
+          "gold": "夫七政",
+          "picked": "夫七政",
+          "correct": true,
+          "score_gold": -6.488,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0038",
+          "gold": "百六",
+          "picked": "家道",
+          "correct": false,
+          "score_gold": -10.547,
+          "margin": 0.425
+        },
+        {
+          "id": "五行大义#0039",
+          "gold": "等故行",
+          "picked": "等故行",
+          "correct": true,
+          "score_gold": -7.956,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0040",
+          "gold": "百六十五",
+          "picked": "百六十五",
+          "correct": true,
+          "score_gold": -7.617,
+          "margin": 0.0
+        },
+        {
+          "id": "五行大义#0041",
+          "gold": "八风八卦",
+          "picked": "履中和之",
+          "correct": false,
+          "score_gold": -7.825,
+          "margin": 0.593
+        },
+        {
+          "id": "周易_经传#0000",
+          "gold": "第一",
+          "picked": "第一",
+          "correct": true,
+          "score_gold": -4.727,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0001",
+          "gold": "道乃",
+          "picked": "道乃",
+          "correct": true,
+          "score_gold": -7.034,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0002",
+          "gold": "上易经",
+          "picked": "上易经",
+          "correct": true,
+          "score_gold": -4.859,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0003",
+          "gold": "丈人吉",
+          "picked": "丈人吉",
+          "correct": true,
+          "score_gold": -6.493,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0004",
+          "gold": "内君子而外",
+          "picked": "内君子而外",
+          "correct": true,
+          "score_gold": -7.311,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0005",
+          "gold": "而不可",
+          "picked": "而不可",
+          "correct": true,
+          "score_gold": -8.129,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0006",
+          "gold": "二十一卦",
+          "picked": "二十一卦",
+          "correct": true,
+          "score_gold": -7.464,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0007",
+          "gold": "大亨以正",
+          "picked": "重来数不",
+          "correct": false,
+          "score_gold": -7.994,
+          "margin": 0.284
+        },
+        {
+          "id": "周易_经传#0008",
+          "gold": "大耋之嗟",
+          "picked": "大耋之嗟",
+          "correct": true,
+          "score_gold": -4.442,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0009",
+          "gold": "雷在天上",
+          "picked": "雷在天上",
+          "correct": true,
+          "score_gold": -7.325,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0010",
+          "gold": "泽动",
+          "picked": "泽动",
+          "correct": true,
+          "score_gold": -9.367,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0011",
+          "gold": "其行次",
+          "picked": "其行次",
+          "correct": true,
+          "score_gold": -5.397,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0012",
+          "gold": "丧无",
+          "picked": "丧无",
+          "correct": true,
+          "score_gold": -5.354,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0013",
+          "gold": "庙社稷",
+          "picked": "庙社稷",
+          "correct": true,
+          "score_gold": -7.353,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0014",
+          "gold": "月盈则食",
+          "picked": "月盈则食",
+          "correct": true,
+          "score_gold": -6.814,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0015",
+          "gold": "鼓或罢",
+          "picked": "鼓或罢",
+          "correct": true,
+          "score_gold": -2.866,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0016",
+          "gold": "可荣以",
+          "picked": "可荣以",
+          "correct": true,
+          "score_gold": -4.123,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0017",
+          "gold": "反常",
+          "picked": "万物",
+          "correct": false,
+          "score_gold": -8.781,
+          "margin": 2.077
+        },
+        {
+          "id": "周易_经传#0018",
+          "gold": "前禽",
+          "picked": "前禽",
+          "correct": true,
+          "score_gold": -4.377,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0019",
+          "gold": "初九",
+          "picked": "初九",
+          "correct": true,
+          "score_gold": -4.153,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0020",
+          "gold": "亦可丑",
+          "picked": "亦可丑",
+          "correct": true,
+          "score_gold": -5.7,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0021",
+          "gold": "失类",
+          "picked": "失类",
+          "correct": true,
+          "score_gold": -4.64,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0022",
+          "gold": "大无功",
+          "picked": "大无功",
+          "correct": true,
+          "score_gold": -5.562,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0023",
+          "gold": "内喜之",
+          "picked": "识三元",
+          "correct": false,
+          "score_gold": -6.419,
+          "margin": 0.226
+        },
+        {
+          "id": "周易_经传#0024",
+          "gold": "合志",
+          "picked": "合志",
+          "correct": true,
+          "score_gold": -5.862,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0025",
+          "gold": "以厚",
+          "picked": "以厚",
+          "correct": true,
+          "score_gold": -8.667,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0026",
+          "gold": "信志",
+          "picked": "信志",
+          "correct": true,
+          "score_gold": -4.394,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0027",
+          "gold": "故受",
+          "picked": "故受",
+          "correct": true,
+          "score_gold": -4.22,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0028",
+          "gold": "故受之",
+          "picked": "故受之",
+          "correct": true,
+          "score_gold": -5.351,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0029",
+          "gold": "下险",
+          "picked": "下险",
+          "correct": true,
+          "score_gold": -6.116,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0030",
+          "gold": "有始",
+          "picked": "有始",
+          "correct": true,
+          "score_gold": -5.876,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0031",
+          "gold": "三十",
+          "picked": "三十",
+          "correct": true,
+          "score_gold": -3.479,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0032",
+          "gold": "正有",
+          "picked": "正有",
+          "correct": true,
+          "score_gold": -6.989,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0033",
+          "gold": "其时",
+          "picked": "其时",
+          "correct": true,
+          "score_gold": -6.51,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0034",
+          "gold": "闷不",
+          "picked": "音数",
+          "correct": false,
+          "score_gold": -6.541,
+          "margin": 0.355
+        },
+        {
+          "id": "周易_经传#0035",
+          "gold": "文言曰",
+          "picked": "文言曰",
+          "correct": true,
+          "score_gold": -4.849,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0036",
+          "gold": "物而",
+          "picked": "物而",
+          "correct": true,
+          "score_gold": -5.913,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0037",
+          "gold": "天三地",
+          "picked": "天三地",
+          "correct": true,
+          "score_gold": -1.111,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0038",
+          "gold": "人则",
+          "picked": "人则",
+          "correct": true,
+          "score_gold": -2.156,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0039",
+          "gold": "官以治",
+          "picked": "官以治",
+          "correct": true,
+          "score_gold": -5.207,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0040",
+          "gold": "其身而",
+          "picked": "其身而",
+          "correct": true,
+          "score_gold": -5.419,
+          "margin": 0.0
+        },
+        {
+          "id": "周易_经传#0041",
+          "gold": "神明",
+          "picked": "神明",
+          "correct": true,
+          "score_gold": -6.826,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0000",
+          "gold": "一卦",
+          "picked": "属阳",
+          "correct": false,
+          "score_gold": -7.096,
+          "margin": 0.327
+        },
+        {
+          "id": "周易正义#0001",
+          "gold": "岂非正性命之",
+          "picked": "岂非正性命之",
+          "correct": true,
+          "score_gold": -4.676,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0003",
+          "gold": "之行",
+          "picked": "之物",
+          "correct": false,
+          "score_gold": -4.441,
+          "margin": 0.154
+        },
+        {
+          "id": "周易正义#0004",
+          "gold": "通理者",
+          "picked": "通理者",
+          "correct": true,
+          "score_gold": -4.762,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0005",
+          "gold": "志者",
+          "picked": "志者",
+          "correct": true,
+          "score_gold": -4.167,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0006",
+          "gold": "一阴而为",
+          "picked": "一阴而为",
+          "correct": true,
+          "score_gold": -8.822,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0007",
+          "gold": "赐不",
+          "picked": "赐不",
+          "correct": true,
+          "score_gold": -4.534,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0009",
+          "gold": "所遐",
+          "picked": "道乃",
+          "correct": false,
+          "score_gold": -6.957,
+          "margin": 0.207
+        },
+        {
+          "id": "周易正义#0010",
+          "gold": "以中",
+          "picked": "以中",
+          "correct": true,
+          "score_gold": -2.52,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0011",
+          "gold": "不见",
+          "picked": "不见",
+          "correct": true,
+          "score_gold": -4.817,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0013",
+          "gold": "人作",
+          "picked": "人作",
+          "correct": true,
+          "score_gold": -4.933,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0014",
+          "gold": "必始于",
+          "picked": "必始于",
+          "correct": true,
+          "score_gold": -6.759,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0015",
+          "gold": "上下之",
+          "picked": "度四分",
+          "correct": false,
+          "score_gold": -8.497,
+          "margin": 0.342
+        },
+        {
+          "id": "周易正义#0016",
+          "gold": "途径大",
+          "picked": "识三元",
+          "correct": false,
+          "score_gold": -6.734,
+          "margin": 0.169
+        },
+        {
+          "id": "周易正义#0017",
+          "gold": "已衰",
+          "picked": "已衰",
+          "correct": true,
+          "score_gold": -4.685,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0018",
+          "gold": "四处",
+          "picked": "还作",
+          "correct": false,
+          "score_gold": -5.751,
+          "margin": 0.648
+        },
+        {
+          "id": "周易正义#0019",
+          "gold": "滕口说",
+          "picked": "滕口说",
+          "correct": true,
+          "score_gold": -4.005,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0020",
+          "gold": "其居",
+          "picked": "其居",
+          "correct": true,
+          "score_gold": -8.484,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0021",
+          "gold": "不回",
+          "picked": "不回",
+          "correct": true,
+          "score_gold": -7.958,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0022",
+          "gold": "故就",
+          "picked": "故就",
+          "correct": true,
+          "score_gold": -4.547,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0023",
+          "gold": "于柔",
+          "picked": "于柔",
+          "correct": true,
+          "score_gold": -9.871,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0024",
+          "gold": "九二体",
+          "picked": "一中一",
+          "correct": false,
+          "score_gold": -8.776,
+          "margin": 0.146
+        },
+        {
+          "id": "周易正义#0025",
+          "gold": "以比于四",
+          "picked": "以比于四",
+          "correct": true,
+          "score_gold": -5.523,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0026",
+          "gold": "故以",
+          "picked": "故以",
+          "correct": true,
+          "score_gold": -8.473,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0027",
+          "gold": "位凝命",
+          "picked": "位凝命",
+          "correct": true,
+          "score_gold": -4.577,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0028",
+          "gold": "以明背即止",
+          "picked": "以明背即止",
+          "correct": true,
+          "score_gold": -4.354,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0029",
+          "gold": "幽人之",
+          "picked": "幽人之",
+          "correct": true,
+          "score_gold": -4.933,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0030",
+          "gold": "无所同",
+          "picked": "九二体",
+          "correct": false,
+          "score_gold": -7.703,
+          "margin": 0.717
+        },
+        {
+          "id": "周易正义#0031",
+          "gold": "义曰",
+          "picked": "义曰",
+          "correct": true,
+          "score_gold": -6.48,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0032",
+          "gold": "小人有过",
+          "picked": "小人有过",
+          "correct": true,
+          "score_gold": -8.507,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0033",
+          "gold": "而耽于乐之",
+          "picked": "而耽于乐之",
+          "correct": true,
+          "score_gold": -6.102,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0034",
+          "gold": "其辞",
+          "picked": "其辞",
+          "correct": true,
+          "score_gold": -3.917,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0035",
+          "gold": "烦乱",
+          "picked": "烦乱",
+          "correct": true,
+          "score_gold": -6.697,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0036",
+          "gold": "日月",
+          "picked": "之行",
+          "correct": false,
+          "score_gold": -5.146,
+          "margin": 0.125
+        },
+        {
+          "id": "周易正义#0038",
+          "gold": "楫皆云之",
+          "picked": "楫皆云之",
+          "correct": true,
+          "score_gold": -6.668,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0039",
+          "gold": "至终末阐明",
+          "picked": "至终末阐明",
+          "correct": true,
+          "score_gold": -5.573,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0040",
+          "gold": "各成其",
+          "picked": "各成其",
+          "correct": true,
+          "score_gold": -6.161,
+          "margin": 0.0
+        },
+        {
+          "id": "周易正义#0041",
+          "gold": "故为",
+          "picked": "故为",
+          "correct": true,
+          "score_gold": -1.428,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0000",
+          "gold": "属阳",
+          "picked": "属阳",
+          "correct": true,
+          "score_gold": -6.883,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0001",
+          "gold": "见识",
+          "picked": "释名",
+          "correct": false,
+          "score_gold": -7.55,
+          "margin": 0.735
+        },
+        {
+          "id": "渊海子平#0002",
+          "gold": "及俱",
+          "picked": "自病",
+          "correct": false,
+          "score_gold": -8.754,
+          "margin": 2.051
+        },
+        {
+          "id": "渊海子平#0003",
+          "gold": "多湿",
+          "picked": "多湿",
+          "correct": true,
+          "score_gold": -10.43,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0004",
+          "gold": "温柔珠玉不相",
+          "picked": "温柔珠玉不相",
+          "correct": true,
+          "score_gold": -5.749,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0005",
+          "gold": "重来数不",
+          "picked": "重来数不",
+          "correct": true,
+          "score_gold": -5.525,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0006",
+          "gold": "年坐卯",
+          "picked": "年坐卯",
+          "correct": true,
+          "score_gold": -4.699,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0007",
+          "gold": "公侯",
+          "picked": "公侯",
+          "correct": true,
+          "score_gold": -8.201,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0008",
+          "gold": "多有",
+          "picked": "多有",
+          "correct": true,
+          "score_gold": -8.157,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0009",
+          "gold": "官失",
+          "picked": "官失",
+          "correct": true,
+          "score_gold": -4.613,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0010",
+          "gold": "故克",
+          "picked": "故克",
+          "correct": true,
+          "score_gold": -5.138,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0011",
+          "gold": "行卯",
+          "picked": "官失",
+          "correct": false,
+          "score_gold": -10.022,
+          "margin": 0.275
+        },
+        {
+          "id": "渊海子平#0012",
+          "gold": "履中和之",
+          "picked": "履中和之",
+          "correct": true,
+          "score_gold": -5.435,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0013",
+          "gold": "财官",
+          "picked": "财官",
+          "correct": true,
+          "score_gold": -7.46,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0014",
+          "gold": "夫益",
+          "picked": "夫益",
+          "correct": true,
+          "score_gold": -5.266,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0015",
+          "gold": "戌休见",
+          "picked": "戌休见",
+          "correct": true,
+          "score_gold": -1.997,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0016",
+          "gold": "则知亲荫名",
+          "picked": "而耽于乐之",
+          "correct": false,
+          "score_gold": -9.035,
+          "margin": 1.512
+        },
+        {
+          "id": "渊海子平#0017",
+          "gold": "官乡必",
+          "picked": "滕口说",
+          "correct": false,
+          "score_gold": -9.202,
+          "margin": 1.494
+        },
+        {
+          "id": "渊海子平#0018",
+          "gold": "犯淫讹",
+          "picked": "加临三",
+          "correct": false,
+          "score_gold": -6.641,
+          "margin": 0.344
+        },
+        {
+          "id": "渊海子平#0019",
+          "gold": "当官讼",
+          "picked": "当官讼",
+          "correct": true,
+          "score_gold": -6.73,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0020",
+          "gold": "小之",
+          "picked": "小之",
+          "correct": true,
+          "score_gold": -7.869,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0021",
+          "gold": "还作",
+          "picked": "还作",
+          "correct": true,
+          "score_gold": -8.338,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0022",
+          "gold": "东西南北是",
+          "picked": "东西南北是",
+          "correct": true,
+          "score_gold": -4.228,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0023",
+          "gold": "因妻发",
+          "picked": "官之位",
+          "correct": false,
+          "score_gold": -7.327,
+          "margin": 1.297
+        },
+        {
+          "id": "渊海子平#0024",
+          "gold": "德为救",
+          "picked": "德为救",
+          "correct": true,
+          "score_gold": -8.338,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0025",
+          "gold": "厚而",
+          "picked": "厚而",
+          "correct": true,
+          "score_gold": -6.91,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0026",
+          "gold": "月二",
+          "picked": "以厚",
+          "correct": false,
+          "score_gold": -7.718,
+          "margin": 1.291
+        },
+        {
+          "id": "渊海子平#0027",
+          "gold": "功名之",
+          "picked": "功名之",
+          "correct": true,
+          "score_gold": -5.135,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0028",
+          "gold": "官之位",
+          "picked": "官之位",
+          "correct": true,
+          "score_gold": -5.904,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0029",
+          "gold": "范数终",
+          "picked": "范数终",
+          "correct": true,
+          "score_gold": -4.193,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0030",
+          "gold": "庙之",
+          "picked": "庙之",
+          "correct": true,
+          "score_gold": -4.131,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0031",
+          "gold": "将来出",
+          "picked": "加临三",
+          "correct": false,
+          "score_gold": -7.654,
+          "margin": 1.767
+        },
+        {
+          "id": "渊海子平#0032",
+          "gold": "而后",
+          "picked": "而后",
+          "correct": true,
+          "score_gold": -1.26,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0033",
+          "gold": "当求不见之",
+          "picked": "当求不见之",
+          "correct": true,
+          "score_gold": -6.496,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0034",
+          "gold": "无非造",
+          "picked": "无非造",
+          "correct": true,
+          "score_gold": -6.089,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0035",
+          "gold": "十有九",
+          "picked": "十有九",
+          "correct": true,
+          "score_gold": -6.019,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0036",
+          "gold": "知合",
+          "picked": "知合",
+          "correct": true,
+          "score_gold": -4.636,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0037",
+          "gold": "枷带",
+          "picked": "枷带",
+          "correct": true,
+          "score_gold": -3.618,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0038",
+          "gold": "时逢空",
+          "picked": "十有九",
+          "correct": false,
+          "score_gold": -7.511,
+          "margin": 0.501
+        },
+        {
+          "id": "渊海子平#0039",
+          "gold": "干上",
+          "picked": "有始",
+          "correct": false,
+          "score_gold": -6.835,
+          "margin": 0.233
+        },
+        {
+          "id": "渊海子平#0040",
+          "gold": "庚辛",
+          "picked": "庚辛",
+          "correct": true,
+          "score_gold": -8.581,
+          "margin": 0.0
+        },
+        {
+          "id": "渊海子平#0041",
+          "gold": "听衰乐以",
+          "picked": "还从日下",
+          "correct": false,
+          "score_gold": -9.105,
+          "margin": 2.163
+        },
+        {
+          "id": "滴天髓#0000",
+          "gold": "识三元",
+          "picked": "识三元",
+          "correct": true,
+          "score_gold": -5.99,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0001",
+          "gold": "机须理",
+          "picked": "机须理",
+          "correct": true,
+          "score_gold": -4.312,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0002",
+          "gold": "癸为",
+          "picked": "癸为",
+          "correct": true,
+          "score_gold": -2.785,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0003",
+          "gold": "甲禄于",
+          "picked": "甲禄于",
+          "correct": true,
+          "score_gold": -6.698,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0004",
+          "gold": "遂炎上之",
+          "picked": "遂炎上之",
+          "correct": true,
+          "score_gold": -6.541,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0005",
+          "gold": "湿土能润",
+          "picked": "湿土能润",
+          "correct": true,
+          "score_gold": -7.734,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0006",
+          "gold": "不赖",
+          "picked": "水克",
+          "correct": false,
+          "score_gold": -7.097,
+          "margin": 0.075
+        },
+        {
+          "id": "滴天髓#0007",
+          "gold": "生地之必",
+          "picked": "生地之必",
+          "correct": true,
+          "score_gold": -7.819,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0008",
+          "gold": "则午因冲而",
+          "picked": "则午因冲而",
+          "correct": true,
+          "score_gold": -6.297,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0009",
+          "gold": "阳气昌",
+          "picked": "阳气昌",
+          "correct": true,
+          "score_gold": -5.964,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0010",
+          "gold": "亦是煞",
+          "picked": "亦是煞",
+          "correct": true,
+          "score_gold": -4.961,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0011",
+          "gold": "干属火",
+          "picked": "甲禄于",
+          "correct": false,
+          "score_gold": -8.344,
+          "margin": 0.187
+        },
+        {
+          "id": "滴天髓#0012",
+          "gold": "者宜补其",
+          "picked": "者宜补其",
+          "correct": true,
+          "score_gold": -5.23,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0013",
+          "gold": "干头无",
+          "picked": "干头无",
+          "correct": true,
+          "score_gold": -7.546,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0014",
+          "gold": "印八格之",
+          "picked": "印八格之",
+          "correct": true,
+          "score_gold": -5.673,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0015",
+          "gold": "之情依乎官",
+          "picked": "而耽于乐之",
+          "correct": false,
+          "score_gold": -7.021,
+          "margin": 0.305
+        },
+        {
+          "id": "滴天髓#0016",
+          "gold": "宜见印",
+          "picked": "宜见印",
+          "correct": true,
+          "score_gold": -6.614,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0017",
+          "gold": "姓能出",
+          "picked": "姓能出",
+          "correct": true,
+          "score_gold": -6.458,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0018",
+          "gold": "泄忌神之物",
+          "picked": "官星七煞喜",
+          "correct": false,
+          "score_gold": -9.462,
+          "margin": 0.574
+        },
+        {
+          "id": "滴天髓#0019",
+          "gold": "谓之运冲",
+          "picked": "谓之运冲",
+          "correct": true,
+          "score_gold": -6.384,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0020",
+          "gold": "主喜",
+          "picked": "主喜",
+          "correct": true,
+          "score_gold": -6.003,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0021",
+          "gold": "四柱俱无可用",
+          "picked": "有福气贵神扶",
+          "correct": false,
+          "score_gold": -8.311,
+          "margin": 0.774
+        },
+        {
+          "id": "滴天髓#0022",
+          "gold": "在损",
+          "picked": "及俱",
+          "correct": false,
+          "score_gold": -11.629,
+          "margin": 1.41
+        },
+        {
+          "id": "滴天髓#0023",
+          "gold": "之妙",
+          "picked": "之妙",
+          "correct": true,
+          "score_gold": -6.459,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0024",
+          "gold": "不可",
+          "picked": "不可",
+          "correct": true,
+          "score_gold": -7.006,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0025",
+          "gold": "土用事",
+          "picked": "土用事",
+          "correct": true,
+          "score_gold": -7.094,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0026",
+          "gold": "此关若通也",
+          "picked": "此关若通也",
+          "correct": true,
+          "score_gold": -7.338,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0027",
+          "gold": "用假终",
+          "picked": "用假终",
+          "correct": true,
+          "score_gold": -3.893,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0028",
+          "gold": "者常",
+          "picked": "者常",
+          "correct": true,
+          "score_gold": -4.715,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0029",
+          "gold": "可爱之神",
+          "picked": "大亨以正",
+          "correct": false,
+          "score_gold": -7.612,
+          "margin": 0.081
+        },
+        {
+          "id": "滴天髓#0030",
+          "gold": "克火",
+          "picked": "泽之",
+          "correct": false,
+          "score_gold": -7.634,
+          "margin": 0.437
+        },
+        {
+          "id": "滴天髓#0031",
+          "gold": "水克",
+          "picked": "白水",
+          "correct": false,
+          "score_gold": -8.515,
+          "margin": 0.494
+        },
+        {
+          "id": "滴天髓#0032",
+          "gold": "不可",
+          "picked": "不可",
+          "correct": true,
+          "score_gold": -5.075,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0033",
+          "gold": "乎损下益",
+          "picked": "乎损下益",
+          "correct": true,
+          "score_gold": -6.337,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0034",
+          "gold": "月日",
+          "picked": "月日",
+          "correct": true,
+          "score_gold": -8.088,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0035",
+          "gold": "仁之性行于礼",
+          "picked": "仁之性行于礼",
+          "correct": true,
+          "score_gold": -8.163,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0036",
+          "gold": "藏于",
+          "picked": "藏于",
+          "correct": true,
+          "score_gold": -8.401,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0037",
+          "gold": "土而入",
+          "picked": "土而入",
+          "correct": true,
+          "score_gold": -5.457,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0038",
+          "gold": "任闲",
+          "picked": "任闲",
+          "correct": true,
+          "score_gold": -8.967,
+          "margin": 0.0
+        },
+        {
+          "id": "滴天髓#0039",
+          "gold": "父母",
+          "picked": "人则",
+          "correct": false,
+          "score_gold": -6.989,
+          "margin": 0.424
+        },
+        {
+          "id": "滴天髓#0040",
+          "gold": "岁之前",
+          "picked": "庙社稷",
+          "correct": false,
+          "score_gold": -7.179,
+          "margin": 0.47
+        },
+        {
+          "id": "滴天髓#0041",
+          "gold": "遇财",
+          "picked": "遇财",
+          "correct": true,
+          "score_gold": -6.569,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0000",
+          "gold": "一中一",
+          "picked": "识三元",
+          "correct": false,
+          "score_gold": -8.621,
+          "margin": 0.299
+        },
+        {
+          "id": "灵棋经#0001",
+          "gold": "阴盛",
+          "picked": "阴盛",
+          "correct": true,
+          "score_gold": -9.058,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0002",
+          "gold": "万物",
+          "picked": "万物",
+          "correct": true,
+          "score_gold": -2.663,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0003",
+          "gold": "寞有",
+          "picked": "寞有",
+          "correct": true,
+          "score_gold": -4.643,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0004",
+          "gold": "上单",
+          "picked": "上单",
+          "correct": true,
+          "score_gold": -5.627,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0005",
+          "gold": "名在此",
+          "picked": "名在此",
+          "correct": true,
+          "score_gold": -4.482,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0006",
+          "gold": "不可",
+          "picked": "夭折",
+          "correct": false,
+          "score_gold": -6.661,
+          "margin": 0.14
+        },
+        {
+          "id": "灵棋经#0007",
+          "gold": "贪过",
+          "picked": "贪过",
+          "correct": true,
+          "score_gold": -4.676,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0008",
+          "gold": "羡锦",
+          "picked": "羡锦",
+          "correct": true,
+          "score_gold": -5.713,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0009",
+          "gold": "途从此始",
+          "picked": "途从此始",
+          "correct": true,
+          "score_gold": -5.969,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0010",
+          "gold": "泽之",
+          "picked": "泽之",
+          "correct": true,
+          "score_gold": -7.045,
+          "margin": 0.0
+        },
+        {
+          "id": "灵棋经#0011",
+          "gold": "还从日下",
+          "picked": "还从日下",
+          "correct": true,
+          "score_gold": -4.774,
+          "margin": 0.0
+        }
+      ]
+    }
+  },
+  "lossless": {
+    "checked": 76,
+    "ok": 76
+  },
+  "elapsed_s": 6862.3,
+  "progress": 300,
+  "complete": true
+}

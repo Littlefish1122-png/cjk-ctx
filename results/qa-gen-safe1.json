@@ -1,0 +1,826 @@
+{
+  "scheme": "safe1",
+  "phrases": 305,
+  "symbols": 305,
+  "docs": 8,
+  "n_items": 33,
+  "conditions": {
+    "raw": {
+      "correct": 12,
+      "n": 33,
+      "accuracy": 0.3636,
+      "samples": [
+        {
+          "id": "三命通会_通行本#0",
+          "gold": "生成",
+          "answer_letter": "A",
+          "picked": "A",
+          "pred": "A",
+          "correct": true
+        },
+        {
+          "id": "三命通会_通行本#3",
+          "gold": "庚辛",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "三命通会_通行本#4",
+          "gold": "三奇",
+          "answer_letter": "A",
+          "picked": "A",
+          "pred": "A",
+          "correct": true
+        },
+        {
+          "id": "三命通会_通行本#6",
+          "gold": "何如",
+          "answer_letter": "A",
+          "picked": "A",
+          "pred": "A",
+          "correct": true
+        },
+        {
+          "id": "三命通会_通行本#7",
+          "gold": "为魁罡",
+          "answer_letter": "D",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "三命通会_通行本#8",
+          "gold": "为印",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "五行大义#3",
+          "gold": "一者论相",
+          "answer_letter": "B",
+          "picked": "B",
+          "pred": "B",
+          "correct": true
+        },
+        {
+          "id": "五行大义#4",
+          "gold": "此分为",
+          "answer_letter": "A",
+          "picked": "A",
+          "pred": "A",
+          "correct": true
+        },
+        {
+          "id": "五行大义#5",
+          "gold": "四论配藏",
+          "answer_letter": "B",
+          "picked": "B",
+          "pred": "B",
+          "correct": true
+        },
+        {
+          "id": "五行大义#6",
+          "gold": "十五",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "五行大义#7",
+          "gold": "者论",
+          "answer_letter": "B",
+          "picked": "B",
+          "pred": "B",
+          "correct": true
+        },
+        {
+          "id": "周易_经传#3",
+          "gold": "以继",
+          "answer_letter": "A",
+          "picked": "A",
+          "pred": "A",
+          "correct": true
+        },
+        {
+          "id": "周易_经传#5",
+          "gold": "不兴",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "周易_经传#9",
+          "gold": "知崇礼卑",
+          "answer_letter": "B",
+          "picked": "B",
+          "pred": "B",
+          "correct": true
+        },
+        {
+          "id": "周易_经传#10",
+          "gold": "行之谓之",
+          "answer_letter": "A",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "周易_经传#11",
+          "gold": "既有典常",
+          "answer_letter": "A",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "周易正义#1",
+          "gold": "先云爻位",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "周易正义#2",
+          "gold": "或从",
+          "answer_letter": "D",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "周易正义#5",
+          "gold": "用瓦缶之器",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "周易正义#8",
+          "gold": "将丧亡",
+          "answer_letter": "A",
+          "picked": "A",
+          "pred": "A",
+          "correct": true
+        },
+        {
+          "id": "周易正义#11",
+          "gold": "覆明上",
+          "answer_letter": "D",
+          "picked": "A",
+          "pred": "A",
+          "correct": false
+        },
+        {
+          "id": "渊海子平#7",
+          "gold": "中年见倾",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "渊海子平#10",
+          "gold": "多为",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "滴天髓#2",
+          "gold": "有相生相合",
+          "answer_letter": "B",
+          "picked": "B",
+          "pred": "B",
+          "correct": true
+        },
+        {
+          "id": "滴天髓#3",
+          "gold": "成形或过",
+          "answer_letter": "A",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "滴天髓#4",
+          "gold": "火土",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "滴天髓#5",
+          "gold": "党多",
+          "answer_letter": "D",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "灵棋经#0",
+          "gold": "北象曰",
+          "answer_letter": "C",
+          "picked": "A",
+          "pred": "A",
+          "correct": false
+        },
+        {
+          "id": "灵棋经#4",
+          "gold": "火正南象",
+          "answer_letter": "B",
+          "picked": "B",
+          "pred": "B",
+          "correct": true
+        },
+        {
+          "id": "灵棋经#5",
+          "gold": "求终费",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "灵棋经#6",
+          "gold": "事莫",
+          "answer_letter": "D",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "灵棋经#9",
+          "gold": "山川秀气",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "灵棋经#11",
+          "gold": "北象",
+          "answer_letter": "D",
+          "picked": "A",
+          "pred": "A",
+          "correct": false
+        }
+      ]
+    },
+    "restored": {
+      "correct": 12,
+      "n": 33,
+      "accuracy": 0.3636,
+      "samples": [
+        {
+          "id": "三命通会_通行本#0",
+          "gold": "生成",
+          "answer_letter": "A",
+          "picked": "A",
+          "pred": "A",
+          "correct": true
+        },
+        {
+          "id": "三命通会_通行本#3",
+          "gold": "庚辛",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "三命通会_通行本#4",
+          "gold": "三奇",
+          "answer_letter": "A",
+          "picked": "A",
+          "pred": "A",
+          "correct": true
+        },
+        {
+          "id": "三命通会_通行本#6",
+          "gold": "何如",
+          "answer_letter": "A",
+          "picked": "A",
+          "pred": "A",
+          "correct": true
+        },
+        {
+          "id": "三命通会_通行本#7",
+          "gold": "为魁罡",
+          "answer_letter": "D",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "三命通会_通行本#8",
+          "gold": "为印",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "五行大义#3",
+          "gold": "一者论相",
+          "answer_letter": "B",
+          "picked": "B",
+          "pred": "B",
+          "correct": true
+        },
+        {
+          "id": "五行大义#4",
+          "gold": "此分为",
+          "answer_letter": "A",
+          "picked": "A",
+          "pred": "A",
+          "correct": true
+        },
+        {
+          "id": "五行大义#5",
+          "gold": "四论配藏",
+          "answer_letter": "B",
+          "picked": "B",
+          "pred": "B",
+          "correct": true
+        },
+        {
+          "id": "五行大义#6",
+          "gold": "十五",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "五行大义#7",
+          "gold": "者论",
+          "answer_letter": "B",
+          "picked": "B",
+          "pred": "B",
+          "correct": true
+        },
+        {
+          "id": "周易_经传#3",
+          "gold": "以继",
+          "answer_letter": "A",
+          "picked": "A",
+          "pred": "A",
+          "correct": true
+        },
+        {
+          "id": "周易_经传#5",
+          "gold": "不兴",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "周易_经传#9",
+          "gold": "知崇礼卑",
+          "answer_letter": "B",
+          "picked": "B",
+          "pred": "B",
+          "correct": true
+        },
+        {
+          "id": "周易_经传#10",
+          "gold": "行之谓之",
+          "answer_letter": "A",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "周易_经传#11",
+          "gold": "既有典常",
+          "answer_letter": "A",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "周易正义#1",
+          "gold": "先云爻位",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "周易正义#2",
+          "gold": "或从",
+          "answer_letter": "D",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "周易正义#5",
+          "gold": "用瓦缶之器",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "周易正义#8",
+          "gold": "将丧亡",
+          "answer_letter": "A",
+          "picked": "A",
+          "pred": "A",
+          "correct": true
+        },
+        {
+          "id": "周易正义#11",
+          "gold": "覆明上",
+          "answer_letter": "D",
+          "picked": "A",
+          "pred": "A",
+          "correct": false
+        },
+        {
+          "id": "渊海子平#7",
+          "gold": "中年见倾",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "渊海子平#10",
+          "gold": "多为",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "滴天髓#2",
+          "gold": "有相生相合",
+          "answer_letter": "B",
+          "picked": "B",
+          "pred": "B",
+          "correct": true
+        },
+        {
+          "id": "滴天髓#3",
+          "gold": "成形或过",
+          "answer_letter": "A",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "滴天髓#4",
+          "gold": "火土",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "滴天髓#5",
+          "gold": "党多",
+          "answer_letter": "D",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "灵棋经#0",
+          "gold": "北象曰",
+          "answer_letter": "C",
+          "picked": "A",
+          "pred": "A",
+          "correct": false
+        },
+        {
+          "id": "灵棋经#4",
+          "gold": "火正南象",
+          "answer_letter": "B",
+          "picked": "B",
+          "pred": "B",
+          "correct": true
+        },
+        {
+          "id": "灵棋经#5",
+          "gold": "求终费",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "灵棋经#6",
+          "gold": "事莫",
+          "answer_letter": "D",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "灵棋经#9",
+          "gold": "山川秀气",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "灵棋经#11",
+          "gold": "北象",
+          "answer_letter": "D",
+          "picked": "A",
+          "pred": "A",
+          "correct": false
+        }
+      ]
+    },
+    "encoded": {
+      "correct": 10,
+      "n": 33,
+      "accuracy": 0.303,
+      "samples": [
+        {
+          "id": "三命通会_通行本#0",
+          "gold": "生成",
+          "answer_letter": "A",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "三命通会_通行本#3",
+          "gold": "庚辛",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "三命通会_通行本#4",
+          "gold": "三奇",
+          "answer_letter": "A",
+          "picked": "A",
+          "pred": "A",
+          "correct": true
+        },
+        {
+          "id": "三命通会_通行本#6",
+          "gold": "何如",
+          "answer_letter": "A",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "三命通会_通行本#7",
+          "gold": "为魁罡",
+          "answer_letter": "D",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "三命通会_通行本#8",
+          "gold": "为印",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "五行大义#3",
+          "gold": "一者论相",
+          "answer_letter": "B",
+          "picked": "B",
+          "pred": "B",
+          "correct": true
+        },
+        {
+          "id": "五行大义#4",
+          "gold": "此分为",
+          "answer_letter": "A",
+          "picked": "A",
+          "pred": "A",
+          "correct": true
+        },
+        {
+          "id": "五行大义#5",
+          "gold": "四论配藏",
+          "answer_letter": "B",
+          "picked": "B",
+          "pred": "B",
+          "correct": true
+        },
+        {
+          "id": "五行大义#6",
+          "gold": "十五",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "五行大义#7",
+          "gold": "者论",
+          "answer_letter": "B",
+          "picked": "B",
+          "pred": "B",
+          "correct": true
+        },
+        {
+          "id": "周易_经传#3",
+          "gold": "以继",
+          "answer_letter": "A",
+          "picked": "A",
+          "pred": "A",
+          "correct": true
+        },
+        {
+          "id": "周易_经传#5",
+          "gold": "不兴",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "周易_经传#9",
+          "gold": "知崇礼卑",
+          "answer_letter": "B",
+          "picked": "B",
+          "pred": "B",
+          "correct": true
+        },
+        {
+          "id": "周易_经传#10",
+          "gold": "行之谓之",
+          "answer_letter": "A",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "周易_经传#11",
+          "gold": "既有典常",
+          "answer_letter": "A",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "周易正义#1",
+          "gold": "先云爻位",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "周易正义#2",
+          "gold": "或从",
+          "answer_letter": "D",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "周易正义#5",
+          "gold": "用瓦缶之器",
+          "answer_letter": "C",
+          "picked": "A",
+          "pred": "A",
+          "correct": false
+        },
+        {
+          "id": "周易正义#8",
+          "gold": "将丧亡",
+          "answer_letter": "A",
+          "picked": "A",
+          "pred": "A",
+          "correct": true
+        },
+        {
+          "id": "周易正义#11",
+          "gold": "覆明上",
+          "answer_letter": "D",
+          "picked": "A",
+          "pred": "A",
+          "correct": false
+        },
+        {
+          "id": "渊海子平#7",
+          "gold": "中年见倾",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "渊海子平#10",
+          "gold": "多为",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "滴天髓#2",
+          "gold": "有相生相合",
+          "answer_letter": "B",
+          "picked": "B",
+          "pred": "B",
+          "correct": true
+        },
+        {
+          "id": "滴天髓#3",
+          "gold": "成形或过",
+          "answer_letter": "A",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "滴天髓#4",
+          "gold": "火土",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "滴天髓#5",
+          "gold": "党多",
+          "answer_letter": "D",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "灵棋经#0",
+          "gold": "北象曰",
+          "answer_letter": "C",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "灵棋经#4",
+          "gold": "火正南象",
+          "answer_letter": "B",
+          "picked": "B",
+          "pred": "B",
+          "correct": true
+        },
+        {
+          "id": "灵棋经#5",
+          "gold": "求终费",
+          "answer_letter": "C",
+          "picked": "A",
+          "pred": "A",
+          "correct": false
+        },
+        {
+          "id": "灵棋经#6",
+          "gold": "事莫",
+          "answer_letter": "D",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        },
+        {
+          "id": "灵棋经#9",
+          "gold": "山川秀气",
+          "answer_letter": "C",
+          "picked": "A",
+          "pred": "A",
+          "correct": false
+        },
+        {
+          "id": "灵棋经#11",
+          "gold": "北象",
+          "answer_letter": "D",
+          "picked": "B",
+          "pred": "B",
+          "correct": false
+        }
+      ]
+    }
+  },
+  "elapsed_s": 184.1,
+  "model": "Qwen2.5-0.5B-Instruct ONNX INT4",
+  "task": "4 选 1 生成式填空（模型输出选项字母）",
+  "note": "encoded 条件提供局部码字对照表，公平测试压缩文可用性；restored 验证无损链路；raw 为 baseline。选项在三种条件下一致。"
+}

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.venv-*/
+.pytest_cache/
+.mypy_cache/
+
+# 本地模型与 llama.cpp 运行时（体积大，按 README 自行下载）
+local_model/
+llama/
+llama-bin.zip
+
+# 下载的国产 tokenizer 词表（约 34MB，复现基准时自行下载）
+tokenizers/*.json
+
+# 实验日志（结果 JSON 保留）
+results/*.log
+
+# 临时语料 / 冒烟目录
+.smoke/
+.qasmoke/
+
+# OS / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

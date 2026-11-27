@@ -1,0 +1,233 @@
+{
+  "corpus": "corpus",
+  "docs": 8,
+  "seed": 42,
+  "per_doc": 30,
+  "multi_pool": 3455,
+  "multi_stats": {
+    "word_len": 4,
+    "raw_multi_codes": 3479,
+    "corpus_conflicts_removed": 24,
+    "usable_codes": 3455,
+    "tokenizers": 2,
+    "alphabet": "lower"
+  },
+  "fit_seconds": "shared-sample",
+  "total_seconds": 593.5,
+  "points": [
+    {
+      "scale": 305,
+      "phrases": 305,
+      "code_len": 4,
+      "char_savings": -0.1305,
+      "net_token_savings": {
+        "cl100k_base": 0.0926,
+        "o200k_base": 0.0753
+      },
+      "vocab_tokens": {
+        "cl100k_base": 2480,
+        "o200k_base": 2285
+      },
+      "lossless": true,
+      "elapsed_sec": 6.5,
+      "qa": {
+        "raw_top1": 0.8929,
+        "compressed_top1": 0.9048,
+        "restored_top1": 0.8929,
+        "drop": -0.0119,
+        "n": 84,
+        "integrity": 1.0
+      }
+    },
+    {
+      "scale": 600,
+      "phrases": 600,
+      "code_len": 4,
+      "char_savings": -0.1856,
+      "net_token_savings": {
+        "cl100k_base": 0.134,
+        "o200k_base": 0.1134
+      },
+      "vocab_tokens": {
+        "cl100k_base": 4863,
+        "o200k_base": 4490
+      },
+      "lossless": true,
+      "elapsed_sec": 8.6,
+      "qa": {
+        "raw_top1": 0.8929,
+        "compressed_top1": 0.9048,
+        "restored_top1": 0.8929,
+        "drop": -0.0119,
+        "n": 84,
+        "integrity": 1.0
+      }
+    },
+    {
+      "scale": 1000,
+      "phrases": 1000,
+      "code_len": 4,
+      "char_savings": -0.2233,
+      "net_token_savings": {
+        "cl100k_base": 0.1613,
+        "o200k_base": 0.1364
+      },
+      "vocab_tokens": {
+        "cl100k_base": 8214,
+        "o200k_base": 7579
+      },
+      "lossless": true,
+      "elapsed_sec": 9.6,
+      "qa": {
+        "raw_top1": 0.8929,
+        "compressed_top1": 0.9048,
+        "restored_top1": 0.8929,
+        "drop": -0.0119,
+        "n": 84,
+        "integrity": 1.0
+      }
+    },
+    {
+      "scale": 1600,
+      "phrases": 1600,
+      "code_len": 4,
+      "char_savings": -0.2497,
+      "net_token_savings": {
+        "cl100k_base": 0.182,
+        "o200k_base": 0.1527
+      },
+      "vocab_tokens": {
+        "cl100k_base": 13590,
+        "o200k_base": 12462
+      },
+      "lossless": true,
+      "elapsed_sec": 9.7,
+      "qa": {
+        "raw_top1": 0.8929,
+        "compressed_top1": 0.8929,
+        "restored_top1": 0.8929,
+        "drop": 0.0,
+        "n": 84,
+        "integrity": 1.0
+      }
+    },
+    {
+      "scale": 2200,
+      "phrases": 2200,
+      "code_len": 4,
+      "char_savings": -0.2618,
+      "net_token_savings": {
+        "cl100k_base": 0.1937,
+        "o200k_base": 0.1621
+      },
+      "vocab_tokens": {
+        "cl100k_base": 19246,
+        "o200k_base": 17555
+      },
+      "lossless": true,
+      "elapsed_sec": 8.4,
+      "qa": {
+        "raw_top1": 0.8929,
+        "compressed_top1": 0.881,
+        "restored_top1": 0.8929,
+        "drop": 0.0119,
+        "n": 84,
+        "integrity": 1.0
+      }
+    },
+    {
+      "scale": 2800,
+      "phrases": 2800,
+      "code_len": 4,
+      "char_savings": -0.2775,
+      "net_token_savings": {
+        "cl100k_base": 0.2059,
+        "o200k_base": 0.1714
+      },
+      "vocab_tokens": {
+        "cl100k_base": 24582,
+        "o200k_base": 22379
+      },
+      "lossless": true,
+      "elapsed_sec": 10.3,
+      "qa": {
+        "raw_top1": 0.8929,
+        "compressed_top1": 0.869,
+        "restored_top1": 0.8929,
+        "drop": 0.0239,
+        "n": 84,
+        "integrity": 1.0
+      }
+    },
+    {
+      "scale": 3455,
+      "phrases": 3455,
+      "code_len": 4,
+      "char_savings": -0.2853,
+      "net_token_savings": {
+        "cl100k_base": 0.2138,
+        "o200k_base": 0.1772
+      },
+      "vocab_tokens": {
+        "cl100k_base": 30422,
+        "o200k_base": 27648
+      },
+      "lossless": true,
+      "elapsed_sec": 8.9,
+      "qa": {
+        "raw_top1": 0.8929,
+        "compressed_top1": 0.8571,
+        "restored_top1": 0.8929,
+        "drop": 0.0358,
+        "n": 84,
+        "integrity": 1.0
+      }
+    }
+  ],
+  "reference_safe1": {
+    "scale": 305,
+    "phrases": 305,
+    "code_len": 1,
+    "char_savings": 0.0741,
+    "net_token_savings": {
+      "cl100k_base": 0.0929,
+      "o200k_base": 0.0761
+    },
+    "vocab_tokens": {
+      "cl100k_base": 2480,
+      "o200k_base": 2285
+    },
+    "lossless": true,
+    "qa": {
+      "raw_top1": 0.8929,
+      "compressed_top1": 0.9048,
+      "restored_top1": 0.8929,
+      "drop": -0.0119,
+      "n": 84,
+      "integrity": 1.0
+    }
+  },
+  "pareto": [
+    {
+      "scale": 1000,
+      "code_len": 4
+    },
+    {
+      "scale": 1600,
+      "code_len": 4
+    },
+    {
+      "scale": 2200,
+      "code_len": 4
+    },
+    {
+      "scale": 2800,
+      "code_len": 4
+    },
+    {
+      "scale": 3455,
+      "code_len": 4
+    }
+  ],
+  "note": "v3.1：纯定长码字，各规模独立 fit、共用问答集；safe1 单字符作不掉点参考。早期混合长度方案因解码歧义废弃，已修正。掉点=原文top1-压缩top1。"
+}

@@ -1,0 +1,1109 @@
+{
+  "corpus_dir": "corpus",
+  "docs": 8,
+  "total_chars": 1279491,
+  "tokenizers": [
+    "cl100k_base",
+    "o200k_base",
+    "qwen",
+    "glm",
+    "deepseek"
+  ],
+  "raw_tokens": {
+    "cl100k_base": 1781237,
+    "o200k_base": 1334622,
+    "qwen": 1181105,
+    "glm": 1157182,
+    "deepseek": 1130480
+  },
+  "raw_token_density": {
+    "cl100k_base": 1.3921,
+    "o200k_base": 1.0431,
+    "qwen": 0.9231,
+    "glm": 0.9044,
+    "deepseek": 0.8835
+  },
+  "pools": {
+    "single": 305,
+    "single_5way": 298,
+    "single_fail": {
+      "cl100k_base": 0,
+      "o200k_base": 0,
+      "qwen": 0,
+      "glm": 0,
+      "deepseek": 7
+    },
+    "multi4": 3455,
+    "multi4_5way": 2793,
+    "multi4_fail": {
+      "cl100k_base": 0,
+      "o200k_base": 0,
+      "qwen": 0,
+      "glm": 0,
+      "deepseek": 662
+    }
+  },
+  "strategies": {
+    "pua": {
+      "capacity": 4000,
+      "phrases_learned": 4000,
+      "fit_seconds": 15.6181,
+      "lossless_all": true,
+      "coded_chars": 998440,
+      "char_savings": 0.2197,
+      "per_model": {
+        "cl100k_base": {
+          "raw_tokens": 1781237,
+          "coded_tokens": 1752835,
+          "vocab_once": 22425,
+          "net_tokens": 5977,
+          "net_savings": 0.0034,
+          "gross_savings": 0.0159
+        },
+        "o200k_base": {
+          "raw_tokens": 1334622,
+          "coded_tokens": 1452773,
+          "vocab_once": 19221,
+          "net_tokens": -137372,
+          "net_savings": -0.1029,
+          "gross_savings": -0.0885
+        },
+        "qwen": {
+          "raw_tokens": 1181105,
+          "coded_tokens": 1425887,
+          "vocab_once": 17557,
+          "net_tokens": -262339,
+          "net_savings": -0.2221,
+          "gross_savings": -0.2072
+        },
+        "glm": {
+          "raw_tokens": 1157182,
+          "coded_tokens": 1391890,
+          "vocab_once": 17259,
+          "net_tokens": -251967,
+          "net_savings": -0.2177,
+          "gross_savings": -0.2028
+        },
+        "deepseek": {
+          "raw_tokens": 1130480,
+          "coded_tokens": 1383752,
+          "vocab_once": 17074,
+          "net_tokens": -270346,
+          "net_savings": -0.2391,
+          "gross_savings": -0.224
+        }
+      },
+      "per_doc": [
+        {
+          "doc": "三命通会_四库本",
+          "raw_chars": 462490,
+          "coded_chars": 337179,
+          "raw_tokens": {
+            "cl100k_base": 688880,
+            "o200k_base": 507687,
+            "qwen": 431986,
+            "glm": 423223,
+            "deepseek": 412433
+          },
+          "coded_tokens": {
+            "cl100k_base": 664422,
+            "o200k_base": 547575,
+            "qwen": 538373,
+            "glm": 525341,
+            "deepseek": 522382
+          },
+          "lossless": true
+        },
+        {
+          "doc": "三命通会_通行本",
+          "raw_chars": 310372,
+          "coded_chars": 233896,
+          "raw_tokens": {
+            "cl100k_base": 441769,
+            "o200k_base": 328847,
+            "qwen": 288675,
+            "glm": 284274,
+            "deepseek": 278096
+          },
+          "coded_tokens": {
+            "cl100k_base": 426328,
+            "o200k_base": 357933,
+            "qwen": 350171,
+            "glm": 342223,
+            "deepseek": 341020
+          },
+          "lossless": true
+        },
+        {
+          "doc": "五行大义",
+          "raw_chars": 80362,
+          "coded_chars": 69878,
+          "raw_tokens": {
+            "cl100k_base": 108200,
+            "o200k_base": 83631,
+            "qwen": 75883,
+            "glm": 74896,
+            "deepseek": 73535
+          },
+          "coded_tokens": {
+            "cl100k_base": 111523,
+            "o200k_base": 91438,
+            "qwen": 87495,
+            "glm": 86782,
+            "deepseek": 86238
+          },
+          "lossless": true
+        },
+        {
+          "doc": "周易_经传",
+          "raw_chars": 46436,
+          "coded_chars": 38363,
+          "raw_tokens": {
+            "cl100k_base": 57093,
+            "o200k_base": 44597,
+            "qwen": 41085,
+            "glm": 40423,
+            "deepseek": 39569
+          },
+          "coded_tokens": {
+            "cl100k_base": 56985,
+            "o200k_base": 48657,
+            "qwen": 47268,
+            "glm": 46786,
+            "deepseek": 46449
+          },
+          "lossless": true
+        },
+        {
+          "doc": "周易正义",
+          "raw_chars": 288017,
+          "coded_chars": 242962,
+          "raw_tokens": {
+            "cl100k_base": 365833,
+            "o200k_base": 281532,
+            "qwen": 263237,
+            "glm": 255073,
+            "deepseek": 249276
+          },
+          "coded_tokens": {
+            "cl100k_base": 374783,
+            "o200k_base": 309330,
+            "qwen": 307266,
+            "glm": 297406,
+            "deepseek": 294856
+          },
+          "lossless": true
+        },
+        {
+          "doc": "渊海子平",
+          "raw_chars": 61328,
+          "coded_chars": 49780,
+          "raw_tokens": {
+            "cl100k_base": 81072,
+            "o200k_base": 59659,
+            "qwen": 53529,
+            "glm": 52934,
+            "deepseek": 52048
+          },
+          "coded_tokens": {
+            "cl100k_base": 79381,
+            "o200k_base": 65781,
+            "qwen": 64155,
+            "glm": 62746,
+            "deepseek": 62554
+          },
+          "lossless": true
+        },
+        {
+          "doc": "滴天髓",
+          "raw_chars": 17607,
+          "coded_chars": 14619,
+          "raw_tokens": {
+            "cl100k_base": 22177,
+            "o200k_base": 16680,
+            "qwen": 15747,
+            "glm": 15415,
+            "deepseek": 14948
+          },
+          "coded_tokens": {
+            "cl100k_base": 22988,
+            "o200k_base": 19152,
+            "qwen": 18969,
+            "glm": 18578,
+            "deepseek": 18439
+          },
+          "lossless": true
+        },
+        {
+          "doc": "灵棋经",
+          "raw_chars": 12879,
+          "coded_chars": 11763,
+          "raw_tokens": {
+            "cl100k_base": 16213,
+            "o200k_base": 11989,
+            "qwen": 10963,
+            "glm": 10944,
+            "deepseek": 10575
+          },
+          "coded_tokens": {
+            "cl100k_base": 16425,
+            "o200k_base": 12907,
+            "qwen": 12190,
+            "glm": 12028,
+            "deepseek": 11814
+          },
+          "lossless": true
+        }
+      ]
+    },
+    "safe1": {
+      "capacity": 305,
+      "phrases_learned": 305,
+      "fit_seconds": 14.6763,
+      "lossless_all": true,
+      "coded_chars": 1164865,
+      "char_savings": 0.0896,
+      "per_model": {
+        "cl100k_base": {
+          "raw_tokens": 1781237,
+          "coded_tokens": 1551961,
+          "vocab_once": 2547,
+          "net_tokens": 226729,
+          "net_savings": 0.1273,
+          "gross_savings": 0.1287
+        },
+        "o200k_base": {
+          "raw_tokens": 1334622,
+          "coded_tokens": 1187987,
+          "vocab_once": 2330,
+          "net_tokens": 144305,
+          "net_savings": 0.1081,
+          "gross_savings": 0.1099
+        },
+        "qwen": {
+          "raw_tokens": 1181105,
+          "coded_tokens": 1087765,
+          "vocab_once": 2168,
+          "net_tokens": 91172,
+          "net_savings": 0.0772,
+          "gross_savings": 0.079
+        },
+        "glm": {
+          "raw_tokens": 1157182,
+          "coded_tokens": 1072616,
+          "vocab_once": 2147,
+          "net_tokens": 82419,
+          "net_savings": 0.0712,
+          "gross_savings": 0.0731
+        },
+        "deepseek": {
+          "raw_tokens": 1130480,
+          "coded_tokens": 1053362,
+          "vocab_once": 2139,
+          "net_tokens": 74979,
+          "net_savings": 0.0663,
+          "gross_savings": 0.0682
+        }
+      },
+      "per_doc": [
+        {
+          "doc": "三命通会_四库本",
+          "raw_chars": 462490,
+          "coded_chars": 407193,
+          "raw_tokens": {
+            "cl100k_base": 688880,
+            "o200k_base": 507687,
+            "qwen": 431986,
+            "glm": 423223,
+            "deepseek": 412433
+          },
+          "coded_tokens": {
+            "cl100k_base": 567330,
+            "o200k_base": 426841,
+            "qwen": 380557,
+            "glm": 375271,
+            "deepseek": 367815
+          },
+          "lossless": true
+        },
+        {
+          "doc": "三命通会_通行本",
+          "raw_chars": 310372,
+          "coded_chars": 279632,
+          "raw_tokens": {
+            "cl100k_base": 441769,
+            "o200k_base": 328847,
+            "qwen": 288675,
+            "glm": 284274,
+            "deepseek": 278096
+          },
+          "coded_tokens": {
+            "cl100k_base": 378888,
+            "o200k_base": 289238,
+            "qwen": 263027,
+            "glm": 260359,
+            "deepseek": 256557
+          },
+          "lossless": true
+        },
+        {
+          "doc": "五行大义",
+          "raw_chars": 80362,
+          "coded_chars": 77313,
+          "raw_tokens": {
+            "cl100k_base": 108200,
+            "o200k_base": 83631,
+            "qwen": 75883,
+            "glm": 74896,
+            "deepseek": 73535
+          },
+          "coded_tokens": {
+            "cl100k_base": 103709,
+            "o200k_base": 80852,
+            "qwen": 74468,
+            "glm": 73917,
+            "deepseek": 72754
+          },
+          "lossless": true
+        },
+        {
+          "doc": "周易_经传",
+          "raw_chars": 46436,
+          "coded_chars": 44103,
+          "raw_tokens": {
+            "cl100k_base": 57093,
+            "o200k_base": 44597,
+            "qwen": 41085,
+            "glm": 40423,
+            "deepseek": 39569
+          },
+          "coded_tokens": {
+            "cl100k_base": 53497,
+            "o200k_base": 42469,
+            "qwen": 39797,
+            "glm": 39404,
+            "deepseek": 38674
+          },
+          "lossless": true
+        },
+        {
+          "doc": "周易正义",
+          "raw_chars": 288017,
+          "coded_chars": 270675,
+          "raw_tokens": {
+            "cl100k_base": 365833,
+            "o200k_base": 281532,
+            "qwen": 263237,
+            "glm": 255073,
+            "deepseek": 249276
+          },
+          "coded_tokens": {
+            "cl100k_base": 340455,
+            "o200k_base": 266636,
+            "qwen": 254229,
+            "glm": 248669,
+            "deepseek": 243837
+          },
+          "lossless": true
+        },
+        {
+          "doc": "渊海子平",
+          "raw_chars": 61328,
+          "coded_chars": 57012,
+          "raw_tokens": {
+            "cl100k_base": 81072,
+            "o200k_base": 59659,
+            "qwen": 53529,
+            "glm": 52934,
+            "deepseek": 52048
+          },
+          "coded_tokens": {
+            "cl100k_base": 72250,
+            "o200k_base": 54707,
+            "qwen": 50069,
+            "glm": 49591,
+            "deepseek": 48997
+          },
+          "lossless": true
+        },
+        {
+          "doc": "滴天髓",
+          "raw_chars": 17607,
+          "coded_chars": 16484,
+          "raw_tokens": {
+            "cl100k_base": 22177,
+            "o200k_base": 16680,
+            "qwen": 15747,
+            "glm": 15415,
+            "deepseek": 14948
+          },
+          "coded_tokens": {
+            "cl100k_base": 20346,
+            "o200k_base": 15620,
+            "qwen": 14946,
+            "glm": 14727,
+            "deepseek": 14417
+          },
+          "lossless": true
+        },
+        {
+          "doc": "灵棋经",
+          "raw_chars": 12879,
+          "coded_chars": 12453,
+          "raw_tokens": {
+            "cl100k_base": 16213,
+            "o200k_base": 11989,
+            "qwen": 10963,
+            "glm": 10944,
+            "deepseek": 10575
+          },
+          "coded_tokens": {
+            "cl100k_base": 15486,
+            "o200k_base": 11624,
+            "qwen": 10672,
+            "glm": 10678,
+            "deepseek": 10311
+          },
+          "lossless": true
+        }
+      ]
+    },
+    "safe1_5way": {
+      "capacity": 298,
+      "phrases_learned": 298,
+      "fit_seconds": 14.7929,
+      "lossless_all": true,
+      "coded_chars": 1165749,
+      "char_savings": 0.0889,
+      "per_model": {
+        "cl100k_base": {
+          "raw_tokens": 1781237,
+          "coded_tokens": 1553506,
+          "vocab_once": 2492,
+          "net_tokens": 225239,
+          "net_savings": 0.1265,
+          "gross_savings": 0.1278
+        },
+        "o200k_base": {
+          "raw_tokens": 1334622,
+          "coded_tokens": 1189389,
+          "vocab_once": 2277,
+          "net_tokens": 142956,
+          "net_savings": 0.1071,
+          "gross_savings": 0.1088
+        },
+        "qwen": {
+          "raw_tokens": 1181105,
+          "coded_tokens": 1088583,
+          "vocab_once": 2119,
+          "net_tokens": 90403,
+          "net_savings": 0.0765,
+          "gross_savings": 0.0783
+        },
+        "glm": {
+          "raw_tokens": 1157182,
+          "coded_tokens": 1073361,
+          "vocab_once": 2098,
+          "net_tokens": 81723,
+          "net_savings": 0.0706,
+          "gross_savings": 0.0724
+        },
+        "deepseek": {
+          "raw_tokens": 1130480,
+          "coded_tokens": 1051891,
+          "vocab_once": 2083,
+          "net_tokens": 76506,
+          "net_savings": 0.0677,
+          "gross_savings": 0.0695
+        }
+      },
+      "per_doc": [
+        {
+          "doc": "三命通会_四库本",
+          "raw_chars": 462490,
+          "coded_chars": 407562,
+          "raw_tokens": {
+            "cl100k_base": 688880,
+            "o200k_base": 507687,
+            "qwen": 431986,
+            "glm": 423223,
+            "deepseek": 412433
+          },
+          "coded_tokens": {
+            "cl100k_base": 567878,
+            "o200k_base": 427389,
+            "qwen": 380862,
+            "glm": 375520,
+            "deepseek": 367151
+          },
+          "lossless": true
+        },
+        {
+          "doc": "三命通会_通行本",
+          "raw_chars": 310372,
+          "coded_chars": 279932,
+          "raw_tokens": {
+            "cl100k_base": 441769,
+            "o200k_base": 328847,
+            "qwen": 288675,
+            "glm": 284274,
+            "deepseek": 278096
+          },
+          "coded_tokens": {
+            "cl100k_base": 379547,
+            "o200k_base": 289816,
+            "qwen": 263344,
+            "glm": 260676,
+            "deepseek": 256238
+          },
+          "lossless": true
+        },
+        {
+          "doc": "五行大义",
+          "raw_chars": 80362,
+          "coded_chars": 77382,
+          "raw_tokens": {
+            "cl100k_base": 108200,
+            "o200k_base": 83631,
+            "qwen": 75883,
+            "glm": 74896,
+            "deepseek": 73535
+          },
+          "coded_tokens": {
+            "cl100k_base": 103816,
+            "o200k_base": 80939,
+            "qwen": 74535,
+            "glm": 73981,
+            "deepseek": 72787
+          },
+          "lossless": true
+        },
+        {
+          "doc": "周易_经传",
+          "raw_chars": 46436,
+          "coded_chars": 44122,
+          "raw_tokens": {
+            "cl100k_base": 57093,
+            "o200k_base": 44597,
+            "qwen": 41085,
+            "glm": 40423,
+            "deepseek": 39569
+          },
+          "coded_tokens": {
+            "cl100k_base": 53515,
+            "o200k_base": 42490,
+            "qwen": 39813,
+            "glm": 39418,
+            "deepseek": 38633
+          },
+          "lossless": true
+        },
+        {
+          "doc": "周易正义",
+          "raw_chars": 288017,
+          "coded_chars": 270733,
+          "raw_tokens": {
+            "cl100k_base": 365833,
+            "o200k_base": 281532,
+            "qwen": 263237,
+            "glm": 255073,
+            "deepseek": 249276
+          },
+          "coded_tokens": {
+            "cl100k_base": 340514,
+            "o200k_base": 266692,
+            "qwen": 254276,
+            "glm": 248705,
+            "deepseek": 243411
+          },
+          "lossless": true
+        },
+        {
+          "doc": "渊海子平",
+          "raw_chars": 61328,
+          "coded_chars": 57065,
+          "raw_tokens": {
+            "cl100k_base": 81072,
+            "o200k_base": 59659,
+            "qwen": 53529,
+            "glm": 52934,
+            "deepseek": 52048
+          },
+          "coded_tokens": {
+            "cl100k_base": 72370,
+            "o200k_base": 54797,
+            "qwen": 50119,
+            "glm": 49640,
+            "deepseek": 48970
+          },
+          "lossless": true
+        },
+        {
+          "doc": "滴天髓",
+          "raw_chars": 17607,
+          "coded_chars": 16499,
+          "raw_tokens": {
+            "cl100k_base": 22177,
+            "o200k_base": 16680,
+            "qwen": 15747,
+            "glm": 15415,
+            "deepseek": 14948
+          },
+          "coded_tokens": {
+            "cl100k_base": 20379,
+            "o200k_base": 15642,
+            "qwen": 14961,
+            "glm": 14741,
+            "deepseek": 14398
+          },
+          "lossless": true
+        },
+        {
+          "doc": "灵棋经",
+          "raw_chars": 12879,
+          "coded_chars": 12454,
+          "raw_tokens": {
+            "cl100k_base": 16213,
+            "o200k_base": 11989,
+            "qwen": 10963,
+            "glm": 10944,
+            "deepseek": 10575
+          },
+          "coded_tokens": {
+            "cl100k_base": 15487,
+            "o200k_base": 11624,
+            "qwen": 10673,
+            "glm": 10680,
+            "deepseek": 10303
+          },
+          "lossless": true
+        }
+      ]
+    },
+    "multi4": {
+      "capacity": 3455,
+      "phrases_learned": 3455,
+      "fit_seconds": 16.0981,
+      "lossless_all": true,
+      "coded_chars": 1699998,
+      "char_savings": -0.3287,
+      "per_model": {
+        "cl100k_base": {
+          "raw_tokens": 1781237,
+          "coded_tokens": 1308727,
+          "vocab_once": 29711,
+          "net_tokens": 442799,
+          "net_savings": 0.2486,
+          "gross_savings": 0.2653
+        },
+        "o200k_base": {
+          "raw_tokens": 1334622,
+          "coded_tokens": 1035765,
+          "vocab_once": 26948,
+          "net_tokens": 271909,
+          "net_savings": 0.2037,
+          "gross_savings": 0.2239
+        },
+        "qwen": {
+          "raw_tokens": 1181105,
+          "coded_tokens": 971735,
+          "vocab_once": 25511,
+          "net_tokens": 183859,
+          "net_savings": 0.1557,
+          "gross_savings": 0.1773
+        },
+        "glm": {
+          "raw_tokens": 1157182,
+          "coded_tokens": 969827,
+          "vocab_once": 25249,
+          "net_tokens": 162106,
+          "net_savings": 0.1401,
+          "gross_savings": 0.1619
+        },
+        "deepseek": {
+          "raw_tokens": 1130480,
+          "coded_tokens": 991396,
+          "vocab_once": 25751,
+          "net_tokens": 113333,
+          "net_savings": 0.1003,
+          "gross_savings": 0.123
+        }
+      },
+      "per_doc": [
+        {
+          "doc": "三命通会_四库本",
+          "raw_chars": 462490,
+          "coded_chars": 654776,
+          "raw_tokens": {
+            "cl100k_base": 688880,
+            "o200k_base": 507687,
+            "qwen": 431986,
+            "glm": 423223,
+            "deepseek": 412433
+          },
+          "coded_tokens": {
+            "cl100k_base": 464453,
+            "o200k_base": 362342,
+            "qwen": 334028,
+            "glm": 334253,
+            "deepseek": 344313
+          },
+          "lossless": true
+        },
+        {
+          "doc": "三命通会_通行本",
+          "raw_chars": 310372,
+          "coded_chars": 421317,
+          "raw_tokens": {
+            "cl100k_base": 441769,
+            "o200k_base": 328847,
+            "qwen": 288675,
+            "glm": 284274,
+            "deepseek": 278096
+          },
+          "coded_tokens": {
+            "cl100k_base": 308668,
+            "o200k_base": 245600,
+            "qwen": 229590,
+            "glm": 229906,
+            "deepseek": 237000
+          },
+          "lossless": true
+        },
+        {
+          "doc": "五行大义",
+          "raw_chars": 80362,
+          "coded_chars": 97352,
+          "raw_tokens": {
+            "cl100k_base": 108200,
+            "o200k_base": 83631,
+            "qwen": 75883,
+            "glm": 74896,
+            "deepseek": 73535
+          },
+          "coded_tokens": {
+            "cl100k_base": 93703,
+            "o200k_base": 74375,
+            "qwen": 69287,
+            "glm": 69605,
+            "deepseek": 70298
+          },
+          "lossless": true
+        },
+        {
+          "doc": "周易_经传",
+          "raw_chars": 46436,
+          "coded_chars": 56668,
+          "raw_tokens": {
+            "cl100k_base": 57093,
+            "o200k_base": 44597,
+            "qwen": 41085,
+            "glm": 40423,
+            "deepseek": 39569
+          },
+          "coded_tokens": {
+            "cl100k_base": 45435,
+            "o200k_base": 37341,
+            "qwen": 35410,
+            "glm": 35502,
+            "deepseek": 35892
+          },
+          "lossless": true
+        },
+        {
+          "doc": "周易正义",
+          "raw_chars": 288017,
+          "coded_chars": 353034,
+          "raw_tokens": {
+            "cl100k_base": 365833,
+            "o200k_base": 281532,
+            "qwen": 263237,
+            "glm": 255073,
+            "deepseek": 249276
+          },
+          "coded_tokens": {
+            "cl100k_base": 303660,
+            "o200k_base": 243149,
+            "qwen": 234727,
+            "glm": 231836,
+            "deepseek": 233806
+          },
+          "lossless": true
+        },
+        {
+          "doc": "渊海子平",
+          "raw_chars": 61328,
+          "coded_chars": 79494,
+          "raw_tokens": {
+            "cl100k_base": 81072,
+            "o200k_base": 59659,
+            "qwen": 53529,
+            "glm": 52934,
+            "deepseek": 52048
+          },
+          "coded_tokens": {
+            "cl100k_base": 60454,
+            "o200k_base": 47747,
+            "qwen": 44791,
+            "glm": 44805,
+            "deepseek": 46047
+          },
+          "lossless": true
+        },
+        {
+          "doc": "滴天髓",
+          "raw_chars": 17607,
+          "coded_chars": 22821,
+          "raw_tokens": {
+            "cl100k_base": 22177,
+            "o200k_base": 16680,
+            "qwen": 15747,
+            "glm": 15415,
+            "deepseek": 14948
+          },
+          "coded_tokens": {
+            "cl100k_base": 17744,
+            "o200k_base": 14112,
+            "qwen": 13630,
+            "glm": 13597,
+            "deepseek": 13920
+          },
+          "lossless": true
+        },
+        {
+          "doc": "灵棋经",
+          "raw_chars": 12879,
+          "coded_chars": 14536,
+          "raw_tokens": {
+            "cl100k_base": 16213,
+            "o200k_base": 11989,
+            "qwen": 10963,
+            "glm": 10944,
+            "deepseek": 10575
+          },
+          "coded_tokens": {
+            "cl100k_base": 14610,
+            "o200k_base": 11099,
+            "qwen": 10272,
+            "glm": 10323,
+            "deepseek": 10120
+          },
+          "lossless": true
+        }
+      ]
+    },
+    "multi4_5way": {
+      "capacity": 2793,
+      "phrases_learned": 2793,
+      "fit_seconds": 16.1977,
+      "lossless_all": true,
+      "coded_chars": 1686744,
+      "char_savings": -0.3183,
+      "per_model": {
+        "cl100k_base": {
+          "raw_tokens": 1781237,
+          "coded_tokens": 1334351,
+          "vocab_once": 23719,
+          "net_tokens": 423167,
+          "net_savings": 0.2376,
+          "gross_savings": 0.2509
+        },
+        "o200k_base": {
+          "raw_tokens": 1334622,
+          "coded_tokens": 1051792,
+          "vocab_once": 21581,
+          "net_tokens": 261249,
+          "net_savings": 0.1957,
+          "gross_savings": 0.2119
+        },
+        "qwen": {
+          "raw_tokens": 1181105,
+          "coded_tokens": 984985,
+          "vocab_once": 20446,
+          "net_tokens": 175674,
+          "net_savings": 0.1487,
+          "gross_savings": 0.166
+        },
+        "glm": {
+          "raw_tokens": 1157182,
+          "coded_tokens": 982253,
+          "vocab_once": 20238,
+          "net_tokens": 154691,
+          "net_savings": 0.1337,
+          "gross_savings": 0.1512
+        },
+        "deepseek": {
+          "raw_tokens": 1130480,
+          "coded_tokens": 968108,
+          "vocab_once": 20100,
+          "net_tokens": 142272,
+          "net_savings": 0.1259,
+          "gross_savings": 0.1436
+        }
+      },
+      "per_doc": [
+        {
+          "doc": "三命通会_四库本",
+          "raw_chars": 462490,
+          "coded_chars": 649297,
+          "raw_tokens": {
+            "cl100k_base": 688880,
+            "o200k_base": 507687,
+            "qwen": 431986,
+            "glm": 423223,
+            "deepseek": 412433
+          },
+          "coded_tokens": {
+            "cl100k_base": 475046,
+            "o200k_base": 368930,
+            "qwen": 339369,
+            "glm": 339326,
+            "deepseek": 333973
+          },
+          "lossless": true
+        },
+        {
+          "doc": "三命通会_通行本",
+          "raw_chars": 310372,
+          "coded_chars": 418400,
+          "raw_tokens": {
+            "cl100k_base": 441769,
+            "o200k_base": 328847,
+            "qwen": 288675,
+            "glm": 284274,
+            "deepseek": 278096
+          },
+          "coded_tokens": {
+            "cl100k_base": 315300,
+            "o200k_base": 249764,
+            "qwen": 232860,
+            "glm": 232959,
+            "deepseek": 230049
+          },
+          "lossless": true
+        },
+        {
+          "doc": "五行大义",
+          "raw_chars": 80362,
+          "coded_chars": 96366,
+          "raw_tokens": {
+            "cl100k_base": 108200,
+            "o200k_base": 83631,
+            "qwen": 75883,
+            "glm": 74896,
+            "deepseek": 73535
+          },
+          "coded_tokens": {
+            "cl100k_base": 94798,
+            "o200k_base": 75087,
+            "qwen": 69919,
+            "glm": 70135,
+            "deepseek": 69355
+          },
+          "lossless": true
+        },
+        {
+          "doc": "周易_经传",
+          "raw_chars": 46436,
+          "coded_chars": 56339,
+          "raw_tokens": {
+            "cl100k_base": 57093,
+            "o200k_base": 44597,
+            "qwen": 41085,
+            "glm": 40423,
+            "deepseek": 39569
+          },
+          "coded_tokens": {
+            "cl100k_base": 46479,
+            "o200k_base": 38015,
+            "qwen": 36029,
+            "glm": 36092,
+            "deepseek": 35598
+          },
+          "lossless": true
+        },
+        {
+          "doc": "周易正义",
+          "raw_chars": 288017,
+          "coded_chars": 350468,
+          "raw_tokens": {
+            "cl100k_base": 365833,
+            "o200k_base": 281532,
+            "qwen": 263237,
+            "glm": 255073,
+            "deepseek": 249276
+          },
+          "coded_tokens": {
+            "cl100k_base": 308287,
+            "o200k_base": 246087,
+            "qwen": 237310,
+            "glm": 234256,
+            "deepseek": 230615
+          },
+          "lossless": true
+        },
+        {
+          "doc": "渊海子平",
+          "raw_chars": 61328,
+          "coded_chars": 78844,
+          "raw_tokens": {
+            "cl100k_base": 81072,
+            "o200k_base": 59659,
+            "qwen": 53529,
+            "glm": 52934,
+            "deepseek": 52048
+          },
+          "coded_tokens": {
+            "cl100k_base": 61623,
+            "o200k_base": 48442,
+            "qwen": 45343,
+            "glm": 45324,
+            "deepseek": 44892
+          },
+          "lossless": true
+        },
+        {
+          "doc": "滴天髓",
+          "raw_chars": 17607,
+          "coded_chars": 22510,
+          "raw_tokens": {
+            "cl100k_base": 22177,
+            "o200k_base": 16680,
+            "qwen": 15747,
+            "glm": 15415,
+            "deepseek": 14948
+          },
+          "coded_tokens": {
+            "cl100k_base": 18069,
+            "o200k_base": 14253,
+            "qwen": 13795,
+            "glm": 13753,
+            "deepseek": 13568
+          },
+          "lossless": true
+        },
+        {
+          "doc": "灵棋经",
+          "raw_chars": 12879,
+          "coded_chars": 14520,
+          "raw_tokens": {
+            "cl100k_base": 16213,
+            "o200k_base": 11989,
+            "qwen": 10963,
+            "glm": 10944,
+            "deepseek": 10575
+          },
+          "coded_tokens": {
+            "cl100k_base": 14749,
+            "o200k_base": 11214,
+            "qwen": 10360,
+            "glm": 10408,
+            "deepseek": 10058
+          },
+          "lossless": true
+        }
+      ]
+    }
+  },
+  "note": "国产 tokenizer 对中文 token 密度更低（分母更小），且 DeepSeek 会拒绝部分码字。净收益含词表传输成本；所有编码均验证无损。"
+}

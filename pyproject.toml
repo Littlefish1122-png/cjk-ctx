@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cjk-ctx"
+version = "0.2.1"
+description = "中文可逆压缩 + 领域知识图谱：零依赖 MCP / CLI / 库，内置码表与可 PR 的领域词表包"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "cjk-ctx contributors" }]
+keywords = ["chinese", "token-compression", "mcp", "knowledge-graph", "llm", "cjk"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Text Processing :: Linguistic",
+]
+dependencies = []
+
+[project.optional-dependencies]
+bench = ["tiktoken>=0.7"]
+
+[project.urls]
+Homepage = "https://pypi.org/project/cjk-ctx/"
+
+[project.scripts]
+cjkctx = "cjkctx.cli:main"
+cjk-ctx = "cjkctx.cli:main"
+
+[tool.setuptools]
+packages = ["cjkctx", "cjkctx.data", "cjkctx.data.domains"]
+
+[tool.setuptools.package-data]
+cjkctx = ["data/*.json", "data/domains/*.json"]
