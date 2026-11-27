@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cjk-ctx"
-version = "0.2.1"
+version = "0.2.2"
 description = "中文可逆压缩 + 领域知识图谱：零依赖 MCP / CLI / 库，内置码表与可 PR 的领域词表包"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -26,7 +26,12 @@ dependencies = []
 bench = ["tiktoken>=0.7"]
 
 [project.urls]
-Homepage = "https://pypi.org/project/cjk-ctx/"
+Homepage = "https://github.com/Littlefish1122-png/cjk-ctx"
+Repository = "https://github.com/Littlefish1122-png/cjk-ctx"
+Issues = "https://github.com/Littlefish1122-png/cjk-ctx/issues"
+Documentation = "https://littlefish1122-png.github.io/cjk-ctx/"
+Benchmarks = "https://littlefish1122-png.github.io/cjk-ctx/leaderboard.html"
+Contributing = "https://github.com/Littlefish1122-png/cjk-ctx/blob/main/CONTRIBUTING.md"
 
 [project.scripts]
 cjkctx = "cjkctx.cli:main"

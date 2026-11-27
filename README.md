@@ -1,13 +1,17 @@
 # cjk-ctx
 
 [![PyPI](https://img.shields.io/pypi/v/cjk-ctx.svg)](https://pypi.org/project/cjk-ctx/)
+[![GitHub](https://img.shields.io/badge/github-Littlefish1122--png%2Fcjk--ctx-24292f?logo=github)](https://github.com/Littlefish1122-png/cjk-ctx)
+[![Reports](https://img.shields.io/badge/reports-online-0F6E56)](https://littlefish1122-png.github.io/cjk-ctx/)
 
 中文专业文献的**可逆压缩 + 领域图谱**上下文层。零第三方依赖，Python 3.10+。
 不用 API key、不用 GPU：内置 305 词码表，安装即用；实测在 GPT tokenizer 上省 **12.7% token**，
 解码后原文逐字还原。
 
 基准细节：[BENCHMARK.md](https://github.com/Littlefish1122-png/cjk-ctx/blob/main/BENCHMARK.md) ·
-报告与榜单：[docs/](https://github.com/Littlefish1122-png/cjk-ctx/tree/main/docs)（[Leaderboard](https://github.com/Littlefish1122-png/cjk-ctx/blob/main/docs/leaderboard.html)）
+在线报告：[littlefish1122-png.github.io/cjk-ctx](https://littlefish1122-png.github.io/cjk-ctx/) ·
+[Leaderboard](https://littlefish1122-png.github.io/cjk-ctx/leaderboard.html)
+
 
 ## 30 秒快速开始
 
@@ -19,7 +23,7 @@ pip install cjk-ctx
 cjk-ctx bench                             # 内置样例，零语料也能跑
 ```
 
-> 已发布：[pypi.org/project/cjk-ctx](https://pypi.org/project/cjk-ctx/)（0.2.1）。
+> 已发布：[pypi.org/project/cjk-ctx](https://pypi.org/project/cjk-ctx/)（0.2.2）。
 > 下面 MCP 片段的 `uvx cjk-ctx serve` 会从 PyPI 拉取并缓存；国内网络慢时可先
 > `pip install cjk-ctx`，再把 command 换成 `cjk-ctx`、args 换成 `["serve"]`。
 > 本地源码调试则用 `command: "python"`、`args: ["-m", "cjkctx.cli", "serve"]`、`cwd` 设为仓库目录。
@@ -417,36 +421,50 @@ n_ctx 提到 256 以容纳最长 137 token 的样本；无损抽样 76/76 通过
 代码 `gen_v8_report.py`，数据 `results/qa-gen-7b-300-v6caliber.json`。
 复现：`python run_qa_300.py --threads 8 --ctx 256 --n 300 --window 0 --tail 16 --version v8 --out results/qa-gen-7b-300-v6caliber.json`。
 
+## 仓库结构
+
+```
+cjkctx/        核心包（零依赖）：codec 编解码、symbols 码字搜索、graph 图谱、mcp_server、domains 领域包
+cjkctx/data/   内置 305 词默认码表 + 5 个领域词表 JSON
+docs/          11 个自包含 HTML 报告（GitHub Pages 的来源目录）
+results/       所有基准的原始 JSON，报告由脚本从这里生成
+corpus/        8 部真实古籍（127.9 万字，公开领域底本）
+tests/         领域包校验与无损往返回归测试
+*.py（根目录）  生成报告、跑 7B 评测的脚本
+```
+
+不进仓库：`local_model/`（7B GGUF，3.3 GB）、`tokenizers/`（真实词表，34 MB）、`llama/`（运行时），
+复现时按 `BENCHMARK.md` 的复现章节自行下载。
+
 ## 文档与报告
 
-所有基准报告都是自包含静态 HTML，放在 `docs/`，双击即可读，不需要起服务：
+所有基准报告都是自包含静态 HTML，源码在 `docs/`，已通过 GitHub Pages 上线
+（<https://littlefish1122-png.github.io/cjk-ctx/>），离线时直接双击文件也能读：
 
-| 文件 | 内容 |
+| 页面 | 内容 |
 |---|---|
-| [`docs/index.html`](docs/index.html) | 报告索引页（含关键数字与阅读顺序） |
-| [`docs/bench-v1-token.html`](docs/bench-v1-token.html) | v1 真实语料 token 收益 |
-| [`docs/bench-v2-qa.html`](docs/bench-v2-qa.html) | v2 抽取式问答 |
-| [`docs/bench-v3-codes.html`](docs/bench-v3-codes.html) | v3 码字扩到 3455 词 |
-| [`docs/bench-v3-pareto.html`](docs/bench-v3-pareto.html) | v3.1 帕累托权衡曲线 |
-| [`docs/bench-v4-tokenizers.html`](docs/bench-v4-tokenizers.html) | v4 五模型 tokenizer |
-| [`docs/bench-v5-gen-qa.html`](docs/bench-v5-gen-qa.html) | v5 生成式复核（0.5B） |
-| [`docs/bench-v6-7b.html`](docs/bench-v6-7b.html) | v6 7B logprob 复核 |
-| [`docs/bench-v7-300q.html`](docs/bench-v7-300q.html) | v7 300 题（窗口口径） |
-| [`docs/bench-v8-300q-v6caliber.html`](docs/bench-v8-300q-v6caliber.html) | v8 300 题（完整上下文口径） |
-| [`docs/leaderboard.html`](docs/leaderboard.html) | 综合榜单 |
+| [`index.html`](https://littlefish1122-png.github.io/cjk-ctx/) | 报告索引页（关键数字 + 阅读顺序） |
+| [`bench-v1-token.html`](https://littlefish1122-png.github.io/cjk-ctx/bench-v1-token.html) | v1 真实语料 token 收益 |
+| [`bench-v2-qa.html`](https://littlefish1122-png.github.io/cjk-ctx/bench-v2-qa.html) | v2 抽取式问答 |
+| [`bench-v3-codes.html`](https://littlefish1122-png.github.io/cjk-ctx/bench-v3-codes.html) | v3 码字扩到 3455 词 |
+| [`bench-v3-pareto.html`](https://littlefish1122-png.github.io/cjk-ctx/bench-v3-pareto.html) | v3.1 帕累托权衡曲线 |
+| [`bench-v4-tokenizers.html`](https://littlefish1122-png.github.io/cjk-ctx/bench-v4-tokenizers.html) | v4 五模型 tokenizer |
+| [`bench-v5-gen-qa.html`](https://littlefish1122-png.github.io/cjk-ctx/bench-v5-gen-qa.html) | v5 生成式复核（0.5B） |
+| [`bench-v6-7b.html`](https://littlefish1122-png.github.io/cjk-ctx/bench-v6-7b.html) | v6 7B logprob 复核 |
+| [`bench-v7-300q.html`](https://littlefish1122-png.github.io/cjk-ctx/bench-v7-300q.html) | v7 300 题（窗口口径） |
+| [`bench-v8-300q-v6caliber.html`](https://littlefish1122-png.github.io/cjk-ctx/bench-v8-300q-v6caliber.html) | v8 300 题（完整上下文口径） |
+| [`leaderboard.html`](https://littlefish1122-png.github.io/cjk-ctx/leaderboard.html) | 综合榜单 |
 
-开启 GitHub Pages（Settings → Pages → Source 选 `main` / `/docs`）后，
-同一批页面的在线地址是 `https://littlefish1122-png.github.io/cjk-ctx/`。
 
 ## 下一步
 
 1. ~~在完整上下文口径下重跑 300 题~~ → **v8 已完成**（口径效应不显著，掉点归因于样本量/题库差异）。
 2. ~~打包安装 + MCP 接入 + 榜单页~~ → **已完成**（`pyproject.toml`、三份 MCP 配置、`CJK-CTX-Leaderboard.html`）。
-3. ~~发布到 PyPI~~ → **已完成**：`cjk-ctx 0.2.1` 已发布到
+3. ~~发布到 PyPI~~ → **已完成**：`cjk-ctx 0.2.2` 已发布到
    [pypi.org/project/cjk-ctx](https://pypi.org/project/cjk-ctx/)，`uvx cjk-ctx` / `pip install cjk-ctx`
    均为真实入口；wheel 与 sdist 的 twine check、干净 venv 安装、MCP 握手全部通过。
 4. ~~把实体规则外置为可贡献的领域词表~~ → **已完成**：5 个内置包（通用/命理/史学/招投标/法律）、
    CLI `domains`、MCP `cjk_domains`、环境变量覆盖、安全校验与 8 项测试；见 `CONTRIBUTING.md`。
 5. 语料扩到 137 部全库，按部类分层报告。
-6. 开源到 GitHub：本地仓库已就绪（3 个提交、74 个文件、4.9 MB），报告已归档到 `docs/`，
-   待推送后补仓库地址。
+6. ~~开源到 GitHub~~ → **已完成**：<https://github.com/Littlefish1122-png/cjk-ctx>（公开，MIT），
+   报告归档 `docs/` 并开 Pages 上线；仓库 74 个文件 / 4.9 MB，模型与词表已排除。
